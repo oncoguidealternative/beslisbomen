@@ -15,6 +15,8 @@ Voorbeeld: `tools/oncoguide/configs/borderline-ovarium.json` (Borderline ovarium
 
 Het script leest alleen wat de pagina al heeft geladen. Het verandert niets in Oncoguide.
 
+**Of: een publicatiebestand.** Een JSON-publicatie uit Oncoguide (`{"Data": {"projectName", "dataitems", "trees", "predictionModels"}, "PublishID", "PublishDate"}`, zoals `20-Prostaatcarcinoom.json`) kan direct als `export` dienen. Het script herkent dit formaat en zet het eerst zelf om (met `from-publication.js`).
+
 ### 2. Configuratie maken
 
 Maak `tools/oncoguide/configs/<tumor-id>.json`:
@@ -50,6 +52,8 @@ Maak `tools/oncoguide/configs/<tumor-id>.json`:
 | `overzicht` | Optioneel: aanpassingen per stap in het overzicht, bijvoorbeeld `{"stap-id": {"tumor": "…", "tree": "…"}}` |
 | `menu` | Optioneel: nummer van de menuboom (het zorgpad) in Oncoguide, het nummer uit de link. Nodig als een project meer menubomen heeft, zoals Trofoblastziekten (Nederlands, Engels en een test). Alleen bomen die vanuit dit menu bereikbaar zijn, worden omgezet. |
 | `eenheden` | Optioneel: eenheid per meting als Oncoguide die leeg laat, bijv. `{"Leeftijd": "jaar"}`. Zonder deze instelling kiest het script een redelijke eenheid (jaar, kuren, score, aantal of getal). |
+| `vakgebied` | Optioneel, standaard `gynaecologie`. Een ander vakgebied (bijv. `urologie`, `mammachirurgie`) komt niet op de homepage maar op de pagina *Andere zorgpaden*, zonder afbeelding. |
+| `project` | Optioneel: projectnummer bij een publicatiebestand, als dat er niet in staat. |
 | `behoudOverzicht` | `true`: het bestaande overzicht blijft staan. Elke stap wordt op naam gekoppeld aan de Oncoguide-boom, en die boom krijgt het id van de stap. Stappen die bij een andere tumor horen, gaan naar die tumor. |
 
 ### 3. Omzetten
@@ -61,6 +65,7 @@ node tools/oncoguide/convert.js tools/oncoguide/configs/<tumor-id>.json --measur
 - Het script schrijft `data/<tumor-id>/zorgpad.json`. Staat de tumor nog niet op de homepage, dan wordt hij aan `data/tumoren.json` toegevoegd.
 - `--measure` opent elke beslisboom in een browser en maakt elke aanbeveling precies zo hoog als de tekst nodig heeft. Daarvoor is Playwright nodig (`npm install --no-save playwright`). Zonder `--measure` worden de hoogtes geschat.
 - Verwijzingen naar bomen die niet in het project zitten en niet onder `extern` staan, worden als melding getoond.
+- Na het omzetten controleert het script zichzelf: inhoud (`check.js`), raster (`check-raster.js`) en de vragenlijst (`mobiel/tools/check-flow.js`), alleen voor deze tumor. Bij een fout eindigt het script met foutcode 1. Elke melding die begint met `!` is iets om na te kijken; de meeste zijn fouten of onduidelijkheden in de bron.
 
 ### 4. Controleren
 
@@ -84,13 +89,18 @@ Veel bomen komen in Oncoguide in meer projecten voor (bijvoorbeeld *Initieel bel
 
 | Oncoguide | Website |
 |---|---|
-| Positie van een blok (pixels) | `gridX`/`gridY` (unit 5). Kolommen 1 op 1; de rijen worden op het standaardraster gelegd (onder de titel 50 px, onder een gegeven 75 px, onder een aanbeveling of verwijzing 50 px). Blokken die in Oncoguide op één rij stonden, blijven op één rij. |
+| Positie van een blok (pixels) | `gridX`/`gridY` (unit 5). De rijen worden op het standaardraster gelegd (onder de titel 50 px, onder een gegeven 75 px, onder een aanbeveling of verwijzing 50 px). Blokken die in Oncoguide op één rij stonden, blijven op één rij. Kolommen blijven op hun plek, tenzij blokken naast elkaar minder dan 25 px uit elkaar staan (Oncoguide tekent blokken vaak smaller): dan schuiven de kolommen rechts ervan op. |
+| Menu (overzicht) | Rijen om de 30 hokjes (blok plus 50 px), kolommen minstens een blokbreedte plus 25 px uit elkaar; volgorde zoals in Oncoguide. |
 | Titel van een boom | `title` |
 | Gegeven (vraag) | `dataItem` met `interactive: true` en een optie per waarde |
-| Meting (getal met eenheid) | `dataItem` met `measure` en bereiken (`gt`, `gte`, `lt`, `lte`) |
+| Meting (getal met eenheid) | `dataItem` met `measure` en bereiken (`gt`, `gte`, `lt`, `lte`). Oncoguide-type 3 (geheel getal) krijgt `integer: true`. "Onbekend" wordt een keuze zonder getal (`geenGetal`). |
+| Label van een meting dat afwijkt van het bereik | Het label is wat de gebruiker ziet. Noemt het label een bereik ("0-2", "<=20 mm", "0") dat afwijkt van het vastgelegde bereik, dan wint het label, alleen voor de kant(en) die het label noemt en alleen als de keuzes daardoor niet gaan overlappen. Elke aanpassing staat als melding in de uitvoer. |
+| Overlappende bereiken | Blijven bereiken overlappen, dan wordt de meting een gewone keuzevraag (zonder getal), met een melding. |
+| Waarden die alleen in + of − verschillen | "HR+ HER2−" en "HR− HER2+" krijgen een eigen waarde (`hr-pos-her2-neg`). Alleen als ze anders samenvallen; bestaande waarden blijven gelijk. |
+| Uitkomst van een voorspelmodel (type 6) | Een gewone vraag; de modelnaam staat tussen haakjes achter de vraag. De site rekent het model (nog) niet zelf uit. |
 | Aanbeveling | `recommendation`; `(i)` wordt `{i}`, `(/)` wordt `{x}`, lege regels vervallen |
 | Verwijzing naar een boom | `reference` met `to`, of `tumor`/`tree` bij `extern` |
-| Boom die een gegeven bepaalt | Hulpbeslisboom: het gegeven krijgt `subtree` met de uitkomsten |
+| Boom die een gegeven bepaalt | Hulpbeslisboom: het gegeven krijgt `subtree` met de uitkomsten. Een uitkomst die bij geen enkele keuze past (bijv. "cTX"), wordt `null`: niet over te nemen, met een melding. |
 | Menuboom | Het overzicht (`drill` per stap; een stap die twee keer voorkomt krijgt `to`) |
 | Toelichting bij een boom | `onderbouwing`, zonder de standaard-disclaimer; de link naar de richtlijn wordt de `bron` van de boom |
 | Tekst op een lijn | `label` van de verbinding. Wijkt die af van de waarde (bijv. "Ja" bij "1 ovarium in situ"), dan wordt de tekst op de lijn de keuze. |
