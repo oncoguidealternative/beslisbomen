@@ -3,7 +3,7 @@
    - andere status: de kaart opent een melding dat het zorgpad later volgt
    Kaarten staan op alfabetische volgorde van de titel.
    - Onder de titel "In voorbereiding" als een zorgpad nog geen beslisbomen heeft.
-   - Zoeken over alle beslisbomen (js/search.js) en "Recent geopend" (js/recent.js). */
+   - Zoeken over alle beslisbomen (js/search.js). */
 (function () {
   'use strict';
 
@@ -92,32 +92,6 @@
       }).catch(function () { /* zonder aantallen is de pagina ook bruikbaar */ });
     }
 
-    // Recent geopende beslisbomen (in deze browser).
-    function renderRecent() {
-      const section = document.getElementById('recent');
-      const list = document.getElementById('recent-list');
-      if (!section || !list || typeof Recent === 'undefined') return;
-      const items = Recent.list();
-      list.replaceChildren();
-      items.forEach(function (r) {
-        const li = document.createElement('li');
-        const a = document.createElement('a');
-        a.className = 'recent-item';
-        a.href = './zorgpad.html?tumor=' + encodeURIComponent(r.tumorId) + '#/' + encodeURIComponent(r.treeId);
-        const t = document.createElement('span');
-        t.className = 'recent-name';
-        t.textContent = r.title;
-        const sub = document.createElement('span');
-        sub.className = 'recent-sub';
-        sub.textContent = r.tumorTitle;
-        a.appendChild(t);
-        a.appendChild(sub);
-        li.appendChild(a);
-        list.appendChild(li);
-      });
-      section.hidden = !items.length;
-    }
-    renderRecent();
 
     const searchInput = document.getElementById('home-search');
     if (searchInput && typeof Search !== 'undefined') Search.attach(searchInput, { base: './' });
