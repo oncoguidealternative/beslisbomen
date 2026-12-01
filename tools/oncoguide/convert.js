@@ -8,14 +8,21 @@
    --measure meet daarna in een echte browser hoe hoog elke aanbeveling moet zijn en past de hoogtes aan
    (nodig: npm install --no-save playwright). Zonder --measure worden de hoogtes geschat.
 
+   Invoer: een export uit de browser (export.js) of een gepubliceerd Oncoguide-project ("Data", "PublishID",
+   "PublishDate"); dat laatste wordt eerst omgezet met from-publication.js.
+
    Wat er gebeurt:
-     - posities: Oncoguide-pixels 1:1 op het raster (unit 5), kleine scheefstanden rechtgetrokken (25 px)
+     - posities: Oncoguide-pixels 1:1 op het raster (unit 5), kleine scheefstanden rechtgetrokken (25 px);
+       daarna worden de rijen van elke boom én van het overzicht op het standaardraster gelegd
+       (docs/layout-engine.md), en vallen kolommen in het overzicht niet over elkaar
      - titel, gegevens (keuzes), aanbevelingen en verwijzingen worden de types title, dataItem, recommendation, reference
      - keuzes worden interactief; metingen (getallen) krijgen een invoerveld met bereiken
      - een boom met een eigen gegeven in Oncoguide wordt een hulpbeslisboom bij dat gegeven
      - het menu (overzicht) van Oncoguide wordt het overzicht van het zorgpad
      - de toelichting per boom wordt de onderbouwing; de link naar de richtlijn wordt de bron
      - (i) wordt {i}, (/) wordt {x}; lege regels vallen weg
+     - een meting waarvan de bereiken in de bron overlappen, wordt een gewone keuze (met een melding)
+     - na afloop: controle van het resultaat (fouten, waarschuwingen, raster, alle routes)
    Zie docs/oncoguide-import.md voor de configuratie en de werkwijze. */
 'use strict';
 
@@ -74,10 +81,27 @@ function unitFor(item, cfg) {
   if (item.type === 3 || /^aantal/i.test(name)) return 'aantal';
   return 'getal';
 }
-
 // Waarde van een keuze: "<=IIA" wordt "lte-iia", ">= IIB" wordt "gte-iib"
-function valueSlug(s) {
-  return slug(String(s).replace(/<=/g, ' lte ').replace(/>=/g, ' gte ').replace(/</g, ' lt ').replace(/>/g, ' gt '));
+// Waarde van een keuze: "<=IIA" wordt "lte-iia", ">= IIB" wordt "gte-iib".
+// Met andere waarden van hetzelfde gegeven (item) erbij: vallen waarden alleen door een plus of min samen
+// ("HR+ HER2-" en "HR- HER2+" worden allebei "hr-her2"), dan telt die plus of min mee: "hr-pos-her2-neg".
+// Anders blijft de korte vorm, zodat bestaande links niet veranderen.
+function valueSlug(s, item, cfg) {
+  const plain = function (x) {
+    return slug(String(x).replace(/<=/g, ' lte ').replace(/>=/g, ' gte ').replace(/</g, ' lt ').replace(/>/g, ' gt '));
+  };
+  const signed = function (x) {
+    return plain(String(x).replace(/([A-Za-z0-9])\+/g, '$1 pos ').replace(/([A-Za-z0-9])-(?=\s|$|[,\/)])/g, '$1 neg '));
+  };
+  if (item && item.values) {
+    const p = plain(s), sg = signed(s);
+    const clash = item.values.some(function (v) {
+      const n = label(v.name, cfg);
+      return plain(n) === p && signed(n) !== sg;
+    });
+    if (clash) return sg;
+  }
+  return plain(s);
 }
 
 function capital(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
@@ -288,6 +312,9 @@ function convert(exp, cfg, register, bestaand, oudOverzicht) {
           } else {
             if (r.min !== '-Infinity' && r.min !== null) opt[r.minInclusive ? 'gte' : 'gt'] = Number(r.min);
             if (r.max !== 'Infinity' && r.max !== null) opt[r.maxInclusive ? 'lte' : 'lt'] = Number(r.max);
+            // Bereik volgens het label; of dat wordt gebruikt, beslist de node verderop (zie labelRanges)
+            const fromLabel = rangeFromLabel(name);
+            if (fromLabel && rangeText(fromLabel) !== rangeText(opt)) opt._labelRange = fromLabel;
           }
           from.measure = {unit: unitFor(item, cfg)};
           if (item.type === 3) from.measure.integer = true;   // Oncoguide-type 3: geheel getal (een aantal)
@@ -298,17 +325,22 @@ function convert(exp, cfg, register, bestaand, oudOverzicht) {
           item.values.forEach(function (v) { names[v.id] = capital(label(v.name, cfg)); });
           const vids = c.ranges.map(function (r) { return Number(r.min); });
           // Toont Oncoguide op de lijn een eigen antwoord (bv. "Ja" bij "1 ovarium in situ"), neem dat dan over
+          let lineLabel = null;
           if (name.indexOf(',') < 0 && vids.some(function (v) { return names[v] !== name; })) {
             vids.forEach(function (v) { names[v] = name; });
+          } else if (vids.length === 1 && name && names[vids[0]] !== name) {
+            // Eén waarde, maar de lijn zegt meer (bv. waarde "Geen afwijkingen", lijn "Geen afwijkingen, CIN 1"):
+            // de waarde (en dus de link) blijft, het label wordt dat van de lijn.
+            lineLabel = name;
           }
           const vals = [];
           vids.forEach(function (v) {
-            const val = valueSlug(names[v]);
+            const val = valueSlug(names[v], item, cfg);
             if (vals.indexOf(val) < 0) vals.push(val);
             let opt = from._opts.find(function (o) { return o.value === val; });
             if (!opt) {
               const idx = (item.values.find(function (x) { return x.id === v; }) || {index: 99}).index;
-              opt = {value: val, label: names[v], _i: idx, _ids: []};
+              opt = {value: val, label: lineLabel || names[v], _i: idx, _ids: []};
               from._opts.push(opt);
             }
             if (opt._ids && opt._ids.indexOf(v) < 0) opt._ids.push(v);
@@ -331,6 +363,16 @@ function convert(exp, cfg, register, bestaand, oudOverzicht) {
       if (n._di !== undefined) {
         if (n._opts && n._opts.length) {
           n.interactive = true;
+          if (n.measure) labelRanges(n, where, warnings);
+          if (n.measure && rangesOverlap(n._opts)) {
+            // Overlappende bereiken in de bron (bv. "0" vastgelegd als "> 0" naast "> 1"): een getal zou bij
+            // twee keuzes horen. Dan een gewone keuze zonder invoerveld; de inhoud moet worden nagekeken.
+            warnings.push(where + ': "' + n.label + '": de bereiken in de bron overlappen (' +
+              n._opts.map(function (o) { return o.label; }).join(', ') + '); gewone keuze gemaakt, inhoud nakijken');
+            delete n.measure;
+            n._opts.forEach(function (o) { ['gt', 'gte', 'lt', 'lte', 'geenGetal'].forEach(function (k) { delete o[k]; }); });
+            n.interactionNote = 'Gewone keuze zonder getal: in de bron overlappen de bereiken. Inhoudelijk te controleren.';
+          }
           if (!n.measure) n._opts.sort(function (a, b) { return a._i - b._i; });
           else {
             // Metingen van klein naar groot
@@ -378,11 +420,16 @@ function convert(exp, cfg, register, bestaand, oudOverzicht) {
           o._outcome.forEach(function (id) { if (!val && n._valueIds[id]) val = n._valueIds[id]; });
           if (!val) {
             const v = item && item.values.find(function (x) { return o._outcome.indexOf(x.id) >= 0; });
-            const sv = v && valueSlug(label(v.name, cfg));
+            const sv = v && valueSlug(label(v.name, cfg), item, cfg);
             if (sv && n.options.some(function (opt) { return opt.value === sv; })) val = sv;
           }
           if (val) map[o.id] = val;
-          else warnings.push(k + ': uitkomst "' + (o.text || o.id) + '" van hulpbeslisboom ' + n._subtree + ' hoort bij geen enkele keuze van "' + n.label + '"');
+          else {
+            // Vastleggen dat deze uitkomst niet over te nemen is (null), zodat de controle schoon blijft;
+            // de melding blijft, want soms is het een inhoudelijke fout in de bron.
+            map[o.id] = null;
+            warnings.push(k + ': uitkomst "' + String(o.text || o.id).replace(/\s+/g, ' ') + '" van hulpbeslisboom ' + n._subtree + ' hoort bij geen enkele keuze van "' + n.label + '" (niet over te nemen; nakijken)');
+          }
         });
         n.subtree = {tree: n._subtree, map: map};
       }
@@ -398,6 +445,7 @@ function convert(exp, cfg, register, bestaand, oudOverzicht) {
   if (menu && !oudOverzicht) {
     const g = graph(menu, true);
     overview = {layout: Object.assign({}, LAYOUT), nodes: g.nodes, edges: g.edges};
+    normalizeOverview(overview);
   } else if (!menu) warnings.push('geen menuboom (overzicht) gevonden in de export');
   // Suggestie: een boom die inhoudelijk grotendeels gelijk is aan een boom die al bij een andere tumor staat
   // (zelfde naam én minstens 60% dezelfde blokteksten). Niet automatisch: dat beslis je in de configuratie.
@@ -482,7 +530,142 @@ function normalizeRows(tree) {
     newTop[y] = top; prevOld = y; prevNew = top;
   });
   tree.nodes.forEach(function (n) { n.gridY = newTop[oldY[n.id]]; });
+  spreadColumns(tree);
   require('../raster.js').alignReferences(tree);
+}
+
+/* Blokken naast elkaar minstens 5 hokjes (25 px) uit elkaar. Oncoguide tekent blokken vaak smaller, zodat ze hier
+   tegen elkaar of over elkaar vallen. Kolommen schuiven alleen naar rechts en houden hun volgorde en onderlinge
+   afstand; een boom die al klopt, verandert niet. */
+function spreadColumns(tree) {
+  const H = function (n) { return n.height || LAYOUT.blockHeight; };
+  const cols = Array.from(new Set(tree.nodes.map(function (n) { return n.gridX; }))).sort(function (a, b) { return a - b; });
+  const newX = {};
+  cols.forEach(function (x, i) {
+    if (!i) { newX[x] = x; return; }
+    let nx = newX[cols[i - 1]] + (x - cols[i - 1]);
+    tree.nodes.forEach(function (a) {
+      if (a.gridX !== x) return;
+      tree.nodes.forEach(function (b) {
+        if (b.gridX >= x) return;
+        const sameRow = a.gridY < b.gridY + H(b) && b.gridY < a.gridY + H(a);
+        if (sameRow) nx = Math.max(nx, newX[b.gridX] + LAYOUT.blockWidth + 5);
+      });
+    });
+    newX[x] = nx;
+  });
+  tree.nodes.forEach(function (n) { n.gridX = newX[n.gridX]; });
+}
+
+/* Overzicht op het raster: onder de titel en tussen stappen 10 hokjes (50 px), dus bij standaardblokken een rij
+   om de 30 hokjes; kolommen minstens een blokbreedte plus 5 hokjes uit elkaar, zodat blokken in verschillende
+   kolommen nooit over elkaar vallen. Volgorde van rijen en kolommen blijft zoals in Oncoguide.
+   Oncoguide gebruikt in het menu vaak een krapper raster (rijen om de 25 hokjes, smallere blokken). */
+function normalizeOverview(ov) {
+  if (ov.edges.some(function (e) { return e.points; })) return;
+  const H = function (n) { return n.height || LAYOUT.blockHeight; };
+  const rows = Array.from(new Set(ov.nodes.map(function (n) { return n.gridY; }))).sort(function (a, b) { return a - b; });
+  const newY = {};
+  rows.forEach(function (y, i) {
+    if (!i) { newY[y] = 0; return; }
+    const prev = ov.nodes.filter(function (n) { return n.gridY === rows[i - 1]; });
+    newY[y] = newY[rows[i - 1]] + Math.max.apply(null, prev.map(H)) + 10;
+  });
+  const cols = Array.from(new Set(ov.nodes.map(function (n) { return n.gridX; }))).sort(function (a, b) { return a - b; });
+  const newX = {};
+  cols.forEach(function (x, i) {
+    newX[x] = i ? newX[cols[i - 1]] + Math.max(x - cols[i - 1], LAYOUT.blockWidth + 5) : 0;
+  });
+  ov.nodes.forEach(function (n) { n.gridY = newY[n.gridY]; n.gridX = newX[n.gridX]; });
+}
+
+/* Bereik uit een label als "0-2", "<=20 mm", "≥ 4", ">5 %" of "0". null als het label geen bereik is. */
+function rangeFromLabel(text) {
+  const num = '(-?\\d+(?:[.,]\\d+)?)';
+  const t = String(text || '').replace(/\s+/g, ' ').trim().replace(/\s*[a-z%µ\/]+\.?$/i, '').trim();
+  const n = function (x) { return Number(String(x).replace(',', '.')); };
+  let m;
+  if ((m = new RegExp('^' + num + ' ?[-–] ?' + num + '$').exec(t))) return {gte: n(m[1]), lte: n(m[2])};
+  if ((m = new RegExp('^(<=|≤|>=|≥|<|>) ?' + num + '$').exec(t))) {
+    const k = {'<=': 'lte', '≤': 'lte', '>=': 'gte', '≥': 'gte', '<': 'lt', '>': 'gt'}[m[1]];
+    const r = {}; r[k] = n(m[2]); return r;
+  }
+  if ((m = new RegExp('^' + num + '$').exec(t))) return {gte: n(m[1]), lte: n(m[1])};
+  return null;
+}
+function rangeText(r) {
+  return ['gt', 'gte', 'lt', 'lte'].filter(function (k) { return r[k] !== undefined; })
+    .map(function (k) { return {gt: '>', gte: '>=', lt: '<', lte: '<='}[k] + r[k]; }).join(' en ') || 'geen';
+}
+
+/* Het label is wat de gebruiker ziet. Wijkt het verborgen bereik daarvan af (bv. "0-2" vastgelegd als "> 0 en
+   <= 2", of "0" als "> 0"), dan volgt het bereik het label, maar alleen als dat geen overlap met een andere keuze
+   geeft. Zo blijft "20-40 mm" na "<=20 mm" gewoon "> 20 en <= 40". Elke aanpassing wordt gemeld. */
+function labelRanges(n, where, warnings) {
+  n._opts.forEach(function (opt) {
+    const lr = opt._labelRange;
+    delete opt._labelRange;
+    if (!lr) return;
+    // Alleen de kant(en) die het label noemt: ">30" verandert de ondergrens, een bovengrens uit de bron blijft.
+    const trial = {};
+    Object.keys(opt).forEach(function (k) { trial[k] = opt[k]; });
+    if (lr.gt !== undefined || lr.gte !== undefined) { delete trial.gt; delete trial.gte; }
+    if (lr.lt !== undefined || lr.lte !== undefined) { delete trial.lt; delete trial.lte; }
+    Object.assign(trial, lr);
+    if (rangeText(trial) === rangeText(opt)) return;
+    const others = n._opts.filter(function (o) { return o !== opt; });
+    if (rangesOverlap(others.concat([trial]))) return;
+    warnings.push(where + ': "' + n.label + '", keuze "' + opt.label + '": bereik in de bron ' + rangeText(opt) +
+      ' aangepast aan het label (' + rangeText(trial) + ')');
+    ['gt', 'gte', 'lt', 'lte'].forEach(function (k) { delete opt[k]; });
+    ['gt', 'gte', 'lt', 'lte'].forEach(function (k) { if (trial[k] !== undefined) opt[k] = trial[k]; });
+  });
+}
+
+/* Overlappen de bereiken van een meting? (zelfde logica als de validator) */
+function rangesOverlap(opts) {
+  const b = opts.filter(function (o) { return !o.geenGetal; }).map(function (o) {
+    return {lo: o.gt !== undefined ? o.gt : (o.gte !== undefined ? o.gte : -Infinity), loIn: o.gte !== undefined,
+      hi: o.lt !== undefined ? o.lt : (o.lte !== undefined ? o.lte : Infinity), hiIn: o.lte !== undefined};
+  }).sort(function (x, y) { return x.lo - y.lo; });
+  for (let i = 1; i < b.length; i++) {
+    const p = b[i - 1], q = b[i];
+    if (q.lo < p.hi || (q.lo === p.hi && q.loIn && p.hiIn)) return true;
+  }
+  return false;
+}
+
+/* ---------- controle van het resultaat ---------- */
+
+/* Dezelfde controles als tools/check.js, check-raster.js en mobiel/tools/check-flow.js, maar alleen voor deze
+   tumor, direct na het omzetten. Geeft true als er geen fouten zijn. */
+function checkResult(tumor) {
+  const cp = require('child_process');
+  const lines = [];
+  let ok = true;
+  const run = function (args) {
+    try { return {out: cp.execFileSync(process.execPath, args, {cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe']}), code: 0}; }
+    catch (e) { return {out: String(e.stdout || '') + String(e.stderr || ''), code: e.status || 1}; }
+  };
+  const check = run(['tools/check.js']);
+  const mine = check.out.split('\n').filter(function (l) { return l.indexOf('data/' + tumor + '/') >= 0 && /^\s*[✗!]/.test(l); });
+  const errs = mine.filter(function (l) { return /^\s*✗/.test(l); });
+  if (errs.length) ok = false;
+  lines.push((errs.length ? '✗' : '✓') + ' Inhoud: ' + errs.length + ' fouten, ' + (mine.length - errs.length) + ' waarschuwingen');
+  mine.forEach(function (l) { lines.push('    ' + l.trim().replace('data/' + tumor + '/zorgpad.json ', '')); });
+  const raster = run(['tools/check-raster.js']);
+  const rr = raster.out.split('\n').filter(function (l) { return l.indexOf(tumor + ' /') === 0; });
+  if (rr.length) ok = false;
+  lines.push((rr.length ? '✗' : '✓') + ' Raster: ' + rr.length + ' afwijkingen');
+  rr.slice(0, 10).forEach(function (l) { lines.push('    ' + l); });
+  const flow = run(['mobiel/tools/check-flow.js', tumor]);
+  const last = flow.out.trim().split('\n').pop() || '';
+  if (flow.code) ok = false;
+  lines.push(last);
+  flow.out.split('\n').filter(function (l) { return /^(FOUT|LET OP)/.test(l); }).slice(0, 10).forEach(function (l) { lines.push('    ' + l); });
+  console.log('\nControle van ' + tumor + ':');
+  lines.forEach(function (l) { console.log('  ' + l); });
+  return ok;
 }
 
 /* ---------- hoogtes nameten in de browser (--measure) ---------- */
@@ -544,7 +727,13 @@ async function main() {
   const cfgFile = args.find(function (a) { return !a.startsWith('--'); });
   if (!cfgFile) { console.error('Gebruik: node tools/oncoguide/convert.js tools/oncoguide/configs/<tumor>.json [--measure]'); process.exit(2); }
   const cfg = JSON.parse(fs.readFileSync(cfgFile, 'utf8'));
-  const exp = JSON.parse(fs.readFileSync(path.resolve(path.dirname(cfgFile), cfg.export), 'utf8'));
+  const expFile = path.resolve(path.dirname(cfgFile), cfg.export);
+  let exp = JSON.parse(fs.readFileSync(expFile, 'utf8'));
+  const pub = require('./from-publication.js');
+  if (pub.isPublication(exp)) {
+    exp = pub.fromPublication(exp, cfg.project || 0, path.basename(expFile));
+    console.log('Gepubliceerd Oncoguide-project gelezen: ' + exp.source.name + ' (' + exp.trees.length + ' bomen)');
+  }
   const regFile = path.join(__dirname, 'register.json');
   const register = fs.existsSync(regFile) ? JSON.parse(fs.readFileSync(regFile, 'utf8')) : {};
   const bestaand = [];
@@ -585,7 +774,7 @@ async function main() {
   console.log('Geschreven: ' + path.relative(ROOT, file) + ' (' + Object.keys(out.trees).length + ' beslisbomen)');
   Object.keys(out.trees).forEach(function (k) { console.log('  ' + k + ': ' + out.trees[k].nodes.length + ' blokken'); });
   res.linked.forEach(function (l) { console.log('  → verwijst naar ' + l.tumor + (l.tree ? ' / ' + l.tree : '') + ' (niet gekopieerd)'); });
-  res.warnings.forEach(function (w) { console.log('  ! ' + w); });
+  Array.from(new Set(res.warnings)).forEach(function (w) { console.log('  ! ' + w); });
 
   // Register bijwerken: de bomen van deze tumor, zodat latere projecten ernaar verwijzen in plaats van te kopiëren
   Object.keys(register).forEach(function (id) { if (register[id].tumor === cfg.tumor) delete register[id]; });
@@ -600,7 +789,13 @@ async function main() {
   const tf = path.join(ROOT, 'data', 'tumoren.json');
   const tumoren = JSON.parse(fs.readFileSync(tf, 'utf8'));
   if (!tumoren.tumoren.some(function (t) { return t.id === cfg.tumor; })) {
-    tumoren.tumoren.push({id: cfg.tumor, titel: out.titel.replace(/^Zorgpad\s+/i, ''), afbeelding: 'images/Gynaecologie_vierkant.png', status: 'available'});
+    // Vakgebied uit de configuratie (standaard gynaecologie); de gynaecologische afbeelding alleen bij gynaecologie
+    const vak = String(cfg.vakgebied || 'gynaecologie').toLowerCase();
+    const entry = {id: cfg.tumor, titel: capital(out.titel.replace(/^Zorgpad\s+/i, ''))};
+    if (vak === 'gynaecologie') entry.afbeelding = 'images/Gynaecologie_vierkant.png';
+    entry.status = 'available';
+    entry.vakgebied = vak;
+    tumoren.tumoren.push(entry);
     fs.writeFileSync(tf, JSON.stringify(tumoren, null, 2) + '\n');
     console.log('Toegevoegd aan data/tumoren.json: ' + cfg.tumor);
   }
@@ -610,8 +805,11 @@ async function main() {
   } else {
     console.log('Tip: draai opnieuw met --measure om de hoogtes van de aanbevelingen precies te maken.');
   }
-  console.log('Controleer daarna: node tools/check.js && node tools/check-tekst.js ' + cfg.tumor);
+  const ok = checkResult(cfg.tumor);
+  console.log(ok ? '\nKlaar. Bekijk de bomen op de website en draai node tools/check-tekst.js ' + cfg.tumor + ' (tekst in de blokken).'
+    : '\nEr zijn fouten: zie hierboven. Pas de configuratie aan (bijv. "vervang") of meld het als inhoudelijk punt.');
+  if (!ok) process.exitCode = 1;
 }
 
 if (require.main === module) main().catch(function (e) { console.error(e); process.exit(1); });
-module.exports = {convert: convert, normalizeRows: normalizeRows, recText: recText, label: label, slug: slug};
+module.exports = {convert: convert, normalizeRows: normalizeRows, normalizeOverview: normalizeOverview, recText: recText, label: label, slug: slug};
