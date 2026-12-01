@@ -24,9 +24,9 @@ const Help = (function () {
 
   const STEPS = [
     ['Kies wat u weet over de patiënt',
-      'Klik op een wit blok, gebruik de balk onderin met de volgende vraag (toets 1, 2, 3 …), of vul alles in via Patiëntinformatie links.'],
+      'Klik op een wit blok en kies een optie, of vul alles in via Patiëntinformatie links.'],
     ['Volg de route',
-      'De gekozen route kleurt groen; wat niet meer kan, vervaagt. Backspace maakt de laatste keuze ongedaan. Zoomen kan met het muiswiel of de knoppen rechtsonder.'],
+      'De gekozen route kleurt groen; wat niet meer kan, vervaagt. Backspace maakt de laatste keuze ongedaan. Zoomen kan met het muiswiel of het touchpad.'],
     ['Bekijk de aanbeveling',
       'Klik op een lichtblauw blok of op Aanbevelingen. Daar ziet u de voorwaarden per aanbeveling, en kopieert u een samenvatting of de link met uw keuzes.']
   ];
