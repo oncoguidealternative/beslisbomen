@@ -2450,31 +2450,25 @@
           "id": "aantal-positieve-regionale-lymfeklieren",
           "gridX": 50,
           "gridY": 30,
-          "measure": {
-            "unit": "aantal",
-            "integer": true
-          },
           "interactive": true,
           "options": [
             {
               "value": "onbekend",
               "label": "Onbekend",
-              "geenGetal": true,
               "edge": "edge-aantal-positieve-regionale-lymfeklieren-onbekend"
             },
             {
               "value": "0",
               "label": "0",
-              "gt": 0,
               "edge": "edge-aantal-positieve-regionale-lymfeklieren-0"
             },
             {
               "value": "gt-1",
               "label": ">1",
-              "gt": 1,
               "edge": "edge-aantal-positieve-regionale-lymfeklieren-gt-1"
             }
-          ]
+          ],
+          "interactionNote": "Gewone keuze zonder getal: in de bron overlappen de bereiken (optie \"0\" is vastgelegd als \"> 0\", \">1\" sluit 1 klier uit). Inhoudelijk te controleren."
         },
         {
           "type": "recommendation",

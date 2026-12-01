@@ -3,11 +3,19 @@
    - andere status: de kaart opent een melding dat het zorgpad later volgt
    Kaarten staan op alfabetische volgorde van de titel.
    - Onder de titel "In voorbereiding" als een zorgpad nog geen beslisbomen heeft.
-   - Zoeken over alle beslisbomen (js/search.js). */
+   - Zoeken over alle beslisbomen (js/search.js).
+   Vakgebied ("vakgebied" in tumoren.json, standaard "gynaecologie"):
+   - index.html (body zonder data-vakgebied) toont alleen gynaecologie, met een link naar de andere zorgpaden als
+     die er zijn;
+   - andere-zorgpaden.html (body data-vakgebied="overig") toont alle andere vakgebieden, met een kop per vakgebied.
+   Zonder "afbeelding" krijgt een kaart een effen tegel met de naam van het vakgebied. */
 (function () {
   'use strict';
 
   const TUMOREN_URL = './data/tumoren.json';
+  const GYN = 'gynaecologie';
+  function vakgebied(t) { return String(t.vakgebied || GYN).toLowerCase(); }
+  function capital(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
 
 
   function init() {
@@ -47,6 +55,12 @@
         image.height = 200;
         image.loading = 'lazy';
         card.appendChild(image);
+      } else {
+        const tile = document.createElement('span');
+        tile.className = 'tumor-tile';
+        tile.setAttribute('aria-hidden', 'true');
+        tile.textContent = capital(vakgebied(tumor));
+        card.appendChild(tile);
       }
 
       const title = document.createElement('span');
@@ -68,12 +82,29 @@
     }
 
     function render(data) {
-      const tumors = Array.isArray(data.tumoren) ? data.tumoren.slice() : [];
-      tumors.sort(function (a, b) {
+      const all = Array.isArray(data.tumoren) ? data.tumoren.slice() : [];
+      all.sort(function (a, b) {
         return a.titel.localeCompare(b.titel, 'nl', { sensitivity: 'base' });
       });
+      const others = document.body.getAttribute('data-vakgebied') === 'overig';
+      const tumors = all.filter(function (t) { return (vakgebied(t) === GYN) !== others; });
       grid.replaceChildren();
-      tumors.forEach(function (tumor) { grid.appendChild(makeCard(tumor)); });
+      if (others) {
+        // Een kop per vakgebied, in alfabetische volgorde.
+        const groups = {};
+        tumors.forEach(function (t) { (groups[vakgebied(t)] = groups[vakgebied(t)] || []).push(t); });
+        Object.keys(groups).sort().forEach(function (v) {
+          const h = document.createElement('h2');
+          h.className = 'vakgebied-title';
+          h.textContent = capital(v);
+          grid.appendChild(h);
+          groups[v].forEach(function (tumor) { grid.appendChild(makeCard(tumor)); });
+        });
+      } else {
+        tumors.forEach(function (tumor) { grid.appendChild(makeCard(tumor)); });
+      }
+      const link = document.getElementById('other-link');
+      if (link) link.hidden = !all.some(function (t) { return vakgebied(t) !== GYN; });
       if (!tumors.length) showError('Er zijn nog geen zorgpaden beschikbaar.');
       addCounts();
     }

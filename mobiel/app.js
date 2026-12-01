@@ -167,11 +167,13 @@
         '<div class="search"><label for="q" class="visually-hidden">Zoek een beslisboom</label>' +
         '<input id="q" type="search" autocomplete="off" placeholder="Zoek, bijv. ‘IB1’ of ‘follow-up’">' +
         '<ul id="hits" class="list hits" hidden></ul></div>' +
-        '<h2 class="section-title">Zorgpaden</h2>' +
-        '<ul class="list">' + list.map(function (t) {
-          return '<li><a class="row" href="#/' + encodeURIComponent(t.id) + '"><span class="row-main">' + esc(t.titel) +
-            '</span>' + chevron() + '</a></li>';
-        }).join('') + '</ul>'
+        groups(list).map(function (g) {
+          return '<h2 class="section-title">' + esc(g.title) + '</h2>' +
+            '<ul class="list">' + g.items.map(function (t) {
+              return '<li><a class="row" href="#/' + encodeURIComponent(t.id) + '"><span class="row-main">' + esc(t.titel) +
+                '</span>' + chevron() + '</a></li>';
+            }).join('') + '</ul>';
+        }).join('')
       );
       var input = document.getElementById('q');
       var timer = null;
@@ -180,6 +182,20 @@
         timer = setTimeout(function () { search(input.value); }, 120);
       });
     }).catch(failure);
+  }
+
+  /* Zorgpaden per vakgebied ("vakgebied" in tumoren.json): eerst gynaecologie, dan de andere. */
+  function groups(list) {
+    var by = {};
+    list.slice().sort(function (a, b) { return a.titel.localeCompare(b.titel, 'nl'); }).forEach(function (t) {
+      var v = String(t.vakgebied || 'gynaecologie').toLowerCase();
+      (by[v] = by[v] || []).push(t);
+    });
+    return Object.keys(by).sort(function (a, b) {
+      return (a === 'gynaecologie' ? -1 : 0) - (b === 'gynaecologie' ? -1 : 0) || a.localeCompare(b);
+    }).map(function (v) {
+      return { title: v === 'gynaecologie' ? 'Gynaecologische zorgpaden' : v.charAt(0).toUpperCase() + v.slice(1), items: by[v] };
+    });
   }
 
   /* Zoeken over de titels van alle beslisbomen van alle zorgpaden (laadt de zorgpaden bij de eerste zoekopdracht). */
