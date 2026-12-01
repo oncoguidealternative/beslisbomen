@@ -59,6 +59,12 @@
       "titel": "Vulvacarcinoom",
       "afbeelding": "images/Gynaecologie_vierkant.png",
       "status": "available"
+    },
+    {
+      "id": "prostaatcarcinoom",
+      "titel": "prostaatcarcinoom",
+      "afbeelding": "images/Gynaecologie_vierkant.png",
+      "status": "available"
     }
   ]
 }

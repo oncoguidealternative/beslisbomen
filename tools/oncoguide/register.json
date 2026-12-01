@@ -1,4 +1,79 @@
 {
+  "39": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "best-supportive-care-bij-mcrpc",
+    "naam": "Best supportive care bij mCRPC"
+  },
+  "40": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "follow-up-onderzoek",
+    "naam": "Follow-up onderzoek"
+  },
+  "41": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "follow-up-schema",
+    "naam": "Follow-up schema"
+  },
+  "42": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+    "naam": "Beleid na prostatectomie met of zonder lymfeklierdissectie"
+  },
+  "43": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "primaire-behandeling",
+    "naam": "Primaire behandeling"
+  },
+  "45": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "beleid-bij-mcrpc-post-chemo",
+    "naam": "Beleid bij mCRPC post-chemo"
+  },
+  "46": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "beleid-mcrpc-pre-chemo",
+    "naam": "Beleid mCRPC pre-chemo"
+  },
+  "47": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "behandeling-recidief",
+    "naam": "Behandeling recidief"
+  },
+  "48": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "beleid-na-uitslag-psa",
+    "naam": "Beleid na uitslag PSA"
+  },
+  "49": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "beleid-na-biopt",
+    "naam": "Beleid na biopt"
+  },
+  "50": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "uitslag-na-mri-en-negatief-biopt",
+    "naam": "Uitslag na MRI en negatief biopt"
+  },
+  "51": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "follow-up-na-radicale-prostatectomie",
+    "naam": "Follow-up na radicale prostatectomie"
+  },
+  "53": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "follow-up-na-radiotherapie-en-brachytherapie",
+    "naam": "Follow-up na radiotherapie en brachytherapie"
+  },
+  "54": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "eau-estro-risicogroep",
+    "naam": "EAU/ESTRO Risicogroep"
+  },
+  "55": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "follow-up-onder-hormonale-therapie",
+    "naam": "Follow-up onder hormonale therapie"
+  },
   "236": {
     "tumor": "cin-ais-vain",
     "tree": "beleid-tijdens-colposcopie",
@@ -44,6 +119,16 @@
     "tree": "beleid-histologie-primair-onbehandeld-laaggradig",
     "naam": "Beleid na histologie na primair onbehandelde laaggradige afwijking"
   },
+  "406": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "lokale-behandeling",
+    "naam": "Lokale behandeling"
+  },
+  "407": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "behandeling-gemetastaseerde-ziekte",
+    "naam": "Behandeling gemetastaseerde ziekte"
+  },
   "10481": {
     "tumor": "borderline-ovarium",
     "tree": "screening",
@@ -83,6 +168,41 @@
     "tumor": "borderline-ovarium",
     "tree": "secundaire-behandeling-resttumor",
     "naam": "Secundaire behandeling resttumor"
+  },
+  "10544": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "ct",
+    "naam": "cT"
+  },
+  "10545": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "cn",
+    "naam": "cN"
+  },
+  "10546": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "cm",
+    "naam": "cM"
+  },
+  "10549": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "pt",
+    "naam": "pT"
+  },
+  "10550": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "pn",
+    "naam": "pN"
+  },
+  "10580": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "follow-up-schema-2",
+    "naam": "Follow-up schema"
+  },
+  "10582": {
+    "tumor": "prostaatcarcinoom",
+    "tree": "uitgebreidheid-ziekte",
+    "naam": "Uitgebreidheid ziekte"
   },
   "10622": {
     "tumor": "trofoblast",

@@ -171,6 +171,11 @@ const GraphValidator = (function () {
         var bounds = [];
         n.options.forEach(function (o) {
           if (!isObject(o)) return;
+          // "geenGetal": een keuze die geen getal is (bv. "Onbekend"): kiesbaar, maar nooit door een ingevuld getal.
+          if (o.geenGetal === true) {
+            if (RK.some(function (k) { return o[k] !== undefined; })) nodeError(n.id, 'Node "' + n.id + '": option "' + o.value + '" heeft "geenGetal" en toch een bereik.');
+            return;
+          }
           var has = RK.filter(function (k) { return o[k] !== undefined; });
           if (!has.length) { nodeError(n.id, 'Node "' + n.id + '": option "' + o.value + '" heeft geen bereik (gt, gte, lt of lte).'); return; }
           if (has.some(function (k) { return typeof o[k] !== 'number'; })) { nodeError(n.id, 'Node "' + n.id + '": option "' + o.value + '": een bereik moet een getal zijn.'); return; }
