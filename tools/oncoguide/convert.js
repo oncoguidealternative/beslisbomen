@@ -71,6 +71,7 @@ function unitFor(item, cfg) {
   if (/kuren/i.test(name)) return 'kuren';
   if (/ovaria|ovarium/i.test(name)) return 'aantal';
   if (/performance|ecog|who/i.test(name)) return 'score';
+  if (item.type === 3 || /^aantal/i.test(name)) return 'aantal';
   return 'getal';
 }
 
@@ -228,6 +229,15 @@ function convert(exp, cfg, register, bestaand, oudOverzicht) {
         id = slug(label(o.name, cfg));
         Object.assign(n, {type: 'dataItem', label: label(o.name, cfg)});
         n._di = o.dataItem;
+      } else if (o.type === 6) {
+        // Uitkomst van een voorspelmodel (bv. het Briganti-nomogram: "Kans op lymfeklierbetrokkenheid is {result}").
+        // De site rekent het model niet zelf uit: het wordt een vraag waarbij de gebruiker de berekende waarde
+        // invult; de verbindingen met hun bereiken bepalen de route, zoals bij een gewone meting.
+        const model = (exp.predictionModels || []).find(function (m) { return m.outputDataItem && m.outputDataItem.id === o.dataItem; });
+        const base = label(String(o.name).replace(/-\n/g, '').replace(/\s*(is\s*)?\{result\}\s*/g, ' '), cfg).trim();
+        id = slug(base);
+        Object.assign(n, {type: 'dataItem', label: base + (model ? ' (' + model.title + ')' : '')});
+        n._di = o.dataItem;
       } else if (o.type === 5 && isOverview) {
         // Stap in het overzicht: opent de beslisboom (drill), of verwijst als die al eerder in het overzicht staat
         const tg = target(o.referenceId, where);
@@ -271,9 +281,16 @@ function convert(exp, cfg, register, bestaand, oudOverzicht) {
         if (numeric) {
           // Meting: bereik uit min/max
           const r = c.ranges[0], opt = {value: slug(name.replace(/<=/g, 'lte ').replace(/>=/g, 'gte ').replace(/</g, 'lt ').replace(/>/g, 'gt ')), label: name};
-          if (r.min !== '-Infinity' && r.min !== null) opt[r.minInclusive ? 'gte' : 'gt'] = Number(r.min);
-          if (r.max !== 'Infinity' && r.max !== null) opt[r.maxInclusive ? 'lte' : 'lt'] = Number(r.max);
+          if (/^onbekend$/i.test(name.trim())) {
+            // "Onbekend" is geen getal: Oncoguide geeft het toch een bereik (vaak "> 0"), dat met de echte
+            // waarden overlapt. Hier wordt het een keuze zonder bereik.
+            opt.geenGetal = true;
+          } else {
+            if (r.min !== '-Infinity' && r.min !== null) opt[r.minInclusive ? 'gte' : 'gt'] = Number(r.min);
+            if (r.max !== 'Infinity' && r.max !== null) opt[r.maxInclusive ? 'lte' : 'lt'] = Number(r.max);
+          }
           from.measure = {unit: unitFor(item, cfg)};
+          if (item.type === 3) from.measure.integer = true;   // Oncoguide-type 3: geheel getal (een aantal)
           from._opts.push(opt);
           e.value = opt.value;
         } else {
@@ -555,7 +572,7 @@ async function main() {
     trees: res.trees
   };
   if (!out.bron.opmerking && exp.source) {
-    out.bron.opmerking = 'Omgezet uit Oncoguide (IKNL, project ' + exp.source.project +
+    out.bron.opmerking = 'Omgezet uit Oncoguide (IKNL' + (exp.source.project ? ', project ' + exp.source.project : '') +
       (exp.source.publishDate ? ', publicatie ' + exp.source.publishDate.slice(0, 10).split('-').reverse().join('-') : '') + ').';
   }
   if (cfg.overzicht) {
