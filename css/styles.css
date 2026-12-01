@@ -1335,3 +1335,9 @@ body[data-page="zorgpad"] { height: 100vh; height: 100dvh; min-height: 0; }
 .tumor-meta:empty { display: none; }
 .tumor-card.is-preparing .tumor-meta { color: #FFD9A8; }
 .tumor-title { min-height: 0; }
+
+/* Onderin het werkvlak geen bronregel, balk "Volgende vraag" en zoomknoppen: die voegen niets toe.
+   (De bron staat in het aanbevelingenoverzicht en achter de knop op de titel; zoomen kan met muis of touchpad.) */
+.st-bron,
+.st-zoom,
+.ns-bar { display: none !important; }
