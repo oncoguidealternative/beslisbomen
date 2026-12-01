@@ -75,6 +75,12 @@
       "titel": "Prostaatcarcinoom",
       "status": "available",
       "vakgebied": "urologie"
+    },
+    {
+      "id": "borstkanker",
+      "titel": "Borstkanker",
+      "status": "available",
+      "vakgebied": "mammachirurgie"
     }
   ]
 }

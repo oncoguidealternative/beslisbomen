@@ -363,7 +363,15 @@ function convert(exp, cfg, register, bestaand, oudOverzicht) {
       if (n._di !== undefined) {
         if (n._opts && n._opts.length) {
           n.interactive = true;
-          if (n.measure) labelRanges(n, where, warnings);
+          if (n.measure) {
+            labelRanges(n, where, warnings);
+            // Label aangepast aan de bron: de tekst op de lijn ook
+            n._opts.forEach(function (o) {
+              if (!o._relabeled) return;
+              delete o._relabeled;
+              edges.forEach(function (e) { if (e.id === o.edge && e.label) e.label = o.label; });
+            });
+          }
           if (n.measure && rangesOverlap(n._opts)) {
             // Overlappende bereiken in de bron (bv. "0" vastgelegd als "> 0" naast "> 1"): een getal zou bij
             // twee keuzes horen. Dan een gewone keuze zonder invoerveld; de inhoud moet worden nagekeken.
@@ -615,11 +623,43 @@ function labelRanges(n, where, warnings) {
     if (rangeText(trial) === rangeText(opt)) return;
     const others = n._opts.filter(function (o) { return o !== opt; });
     if (rangesOverlap(others.concat([trial]))) return;
+    // Laat het label een gat ontstaan dat de bron niet had, dan is het label waarschijnlijk de fout
+    // (bijv. ">= 10" bij een bereik 1-10 naast "0"). Dan blijft het bereik en volgt het label de bron.
+    const integer = !!(n.measure && n.measure.integer);
+    if (!rangesOverlap(n._opts) && rangeGaps(others.concat([trial]), integer) > rangeGaps(n._opts, integer)) {
+      const keys = Object.keys(lr);
+      const fixed = keys.length === 1 && opt[keys[0]] !== undefined
+        ? opt.label.replace(/-?\d+(?:[.,]\d+)?/, String(opt[keys[0]])) : null;
+      warnings.push(where + ': "' + n.label + '", keuze "' + opt.label + '": label past niet bij het bereik in de bron (' +
+        rangeText(opt) + ') en zou een gat geven; bereik uit de bron gehouden' +
+        (fixed && fixed !== opt.label ? ', label wordt "' + fixed + '"' : '') + ' (nakijken)');
+      if (fixed && fixed !== opt.label) { opt.label = fixed; opt._relabeled = true; }
+      return;
+    }
     warnings.push(where + ': "' + n.label + '", keuze "' + opt.label + '": bereik in de bron ' + rangeText(opt) +
       ' aangepast aan het label (' + rangeText(trial) + ')');
     ['gt', 'gte', 'lt', 'lte'].forEach(function (k) { delete opt[k]; });
     ['gt', 'gte', 'lt', 'lte'].forEach(function (k) { if (trial[k] !== undefined) opt[k] = trial[k]; });
   });
+}
+
+/* Hoe groot de gaten tussen de bereiken van een meting samen zijn (bij gehele getallen: het aantal ontbrekende getallen). */
+function rangeGaps(opts, integer) {
+  const b = opts.filter(function (o) { return !o.geenGetal; }).map(function (o) {
+    let lo = o.gt !== undefined ? o.gt : (o.gte !== undefined ? o.gte : -Infinity), loIn = o.gte !== undefined;
+    let hi = o.lt !== undefined ? o.lt : (o.lte !== undefined ? o.lte : Infinity), hiIn = o.lte !== undefined;
+    if (integer) {
+      if (isFinite(lo)) { lo = loIn ? Math.ceil(lo) : Math.floor(lo) + 1; loIn = true; }
+      if (isFinite(hi)) { hi = hiIn ? Math.floor(hi) : Math.ceil(hi) - 1; hiIn = true; }
+    }
+    return {lo: lo, loIn: loIn, hi: hi, hiIn: hiIn};
+  }).sort(function (x, y) { return x.lo - y.lo; });
+  let gaps = 0;
+  for (let i = 1; i < b.length; i++) {
+    const p = b[i - 1], q = b[i];
+    gaps += Math.max(0, integer ? q.lo - p.hi - 1 : q.lo - p.hi);
+  }
+  return gaps;
 }
 
 /* Overlappen de bereiken van een meting? (zelfde logica als de validator) */
