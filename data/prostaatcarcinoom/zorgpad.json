@@ -1,0 +1,6142 @@
+{
+  "id": "prostaatcarcinoom",
+  "titel": "Zorgpad prostaatcarcinoom",
+  "bron": {
+    "richtlijn": "Prostaatcarcinoom",
+    "opmerking": "Omgezet uit Oncoguide (IKNL, publicatie 31-07-2019)."
+  },
+  "overview": {
+    "layout": {
+      "unit": 5,
+      "blockWidth": 40,
+      "blockHeight": 20,
+      "margin": 10
+    },
+    "nodes": [
+      {
+        "type": "title",
+        "label": "Zorgpad Prostaatcarcinoom",
+        "id": "start",
+        "gridX": 135,
+        "gridY": 0
+      },
+      {
+        "label": "Follow-up na radicale prostatectomie",
+        "drill": true,
+        "id": "follow-up-na-radicale-prostatectomie",
+        "gridX": 0,
+        "gridY": 300
+      },
+      {
+        "label": "Follow-up onderzoek",
+        "drill": true,
+        "id": "follow-up-onderzoek",
+        "gridX": 135,
+        "gridY": 270
+      },
+      {
+        "type": "recommendation",
+        "text": "Gemetastaseerd",
+        "height": 20,
+        "id": "aanbeveling-gemetastaseerd",
+        "gridX": 180,
+        "gridY": 150
+      },
+      {
+        "type": "recommendation",
+        "text": "Lokaal /\nLokaal gevorderd",
+        "height": 20,
+        "id": "aanbeveling-lokaal",
+        "gridX": 45,
+        "gridY": 150
+      },
+      {
+        "label": "Primaire behandeling",
+        "drill": true,
+        "id": "primaire-behandeling",
+        "gridX": 135,
+        "gridY": 120
+      },
+      {
+        "label": "Beleid na prostatectomie met of zonder lymfeklierdissectie",
+        "drill": true,
+        "id": "beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+        "gridX": 45,
+        "gridY": 210
+      },
+      {
+        "type": "recommendation",
+        "text": "mCRPC",
+        "height": 20,
+        "id": "aanbeveling-mcrpc",
+        "gridX": 225,
+        "gridY": 330
+      },
+      {
+        "label": "Follow-up na radiotherapie en brachytherapie",
+        "drill": true,
+        "id": "follow-up-na-radiotherapie-en-brachytherapie",
+        "gridX": 135,
+        "gridY": 300
+      },
+      {
+        "label": "Beleid na uitslag PSA",
+        "drill": true,
+        "id": "beleid-na-uitslag-psa",
+        "gridX": 135,
+        "gridY": 30
+      },
+      {
+        "label": "Beleid na biopt",
+        "drill": true,
+        "id": "beleid-na-biopt",
+        "gridX": 135,
+        "gridY": 60
+      },
+      {
+        "type": "recommendation",
+        "text": "Recidief",
+        "height": 20,
+        "id": "aanbeveling-recidief",
+        "gridX": 90,
+        "gridY": 330
+      },
+      {
+        "label": "Beleid bij mCRPC post-chemo",
+        "drill": true,
+        "id": "beleid-bij-mcrpc-post-chemo",
+        "gridX": 225,
+        "gridY": 390
+      },
+      {
+        "label": "Lokale behandeling",
+        "drill": true,
+        "id": "lokale-behandeling",
+        "gridX": 45,
+        "gridY": 180
+      },
+      {
+        "label": "Behandeling gemetastaseerde ziekte",
+        "drill": true,
+        "id": "behandeling-gemetastaseerde-ziekte",
+        "gridX": 180,
+        "gridY": 180
+      },
+      {
+        "label": "Behandeling recidief",
+        "drill": true,
+        "id": "behandeling-recidief",
+        "gridX": 90,
+        "gridY": 360
+      },
+      {
+        "label": "Beleid mCRPC pre-chemo",
+        "drill": true,
+        "id": "beleid-mcrpc-pre-chemo",
+        "gridX": 225,
+        "gridY": 360
+      },
+      {
+        "label": "Uitslag na MRI en negatief biopt",
+        "drill": true,
+        "id": "uitslag-na-mri-en-negatief-biopt",
+        "gridX": 45,
+        "gridY": 90
+      },
+      {
+        "label": "Follow-up schema na primaire behandeling",
+        "drill": true,
+        "id": "follow-up-schema",
+        "gridX": 135,
+        "gridY": 240
+      },
+      {
+        "label": "Follow-up onder hormonale therapie",
+        "drill": true,
+        "id": "follow-up-onder-hormonale-therapie",
+        "gridX": 225,
+        "gridY": 300
+      },
+      {
+        "label": "Best supportive care bij mCRPC",
+        "drill": true,
+        "id": "best-supportive-care-bij-mcrpc",
+        "gridX": 225,
+        "gridY": 420
+      },
+      {
+        "label": "Follow-up schema",
+        "drill": true,
+        "id": "follow-up-schema-2",
+        "gridX": 90,
+        "gridY": 390
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge-follow-up-onder-hormonale-therapie-aanbeveling-mcrpc",
+        "from": "follow-up-onder-hormonale-therapie",
+        "to": "aanbeveling-mcrpc",
+        "arrow": true
+      },
+      {
+        "id": "edge-aanbeveling-mcrpc-beleid-mcrpc-pre-chemo",
+        "from": "aanbeveling-mcrpc",
+        "to": "beleid-mcrpc-pre-chemo",
+        "arrow": true
+      },
+      {
+        "id": "edge-follow-up-na-radicale-prostatectomie-aanbeveling-recidief",
+        "from": "follow-up-na-radicale-prostatectomie",
+        "to": "aanbeveling-recidief",
+        "arrow": true
+      },
+      {
+        "id": "edge-follow-up-onderzoek-follow-up-onder-hormonale-therapie",
+        "from": "follow-up-onderzoek",
+        "to": "follow-up-onder-hormonale-therapie",
+        "arrow": true
+      },
+      {
+        "id": "edge-follow-up-onderzoek-follow-up-na-radiotherapie-en-brachytherapie",
+        "from": "follow-up-onderzoek",
+        "to": "follow-up-na-radiotherapie-en-brachytherapie",
+        "arrow": true
+      },
+      {
+        "id": "edge-follow-up-onderzoek-follow-up-na-radicale-prostatectomie",
+        "from": "follow-up-onderzoek",
+        "to": "follow-up-na-radicale-prostatectomie",
+        "arrow": true
+      },
+      {
+        "id": "edge-follow-up-schema-follow-up-onderzoek",
+        "from": "follow-up-schema",
+        "to": "follow-up-onderzoek",
+        "arrow": true
+      },
+      {
+        "id": "edge-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-follow-up-schema",
+        "from": "beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+        "to": "follow-up-schema",
+        "arrow": true
+      },
+      {
+        "id": "edge-primaire-behandeling-aanbeveling-lokaal",
+        "from": "primaire-behandeling",
+        "to": "aanbeveling-lokaal",
+        "arrow": true
+      },
+      {
+        "id": "edge-aanbeveling-lokaal-lokale-behandeling",
+        "from": "aanbeveling-lokaal",
+        "to": "lokale-behandeling",
+        "arrow": true
+      },
+      {
+        "id": "edge-aanbeveling-gemetastaseerd-behandeling-gemetastaseerde-ziekte",
+        "from": "aanbeveling-gemetastaseerd",
+        "to": "behandeling-gemetastaseerde-ziekte",
+        "arrow": true
+      },
+      {
+        "id": "edge-behandeling-recidief-follow-up-schema-2",
+        "from": "behandeling-recidief",
+        "to": "follow-up-schema-2",
+        "arrow": true
+      },
+      {
+        "id": "edge-beleid-bij-mcrpc-post-chemo-best-supportive-care-bij-mcrpc",
+        "from": "beleid-bij-mcrpc-post-chemo",
+        "to": "best-supportive-care-bij-mcrpc",
+        "arrow": true
+      },
+      {
+        "id": "edge-aanbeveling-recidief-behandeling-recidief",
+        "from": "aanbeveling-recidief",
+        "to": "behandeling-recidief",
+        "arrow": true
+      },
+      {
+        "id": "edge-beleid-mcrpc-pre-chemo-beleid-bij-mcrpc-post-chemo",
+        "from": "beleid-mcrpc-pre-chemo",
+        "to": "beleid-bij-mcrpc-post-chemo",
+        "arrow": true
+      },
+      {
+        "id": "edge-beleid-na-biopt-primaire-behandeling",
+        "from": "beleid-na-biopt",
+        "to": "primaire-behandeling",
+        "arrow": true
+      },
+      {
+        "id": "edge-primaire-behandeling-aanbeveling-gemetastaseerd",
+        "from": "primaire-behandeling",
+        "to": "aanbeveling-gemetastaseerd",
+        "arrow": true
+      },
+      {
+        "id": "edge-behandeling-gemetastaseerde-ziekte-follow-up-schema",
+        "from": "behandeling-gemetastaseerde-ziekte",
+        "to": "follow-up-schema",
+        "arrow": true
+      },
+      {
+        "id": "edge-lokale-behandeling-follow-up-schema",
+        "from": "lokale-behandeling",
+        "to": "follow-up-schema",
+        "arrow": true
+      },
+      {
+        "id": "edge-start-beleid-na-uitslag-psa",
+        "from": "start",
+        "to": "beleid-na-uitslag-psa",
+        "arrow": true
+      },
+      {
+        "id": "edge-lokale-behandeling-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+        "from": "lokale-behandeling",
+        "to": "beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+        "arrow": true
+      },
+      {
+        "id": "edge-uitslag-na-mri-en-negatief-biopt-primaire-behandeling",
+        "from": "uitslag-na-mri-en-negatief-biopt",
+        "to": "primaire-behandeling",
+        "arrow": true
+      },
+      {
+        "id": "edge-follow-up-na-radiotherapie-en-brachytherapie-aanbeveling-recidief",
+        "from": "follow-up-na-radiotherapie-en-brachytherapie",
+        "to": "aanbeveling-recidief",
+        "arrow": true
+      },
+      {
+        "id": "edge-beleid-na-biopt-uitslag-na-mri-en-negatief-biopt",
+        "from": "beleid-na-biopt",
+        "to": "uitslag-na-mri-en-negatief-biopt",
+        "arrow": true
+      },
+      {
+        "id": "edge-beleid-na-uitslag-psa-beleid-na-biopt",
+        "from": "beleid-na-uitslag-psa",
+        "to": "beleid-na-biopt",
+        "arrow": true
+      }
+    ]
+  },
+  "trees": {
+    "follow-up-na-radicale-prostatectomie": {
+      "bron": {
+        "url": "https://www.oncoline.nl/prostaatcarcinoom"
+      },
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Follow-up na radicale prostatectomie",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Eerste verhoogde PSA-waarde na operatie",
+          "id": "eerste-verhoogde-psa-waarde-na-operatie",
+          "gridX": 0,
+          "gridY": 30,
+          "measure": {
+            "unit": "ng/ml"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lt-0-2-ng-ml",
+              "label": "<0.2 ng/ml",
+              "lt": 0.2,
+              "edge": "edge-eerste-verhoogde-psa-waarde-na-operatie-lt-0-2-ng-ml"
+            },
+            {
+              "value": "gte-0-2-ng-ml",
+              "label": ">=0.2 ng/ml",
+              "gte": 0.2,
+              "edge": "edge-eerste-verhoogde-psa-waarde-na-operatie-gte-0-2-ng-ml"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Verdere stijging in PSA-waarde na 2-3 maanden?",
+          "id": "verdere-stijging-in-psa-waarde-na-2-3-maanden",
+          "gridX": 50,
+          "gridY": 65,
+          "measure": {
+            "unit": "ng/ml"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lt-0-2-ng-ml",
+              "label": "<0.2 ng/ml",
+              "lt": 0.2,
+              "edge": "edge-verdere-stijging-in-psa-waarde-na-2-3-maanden-lt-0-2-ng-ml"
+            },
+            {
+              "value": "gte-0-2-ng-ml",
+              "label": ">=0.2 ng/ml",
+              "gte": 0.2,
+              "edge": "edge-verdere-stijging-in-psa-waarde-na-2-3-maanden-gte-0-2-ng-ml"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Vervolg follow-up beleid",
+          "height": 20,
+          "id": "aanbeveling-vervolg-follow-up-beleid",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "PSA bepaling met interval van 2-3 maanden",
+          "height": 20,
+          "id": "aanbeveling-psa-bepaling-met-interval-van-2-3-maanden",
+          "gridX": 50,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling",
+          "gridX": 50,
+          "gridY": 130
+        },
+        {
+          "type": "recommendation",
+          "text": "Aanvullend onderzoek",
+          "height": 20,
+          "id": "aanbeveling-aanvullend-onderzoek",
+          "gridX": 100,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "Behandeling recidief",
+          "to": "behandeling-recidief",
+          "id": "verwijzing-behandeling-recidief",
+          "gridX": 100,
+          "gridY": 130
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-2",
+          "gridX": 0,
+          "gridY": 130
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-eerste-verhoogde-psa-waarde-na-operatie",
+          "from": "titel",
+          "to": "eerste-verhoogde-psa-waarde-na-operatie",
+          "arrow": true
+        },
+        {
+          "id": "edge-eerste-verhoogde-psa-waarde-na-operatie-gte-0-2-ng-ml",
+          "from": "eerste-verhoogde-psa-waarde-na-operatie",
+          "to": "verdere-stijging-in-psa-waarde-na-2-3-maanden",
+          "label": ">=0.2 ng/ml",
+          "value": "gte-0-2-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-eerste-verhoogde-psa-waarde-na-operatie-lt-0-2-ng-ml",
+          "from": "eerste-verhoogde-psa-waarde-na-operatie",
+          "to": "aanbeveling-vervolg-follow-up-beleid",
+          "label": "<0.2 ng/ml",
+          "value": "lt-0-2-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-verdere-stijging-in-psa-waarde-na-2-3-maanden-lt-0-2-ng-ml",
+          "from": "verdere-stijging-in-psa-waarde-na-2-3-maanden",
+          "to": "aanbeveling-psa-bepaling-met-interval-van-2-3-maanden",
+          "label": "<0.2 ng/ml",
+          "value": "lt-0-2-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-psa-bepaling-met-interval-van-2-3-maanden-verwijzing-follow-up-schema-na-primaire-behandeling",
+          "from": "aanbeveling-psa-bepaling-met-interval-van-2-3-maanden",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling",
+          "arrow": true
+        },
+        {
+          "id": "edge-verdere-stijging-in-psa-waarde-na-2-3-maanden-gte-0-2-ng-ml",
+          "from": "verdere-stijging-in-psa-waarde-na-2-3-maanden",
+          "to": "aanbeveling-aanvullend-onderzoek",
+          "label": ">=0.2 ng/ml",
+          "value": "gte-0-2-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-aanvullend-onderzoek-verwijzing-behandeling-recidief",
+          "from": "aanbeveling-aanvullend-onderzoek",
+          "to": "verwijzing-behandeling-recidief",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-vervolg-follow-up-beleid-verwijzing-follow-up-schema-na-primaire-behandeling-2",
+          "from": "aanbeveling-vervolg-follow-up-beleid",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-2",
+          "arrow": true
+        }
+      ]
+    },
+    "follow-up-schema": {
+      "bron": {
+        "url": "https://www.oncoline.nl/prostaatcarcinoom"
+      },
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Follow-up schema",
+          "id": "titel",
+          "gridX": 50,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Follow-up schema:\n6 weken, 3, 6 en 12 maanden\nTot 3 jaar halfjaarlijks\nen van 3-5 jaar jaarlijks",
+          "height": 23,
+          "id": "aanbeveling-6-weken-3-6-en-12-maanden",
+          "gridX": 0,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Follow-up schema:\n6 weken, 3, 6 en 12 maanden\nTot 3 jaar halfjaarlijks\nen van 3-5 jaar jaarlijks",
+          "height": 23,
+          "id": "aanbeveling-6-weken-3-6-en-12-maanden-2",
+          "gridX": 50,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Aanvankelijk 3-maandelijks een controle\nBij stabiele ziekte\n6-maandelijks",
+          "height": 20,
+          "id": "aanbeveling-aanvankelijk-3-maandelijks-een-controle",
+          "gridX": 100,
+          "gridY": 65
+        },
+        {
+          "type": "dataItem",
+          "label": "Primaire behandeling",
+          "id": "primaire-behandeling",
+          "gridX": 50,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "prostatectomie",
+              "label": "Prostatectomie",
+              "edge": "edge-primaire-behandeling-prostatectomie"
+            },
+            {
+              "value": "radiotherapie",
+              "label": "Radiotherapie",
+              "edge": "edge-primaire-behandeling-radiotherapie"
+            },
+            {
+              "value": "brachytherapie",
+              "label": "Brachytherapie",
+              "edge": "edge-primaire-behandeling-radiotherapie"
+            },
+            {
+              "value": "hormonale-therapie",
+              "label": "Hormonale therapie",
+              "edge": "edge-primaire-behandeling-hormonale-therapie"
+            }
+          ]
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up onderzoek",
+          "to": "follow-up-onderzoek",
+          "id": "verwijzing-follow-up-onderzoek",
+          "gridX": 0,
+          "gridY": 98
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up onderzoek",
+          "to": "follow-up-onderzoek",
+          "id": "verwijzing-follow-up-onderzoek-2",
+          "gridX": 50,
+          "gridY": 98
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up onderzoek",
+          "to": "follow-up-onderzoek",
+          "id": "verwijzing-follow-up-onderzoek-3",
+          "gridX": 100,
+          "gridY": 98
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-primaire-behandeling-prostatectomie",
+          "from": "primaire-behandeling",
+          "to": "aanbeveling-6-weken-3-6-en-12-maanden",
+          "label": "Prostatectomie",
+          "value": "prostatectomie",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-primaire-behandeling",
+          "from": "titel",
+          "to": "primaire-behandeling",
+          "arrow": true
+        },
+        {
+          "id": "edge-primaire-behandeling-radiotherapie",
+          "from": "primaire-behandeling",
+          "to": "aanbeveling-6-weken-3-6-en-12-maanden-2",
+          "label": "Radiotherapie, Brachytherapie",
+          "value": [
+            "radiotherapie",
+            "brachytherapie"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-primaire-behandeling-hormonale-therapie",
+          "from": "primaire-behandeling",
+          "to": "aanbeveling-aanvankelijk-3-maandelijks-een-controle",
+          "label": "Hormonale therapie",
+          "value": "hormonale-therapie",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-6-weken-3-6-en-12-maanden-verwijzing-follow-up-onderzoek",
+          "from": "aanbeveling-6-weken-3-6-en-12-maanden",
+          "to": "verwijzing-follow-up-onderzoek",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-6-weken-3-6-en-12-maanden-2-verwijzing-follow-up-onderzoek-2",
+          "from": "aanbeveling-6-weken-3-6-en-12-maanden-2",
+          "to": "verwijzing-follow-up-onderzoek-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-aanvankelijk-3-maandelijks-een-controle-verwijzing-follow-up-onderzoek-3",
+          "from": "aanbeveling-aanvankelijk-3-maandelijks-een-controle",
+          "to": "verwijzing-follow-up-onderzoek-3",
+          "arrow": true
+        }
+      ]
+    },
+    "follow-up-onderzoek": {
+      "bron": {
+        "url": "https://www.oncoline.nl/prostaatcarcinoom"
+      },
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "reference",
+          "label": "Follow-up na radiotherapie en brachytherapie",
+          "to": "follow-up-na-radiotherapie-en-brachytherapie",
+          "id": "verwijzing-follow-up-na-radiotherapie-en-brachytherapie",
+          "gridX": 50,
+          "gridY": 209
+        },
+        {
+          "type": "recommendation",
+          "text": "PSA bepaling",
+          "height": 20,
+          "id": "aanbeveling-psa-bepaling",
+          "gridX": 0,
+          "gridY": 170
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up na radiotherapie en brachytherapie",
+          "to": "follow-up-na-radiotherapie-en-brachytherapie",
+          "id": "verwijzing-follow-up-na-radiotherapie-en-brachytherapie-2",
+          "gridX": 0,
+          "gridY": 209
+        },
+        {
+          "type": "recommendation",
+          "text": "PSA bepaling",
+          "height": 20,
+          "id": "aanbeveling-psa-bepaling-2",
+          "gridX": 100,
+          "gridY": 170
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up na radicale prostatectomie",
+          "to": "follow-up-na-radicale-prostatectomie",
+          "id": "verwijzing-follow-up-na-radicale-prostatectomie",
+          "gridX": 100,
+          "gridY": 209
+        },
+        {
+          "type": "recommendation",
+          "text": "PSA bepaling\nOverweeg Alkalische Fosfatase bepaling\nOverweeg Hemoglobine bepaling\nOverweeg Creatinine bepaling",
+          "height": 29,
+          "id": "aanbeveling-psa-bepaling-3",
+          "gridX": 150,
+          "gridY": 170
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up na radicale prostatectomie",
+          "to": "follow-up-na-radicale-prostatectomie",
+          "id": "verwijzing-follow-up-na-radicale-prostatectomie-2",
+          "gridX": 150,
+          "gridY": 209
+        },
+        {
+          "type": "dataItem",
+          "label": "Geopereerd",
+          "id": "geopereerd",
+          "gridX": 50,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-geopereerd-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-geopereerd-ja"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "cN",
+          "id": "cn",
+          "gridX": 0,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "cnx",
+              "label": "CNX",
+              "edge": "edge-cn-cnx"
+            },
+            {
+              "value": "cn0",
+              "label": "CN0",
+              "edge": "edge-cn-cnx"
+            },
+            {
+              "value": "cn1",
+              "label": "CN1",
+              "edge": "edge-cn-cn1"
+            }
+          ],
+          "subtree": {
+            "tree": "cn",
+            "map": {
+              "aanbeveling-cnx": "cnx",
+              "aanbeveling-cn1": "cn1",
+              "aanbeveling-cn0": "cn0"
+            }
+          }
+        },
+        {
+          "type": "dataItem",
+          "label": "pN",
+          "id": "pn",
+          "gridX": 100,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "pnx",
+              "label": "PNX",
+              "edge": "edge-pn-pnx"
+            },
+            {
+              "value": "pn0",
+              "label": "PN0",
+              "edge": "edge-pn-pnx"
+            },
+            {
+              "value": "pn1",
+              "label": "PN1",
+              "edge": "edge-pn-pn1"
+            }
+          ],
+          "subtree": {
+            "tree": "pn",
+            "map": {
+              "aanbeveling-pnx": "pnx",
+              "aanbeveling-pn1": "pn1",
+              "aanbeveling-pn0": "pn0"
+            }
+          }
+        },
+        {
+          "type": "recommendation",
+          "text": "PSA bepaling\nOverweeg Alkalische Fosfatase bepaling\nOverweeg Hemoglobine bepaling\nOverweeg Creatinine bepaling",
+          "height": 29,
+          "id": "aanbeveling-psa-bepaling-4",
+          "gridX": 50,
+          "gridY": 170
+        },
+        {
+          "type": "title",
+          "label": "Follow-up onderzoek",
+          "id": "titel",
+          "gridX": 50,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "pT",
+          "id": "pt",
+          "gridX": 100,
+          "gridY": 135,
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-pt2-en-ptx",
+              "label": "<= pT2 en pTX",
+              "edge": "edge-pt-lte-pt2-en-ptx"
+            },
+            {
+              "value": "gte-pt3",
+              "label": ">=pT3",
+              "edge": "edge-pt-gte-pt3"
+            }
+          ],
+          "subtree": {
+            "tree": "pt",
+            "map": {
+              "aanbeveling-pt2a": "lte-pt2-en-ptx",
+              "aanbeveling-pt4": "gte-pt3",
+              "aanbeveling-pt3b": "gte-pt3",
+              "aanbeveling-pt3a": "gte-pt3",
+              "aanbeveling-pt3": "gte-pt3",
+              "aanbeveling-pt2b": "lte-pt2-en-ptx",
+              "aanbeveling-pt0": "lte-pt2-en-ptx",
+              "aanbeveling-pt2c": "lte-pt2-en-ptx",
+              "aanbeveling-pt2": "lte-pt2-en-ptx",
+              "aanbeveling-ptx": "lte-pt2-en-ptx"
+            }
+          }
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up onder hormonale therapie",
+          "to": "follow-up-onder-hormonale-therapie",
+          "id": "verwijzing-follow-up-onder-hormonale-therapie",
+          "gridX": 200,
+          "gridY": 209
+        },
+        {
+          "type": "recommendation",
+          "text": "PSA bepaling\nOverweeg Alkalische Fosfatase bepaling\nOverweeg Hemoglobine bepaling\nOverweeg Creatinine bepaling",
+          "height": 29,
+          "id": "aanbeveling-psa-bepaling-5",
+          "gridX": 200,
+          "gridY": 170
+        },
+        {
+          "type": "dataItem",
+          "label": "cT",
+          "id": "ct",
+          "gridX": 0,
+          "gridY": 135,
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-ct2c",
+              "label": "<=cT2C",
+              "edge": "edge-ct-lte-ct2c"
+            },
+            {
+              "value": "gte-ct3",
+              "label": ">=cT3",
+              "edge": "edge-ct-gte-ct3"
+            }
+          ],
+          "subtree": {
+            "tree": "ct",
+            "map": {
+              "aanbeveling-ct4": "gte-ct3",
+              "aanbeveling-ct1c": "lte-ct2c",
+              "aanbeveling-ct1": "lte-ct2c",
+              "aanbeveling-ct1a": "lte-ct2c",
+              "aanbeveling-ct1b": "lte-ct2c",
+              "aanbeveling-ct2": "lte-ct2c",
+              "aanbeveling-ct2a": "lte-ct2c",
+              "aanbeveling-ct0": "lte-ct2c",
+              "aanbeveling-ct2b": "lte-ct2c",
+              "aanbeveling-ct2c": "lte-ct2c",
+              "aanbeveling-ct3": "gte-ct3",
+              "aanbeveling-ct3a": "gte-ct3",
+              "aanbeveling-ct3b": "gte-ct3",
+              "aanbeveling-ctx": "lte-ct2c"
+            }
+          }
+        },
+        {
+          "type": "dataItem",
+          "label": "cM",
+          "id": "cm",
+          "gridX": 50,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "cm0",
+              "label": "CM0",
+              "edge": "edge-cm-cm0"
+            },
+            {
+              "value": "cm1",
+              "label": "CM1",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "cm1a",
+              "label": "CM1a",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "cm1b",
+              "label": "CM1b",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "cm1c",
+              "label": "CM1c",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "pm1",
+              "label": "PM1",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "pm1a",
+              "label": "PM1a",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "pm1b",
+              "label": "PM1b",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "pm1c",
+              "label": "PM1c",
+              "edge": "edge-cm-cm1"
+            }
+          ],
+          "subtree": {
+            "tree": "cm",
+            "map": {
+              "aanbeveling-cm1c": "cm1c",
+              "aanbeveling-cm1b": "cm1b",
+              "aanbeveling-cm1a": "cm1a",
+              "aanbeveling-cm1": "cm1",
+              "aanbeveling-cm0": "cm0"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-aanbeveling-psa-bepaling-5-verwijzing-follow-up-onder-hormonale-therapie",
+          "from": "aanbeveling-psa-bepaling-5",
+          "to": "verwijzing-follow-up-onder-hormonale-therapie",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-psa-bepaling-2-verwijzing-follow-up-na-radicale-prostatectomie",
+          "from": "aanbeveling-psa-bepaling-2",
+          "to": "verwijzing-follow-up-na-radicale-prostatectomie",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-psa-bepaling-3-verwijzing-follow-up-na-radicale-prostatectomie-2",
+          "from": "aanbeveling-psa-bepaling-3",
+          "to": "verwijzing-follow-up-na-radicale-prostatectomie-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-geopereerd-nee",
+          "from": "geopereerd",
+          "to": "cn",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-pt-gte-pt3",
+          "from": "pt",
+          "to": "aanbeveling-psa-bepaling-3",
+          "label": ">=pT3",
+          "value": "gte-pt3",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-cm",
+          "from": "titel",
+          "to": "cm",
+          "arrow": true
+        },
+        {
+          "id": "edge-pt-lte-pt2-en-ptx",
+          "from": "pt",
+          "to": "aanbeveling-psa-bepaling-2",
+          "label": "<= pT2 en pTX",
+          "value": "lte-pt2-en-ptx",
+          "arrow": true
+        },
+        {
+          "id": "edge-pn-pnx",
+          "from": "pn",
+          "to": "pt",
+          "label": "PNX, pN0",
+          "value": [
+            "pn0",
+            "pnx"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-cm-cm0",
+          "from": "cm",
+          "to": "geopereerd",
+          "label": "CM0",
+          "value": "cm0",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-psa-bepaling-verwijzing-follow-up-na-radiotherapie-en-brachytherapie-2",
+          "from": "aanbeveling-psa-bepaling",
+          "to": "verwijzing-follow-up-na-radiotherapie-en-brachytherapie-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-cm-cm1",
+          "from": "cm",
+          "to": "aanbeveling-psa-bepaling-5",
+          "label": "CM1, pM1",
+          "value": [
+            "pm1a",
+            "pm1b",
+            "pm1c",
+            "pm1",
+            "cm1c",
+            "cm1a",
+            "cm1",
+            "cm1b"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-psa-bepaling-4-verwijzing-follow-up-na-radiotherapie-en-brachytherapie",
+          "from": "aanbeveling-psa-bepaling-4",
+          "to": "verwijzing-follow-up-na-radiotherapie-en-brachytherapie",
+          "arrow": true
+        },
+        {
+          "id": "edge-cn-cn1",
+          "from": "cn",
+          "to": "aanbeveling-psa-bepaling-4",
+          "label": "CN1",
+          "value": "cn1",
+          "arrow": true
+        },
+        {
+          "id": "edge-ct-gte-ct3",
+          "from": "ct",
+          "to": "aanbeveling-psa-bepaling-4",
+          "label": ">=cT3",
+          "value": "gte-ct3",
+          "arrow": true
+        },
+        {
+          "id": "edge-pn-pn1",
+          "from": "pn",
+          "to": "aanbeveling-psa-bepaling-3",
+          "label": "PN1",
+          "value": "pn1",
+          "arrow": true
+        },
+        {
+          "id": "edge-geopereerd-ja",
+          "from": "geopereerd",
+          "to": "pn",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-ct-lte-ct2c",
+          "from": "ct",
+          "to": "aanbeveling-psa-bepaling",
+          "label": "<=cT2C",
+          "value": "lte-ct2c",
+          "arrow": true
+        },
+        {
+          "id": "edge-cn-cnx",
+          "from": "cn",
+          "to": "ct",
+          "label": "CNX, cN0",
+          "value": [
+            "cnx",
+            "cn0"
+          ],
+          "arrow": true
+        }
+      ]
+    },
+    "follow-up-na-radiotherapie-en-brachytherapie": {
+      "bron": {
+        "url": "https://www.oncoline.nl/prostaatcarcinoom"
+      },
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Follow-up na radiotherapie en brachytherapie",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "PSA boven nadir",
+          "id": "psa-boven-nadir",
+          "gridX": 0,
+          "gridY": 30,
+          "measure": {
+            "unit": "ng/ml"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lt-2-ng-ml",
+              "label": "<2 ng/ml",
+              "lt": 2,
+              "edge": "edge-psa-boven-nadir-lt-2-ng-ml"
+            },
+            {
+              "value": "gte-2-ng-ml",
+              "label": ">=2 ng/ml",
+              "gte": 2,
+              "edge": "edge-psa-boven-nadir-gte-2-ng-ml"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Vervolg follow-up beleid",
+          "height": 20,
+          "id": "aanbeveling-vervolg-follow-up-beleid",
+          "gridX": 0,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Overweeg aanvullend onderzoek indien het resultaat consequenties heeft voor behandeling",
+          "height": 20,
+          "id": "aanbeveling-overweeg-aanvullend-onderzoek-indien-het",
+          "gridX": 50,
+          "gridY": 65
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling",
+          "gridX": 0,
+          "gridY": 95
+        },
+        {
+          "type": "reference",
+          "label": "Behandeling recidief",
+          "to": "behandeling-recidief",
+          "id": "verwijzing-behandeling-recidief",
+          "gridX": 50,
+          "gridY": 95
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-psa-boven-nadir",
+          "from": "titel",
+          "to": "psa-boven-nadir",
+          "arrow": true
+        },
+        {
+          "id": "edge-psa-boven-nadir-lt-2-ng-ml",
+          "from": "psa-boven-nadir",
+          "to": "aanbeveling-vervolg-follow-up-beleid",
+          "label": "<2 ng/ml",
+          "value": "lt-2-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-psa-boven-nadir-gte-2-ng-ml",
+          "from": "psa-boven-nadir",
+          "to": "aanbeveling-overweeg-aanvullend-onderzoek-indien-het",
+          "label": ">=2 ng/ml",
+          "value": "gte-2-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-vervolg-follow-up-beleid-verwijzing-follow-up-schema-na-primaire-behandeling",
+          "from": "aanbeveling-vervolg-follow-up-beleid",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-overweeg-aanvullend-onderzoek-indien-het-verwijzing-behandeling-recidief",
+          "from": "aanbeveling-overweeg-aanvullend-onderzoek-indien-het",
+          "to": "verwijzing-behandeling-recidief",
+          "arrow": true
+        }
+      ]
+    },
+    "behandeling-recidief": {
+      "bron": {
+        "url": "https://www.oncoline.nl/prostaatcarcinoom"
+      },
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "recommendation",
+          "text": "Wait and see\nOF\nHormonale therapie",
+          "height": 20,
+          "id": "aanbeveling-wait-and-see",
+          "gridX": 50,
+          "gridY": 170
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema",
+          "to": "follow-up-schema-2",
+          "id": "verwijzing-follow-up-schema",
+          "gridX": 150,
+          "gridY": 203
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema",
+          "to": "follow-up-schema-2",
+          "id": "verwijzing-follow-up-schema-2",
+          "gridX": 100,
+          "gridY": 203
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema",
+          "to": "follow-up-schema-2",
+          "id": "verwijzing-follow-up-schema-3",
+          "gridX": 50,
+          "gridY": 203
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema",
+          "to": "follow-up-schema-2",
+          "id": "verwijzing-follow-up-schema-4",
+          "gridX": 0,
+          "gridY": 203
+        },
+        {
+          "type": "recommendation",
+          "text": "Radiotherapie (70-78 Gy)\nOF\nHormonale therapie",
+          "height": 20,
+          "id": "aanbeveling-radiotherapie-70-78-gy",
+          "gridX": 200,
+          "gridY": 170
+        },
+        {
+          "type": "recommendation",
+          "text": "Radiotherapie (70-78 Gy)\n{x} Geen hormonale therapie",
+          "height": 20,
+          "id": "aanbeveling-radiotherapie-70-78-gy-2",
+          "gridX": 0,
+          "gridY": 170
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema",
+          "to": "follow-up-schema-2",
+          "id": "verwijzing-follow-up-schema-5",
+          "gridX": 200,
+          "gridY": 203
+        },
+        {
+          "type": "recommendation",
+          "text": "Salvage prostatectomie\nOF\nRadiotherapie",
+          "height": 20,
+          "id": "aanbeveling-salvage-prostatectomie",
+          "gridX": 150,
+          "gridY": 170
+        },
+        {
+          "type": "dataItem",
+          "label": "Primaire behandeling",
+          "id": "primaire-behandeling",
+          "gridX": 100,
+          "gridY": 135,
+          "interactive": true,
+          "options": [
+            {
+              "value": "prostatectomie",
+              "label": "Prostatectomie",
+              "edge": "edge-primaire-behandeling-prostatectomie"
+            },
+            {
+              "value": "radiotherapie-brachytherapie",
+              "label": "Radiotherapie; Brachytherapie",
+              "edge": "edge-primaire-behandeling-radiotherapie-brachytherapie"
+            }
+          ]
+        },
+        {
+          "type": "title",
+          "label": "Behandeling recidief",
+          "id": "titel",
+          "gridX": 110,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Type recidief",
+          "id": "type-recidief",
+          "gridX": 110,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "lokaal-biochemisch",
+              "label": "Lokaal (biochemisch)",
+              "edge": "edge-type-recidief-lokaal-biochemisch"
+            },
+            {
+              "value": "locoregionaal",
+              "label": "Locoregionaal",
+              "edge": "edge-type-recidief-locoregionaal"
+            },
+            {
+              "value": "afstands",
+              "label": "Afstands",
+              "edge": "edge-type-recidief-afstands"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Hormonale therapie",
+          "height": 20,
+          "id": "aanbeveling-hormonale-therapie",
+          "gridX": 250,
+          "gridY": 170
+        },
+        {
+          "type": "dataItem",
+          "label": "Histologie recidief",
+          "id": "histologie-recidief",
+          "gridX": 50,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "maligne",
+              "label": "Maligne",
+              "edge": "edge-histologie-recidief-maligne"
+            },
+            {
+              "value": "benigne-onbekend",
+              "label": "Benigne; Onbekend",
+              "edge": "edge-histologie-recidief-benigne-onbekend"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Levensverwachting",
+          "id": "levensverwachting",
+          "gridX": 50,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "laag",
+              "label": "Laag",
+              "edge": "edge-levensverwachting-laag"
+            },
+            {
+              "value": "hoog",
+              "label": "Hoog",
+              "edge": "edge-levensverwachting-hoog"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Radiotherapie (70-78 Gy)\nOF\nBrachytherapie\n{x} Geen hormonale therapie",
+          "height": 23,
+          "id": "aanbeveling-radiotherapie-70-78-gy-3",
+          "gridX": 100,
+          "gridY": 170
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema",
+          "to": "follow-up-schema-2",
+          "id": "verwijzing-follow-up-schema-6",
+          "gridX": 250,
+          "gridY": 203
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-primaire-behandeling-radiotherapie-brachytherapie",
+          "from": "primaire-behandeling",
+          "to": "aanbeveling-salvage-prostatectomie",
+          "label": "Radiotherapie; Brachytherapie",
+          "value": "radiotherapie-brachytherapie",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-radiotherapie-70-78-gy-3-verwijzing-follow-up-schema-2",
+          "from": "aanbeveling-radiotherapie-70-78-gy-3",
+          "to": "verwijzing-follow-up-schema-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-salvage-prostatectomie-verwijzing-follow-up-schema",
+          "from": "aanbeveling-salvage-prostatectomie",
+          "to": "verwijzing-follow-up-schema",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-radiotherapie-70-78-gy-verwijzing-follow-up-schema-5",
+          "from": "aanbeveling-radiotherapie-70-78-gy",
+          "to": "verwijzing-follow-up-schema-5",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-hormonale-therapie-verwijzing-follow-up-schema-6",
+          "from": "aanbeveling-hormonale-therapie",
+          "to": "verwijzing-follow-up-schema-6",
+          "arrow": true
+        },
+        {
+          "id": "edge-type-recidief-locoregionaal",
+          "from": "type-recidief",
+          "to": "aanbeveling-radiotherapie-70-78-gy",
+          "label": "Locoregionaal",
+          "value": "locoregionaal",
+          "arrow": true
+        },
+        {
+          "id": "edge-histologie-recidief-benigne-onbekend",
+          "from": "histologie-recidief",
+          "to": "aanbeveling-radiotherapie-70-78-gy-2",
+          "label": "Benigne; Onbekend",
+          "value": "benigne-onbekend",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-wait-and-see-verwijzing-follow-up-schema-3",
+          "from": "aanbeveling-wait-and-see",
+          "to": "verwijzing-follow-up-schema-3",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-radiotherapie-70-78-gy-2-verwijzing-follow-up-schema-4",
+          "from": "aanbeveling-radiotherapie-70-78-gy-2",
+          "to": "verwijzing-follow-up-schema-4",
+          "arrow": true
+        },
+        {
+          "id": "edge-levensverwachting-hoog",
+          "from": "levensverwachting",
+          "to": "primaire-behandeling",
+          "label": "Hoog",
+          "value": "hoog",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-type-recidief",
+          "from": "titel",
+          "to": "type-recidief",
+          "arrow": true
+        },
+        {
+          "id": "edge-type-recidief-afstands",
+          "from": "type-recidief",
+          "to": "aanbeveling-hormonale-therapie",
+          "label": "Afstands",
+          "value": "afstands",
+          "arrow": true
+        },
+        {
+          "id": "edge-type-recidief-lokaal-biochemisch",
+          "from": "type-recidief",
+          "to": "histologie-recidief",
+          "label": "Lokaal (biochemisch)",
+          "value": "lokaal-biochemisch",
+          "arrow": true
+        },
+        {
+          "id": "edge-histologie-recidief-maligne",
+          "from": "histologie-recidief",
+          "to": "levensverwachting",
+          "label": "Maligne",
+          "value": "maligne",
+          "arrow": true
+        },
+        {
+          "id": "edge-levensverwachting-laag",
+          "from": "levensverwachting",
+          "to": "aanbeveling-wait-and-see",
+          "label": "Laag",
+          "value": "laag",
+          "arrow": true
+        },
+        {
+          "id": "edge-primaire-behandeling-prostatectomie",
+          "from": "primaire-behandeling",
+          "to": "aanbeveling-radiotherapie-70-78-gy-3",
+          "label": "Prostatectomie",
+          "value": "prostatectomie",
+          "arrow": true
+        }
+      ]
+    },
+    "follow-up-schema-2": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Follow-up schema",
+          "id": "titel",
+          "gridX": 50,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Follow-up schema:\n6 weken, 3, 6 en 12 maanden\nTot 3 jaar halfjaarlijks\nen van 3-5 jaar jaarlijks",
+          "height": 23,
+          "id": "aanbeveling-6-weken-3-6-en-12-maanden",
+          "gridX": 0,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Follow-up schema:\n6 weken, 3, 6 en 12 maanden\nTot 3 jaar halfjaarlijks\nen van 3-5 jaar jaarlijks",
+          "height": 23,
+          "id": "aanbeveling-6-weken-3-6-en-12-maanden-2",
+          "gridX": 50,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Aanvankelijk 3-maandelijks een controle\nBij stabiele ziekte\n6-maandelijks",
+          "height": 20,
+          "id": "aanbeveling-aanvankelijk-3-maandelijks-een-controle",
+          "gridX": 100,
+          "gridY": 65
+        },
+        {
+          "type": "dataItem",
+          "label": "Primaire behandeling",
+          "id": "primaire-behandeling",
+          "gridX": 50,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "prostatectomie",
+              "label": "Prostatectomie",
+              "edge": "edge-primaire-behandeling-prostatectomie"
+            },
+            {
+              "value": "radiotherapie",
+              "label": "Radiotherapie",
+              "edge": "edge-primaire-behandeling-radiotherapie"
+            },
+            {
+              "value": "brachytherapie",
+              "label": "Brachytherapie",
+              "edge": "edge-primaire-behandeling-radiotherapie"
+            },
+            {
+              "value": "hormonale-therapie",
+              "label": "Hormonale therapie",
+              "edge": "edge-primaire-behandeling-hormonale-therapie"
+            }
+          ]
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up onderzoek",
+          "to": "follow-up-onderzoek",
+          "id": "verwijzing-follow-up-onderzoek",
+          "gridX": 0,
+          "gridY": 98
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up onderzoek",
+          "to": "follow-up-onderzoek",
+          "id": "verwijzing-follow-up-onderzoek-2",
+          "gridX": 50,
+          "gridY": 98
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up onderzoek",
+          "to": "follow-up-onderzoek",
+          "id": "verwijzing-follow-up-onderzoek-3",
+          "gridX": 100,
+          "gridY": 98
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-primaire-behandeling-prostatectomie",
+          "from": "primaire-behandeling",
+          "to": "aanbeveling-6-weken-3-6-en-12-maanden",
+          "label": "Prostatectomie",
+          "value": "prostatectomie",
+          "arrow": true
+        },
+        {
+          "id": "edge-primaire-behandeling-radiotherapie",
+          "from": "primaire-behandeling",
+          "to": "aanbeveling-6-weken-3-6-en-12-maanden-2",
+          "label": "Radiotherapie, Brachytherapie",
+          "value": [
+            "radiotherapie",
+            "brachytherapie"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-primaire-behandeling-hormonale-therapie",
+          "from": "primaire-behandeling",
+          "to": "aanbeveling-aanvankelijk-3-maandelijks-een-controle",
+          "label": "Hormonale therapie",
+          "value": "hormonale-therapie",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-6-weken-3-6-en-12-maanden-verwijzing-follow-up-onderzoek",
+          "from": "aanbeveling-6-weken-3-6-en-12-maanden",
+          "to": "verwijzing-follow-up-onderzoek",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-6-weken-3-6-en-12-maanden-2-verwijzing-follow-up-onderzoek-2",
+          "from": "aanbeveling-6-weken-3-6-en-12-maanden-2",
+          "to": "verwijzing-follow-up-onderzoek-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-aanvankelijk-3-maandelijks-een-controle-verwijzing-follow-up-onderzoek-3",
+          "from": "aanbeveling-aanvankelijk-3-maandelijks-een-controle",
+          "to": "verwijzing-follow-up-onderzoek-3",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-primaire-behandeling",
+          "from": "titel",
+          "to": "primaire-behandeling",
+          "arrow": true
+        }
+      ]
+    },
+    "follow-up-onder-hormonale-therapie": {
+      "bron": {
+        "url": "https://www.oncoline.nl/prostaatcarcinoom"
+      },
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Follow-up onder hormonale therapie",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Castratieresistent",
+          "id": "castratieresistent",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-castratieresistent-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-castratieresistent-ja"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Beeldvorming mCRPC",
+          "height": 20,
+          "id": "aanbeveling-beeldvorming-mcrpc",
+          "gridX": 0,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Overweeg orchidectomie\nOF\nWissel van LHRH\n{i} De beslisboom Follow-up onder hormonale therapie wordt opnieuw doorlopen (doorlopende aanbeveling)",
+          "height": 36,
+          "id": "aanbeveling-overweeg-orchidectomie",
+          "gridX": 50,
+          "gridY": 65
+        },
+        {
+          "type": "reference",
+          "label": "Beleid mCRPC pre-chemo",
+          "to": "beleid-mcrpc-pre-chemo",
+          "id": "verwijzing-beleid-mcrpc-pre-chemo",
+          "gridX": 0,
+          "gridY": 95
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-castratieresistent",
+          "from": "titel",
+          "to": "castratieresistent",
+          "arrow": true
+        },
+        {
+          "id": "edge-castratieresistent-ja",
+          "from": "castratieresistent",
+          "to": "aanbeveling-beeldvorming-mcrpc",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-castratieresistent-nee",
+          "from": "castratieresistent",
+          "to": "aanbeveling-overweeg-orchidectomie",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-beeldvorming-mcrpc-verwijzing-beleid-mcrpc-pre-chemo",
+          "from": "aanbeveling-beeldvorming-mcrpc",
+          "to": "verwijzing-beleid-mcrpc-pre-chemo",
+          "arrow": true
+        }
+      ]
+    },
+    "beleid-mcrpc-pre-chemo": {
+      "bron": {
+        "url": "https://www.oncoline.nl/prostaatcarcinoom"
+      },
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "recommendation",
+          "text": "Enzalutamide (160 mg)\nOF\nAbiraterone (1000 mg)\nEN\nPrednison (5 mg bid)\nEN\nGeïndividualiseerde follow-up met bloedonderzoek en beeldvorming",
+          "height": 39,
+          "id": "aanbeveling-enzalutamide-160-mg",
+          "gridX": 100,
+          "gridY": 100
+        },
+        {
+          "type": "title",
+          "label": "Beleid mCRPC pre-chemo",
+          "id": "titel",
+          "gridX": 50,
+          "gridY": 0
+        },
+        {
+          "type": "reference",
+          "label": "Beleid bij mCRPC post-chemo",
+          "to": "beleid-bij-mcrpc-post-chemo",
+          "id": "verwijzing-beleid-bij-mcrpc-post-chemo",
+          "gridX": 0,
+          "gridY": 159
+        },
+        {
+          "type": "recommendation",
+          "text": "Overweeg Radium-223\n(6 injecties met intervallen van 4 weken)\nOF\nDocetaxel (75 mg/m2)\nEN\nPrednison (5 mg bid)\nOF\nAbiraterone (1000 mg)\nEN\nPrednison (5 mg bid)\nOF\nEnzalutamide (160 mg)",
+          "height": 49,
+          "id": "aanbeveling-overweeg-radium-223",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "Beleid bij mCRPC post-chemo",
+          "to": "beleid-bij-mcrpc-post-chemo",
+          "id": "verwijzing-beleid-bij-mcrpc-post-chemo-2",
+          "gridX": 50,
+          "gridY": 159
+        },
+        {
+          "type": "recommendation",
+          "text": "Docetaxel (75 mg/m2)\nEN\nPrednison (5 mg bid)\nOF\nAbiraterone (1000 mg)\nEN\nPrednison (5 mg bid)\nOF\nEnzalutamide (160 mg)",
+          "height": 36,
+          "id": "aanbeveling-docetaxel-75-mg-m2",
+          "gridX": 50,
+          "gridY": 100
+        },
+        {
+          "type": "dataItem",
+          "label": "Chemofit",
+          "id": "chemofit",
+          "gridX": 50,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-chemofit-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-chemofit-ja"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Lokalisatie afstandsmetastasen",
+          "id": "lokalisatie-afstandsmetastasen",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "overig",
+              "label": "Overig",
+              "edge": "edge-lokalisatie-afstandsmetastasen-overig"
+            },
+            {
+              "value": "alleen-bot",
+              "label": "Alleen bot",
+              "edge": "edge-lokalisatie-afstandsmetastasen-alleen-bot"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-chemofit-nee",
+          "from": "chemofit",
+          "to": "aanbeveling-enzalutamide-160-mg",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-chemofit",
+          "from": "titel",
+          "to": "chemofit",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-overweeg-radium-223-verwijzing-beleid-bij-mcrpc-post-chemo",
+          "from": "aanbeveling-overweeg-radium-223",
+          "to": "verwijzing-beleid-bij-mcrpc-post-chemo",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-docetaxel-75-mg-m2-verwijzing-beleid-bij-mcrpc-post-chemo-2",
+          "from": "aanbeveling-docetaxel-75-mg-m2",
+          "to": "verwijzing-beleid-bij-mcrpc-post-chemo-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-chemofit-ja",
+          "from": "chemofit",
+          "to": "lokalisatie-afstandsmetastasen",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-lokalisatie-afstandsmetastasen-alleen-bot",
+          "from": "lokalisatie-afstandsmetastasen",
+          "to": "aanbeveling-overweeg-radium-223",
+          "label": "Alleen bot",
+          "value": "alleen-bot",
+          "arrow": true
+        },
+        {
+          "id": "edge-lokalisatie-afstandsmetastasen-overig",
+          "from": "lokalisatie-afstandsmetastasen",
+          "to": "aanbeveling-docetaxel-75-mg-m2",
+          "label": "Overig",
+          "value": "overig",
+          "arrow": true
+        }
+      ]
+    },
+    "beleid-bij-mcrpc-post-chemo": {
+      "bron": {
+        "url": "https://www.oncoline.nl/prostaatcarcinoom"
+      },
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "reference",
+          "label": "Best supportive care bij mCRPC",
+          "to": "best-supportive-care-bij-mcrpc",
+          "id": "verwijzing-best-supportive-care-bij-mcrpc",
+          "gridX": 50,
+          "gridY": 152
+        },
+        {
+          "type": "reference",
+          "label": "Best supportive care bij mCRPC",
+          "to": "best-supportive-care-bij-mcrpc",
+          "id": "verwijzing-best-supportive-care-bij-mcrpc-2",
+          "gridX": 0,
+          "gridY": 152
+        },
+        {
+          "type": "recommendation",
+          "text": "Cabazitaxel (25 mg /m2)\nEN\nPrednison (5 mg bid)\nOF\nAbiraterone (1000 mg)\nEN\nPrednison (5 mg bid)\nOF\nEnzalutamide (160 mg)",
+          "height": 36,
+          "id": "aanbeveling-cabazitaxel-25-mg-m2",
+          "gridX": 50,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Overweeg Radium-223\nOF\nAbiraterone (1000 mg)\nEN\nPrednison (5 mg bid)\nOF\nEnzalutamide (160 mg)\nOF\nCabazitaxel (25 mg/m2)\nEN\nPrednison (5 mg bid)",
+          "height": 42,
+          "id": "aanbeveling-overweeg-radium-223",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "dataItem",
+          "label": "Responsevaluatie",
+          "id": "responsevaluatie",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "complete-respons",
+              "label": "Complete respons",
+              "edge": "edge-responsevaluatie-aanbeveling-beleid-continueren"
+            },
+            {
+              "value": "partiele-respons",
+              "label": "Partiële respons",
+              "edge": "edge-responsevaluatie-aanbeveling-beleid-continueren"
+            },
+            {
+              "value": "stabiele-ziekte",
+              "label": "Stabiele ziekte",
+              "edge": "edge-responsevaluatie-aanbeveling-beleid-continueren"
+            },
+            {
+              "value": "progressieve-ziekte",
+              "label": "Progressieve ziekte",
+              "edge": "edge-responsevaluatie-progressieve-ziekte"
+            },
+            {
+              "value": "onbekend",
+              "label": "Onbekend",
+              "edge": "edge-responsevaluatie-aanbeveling-beleid-continueren"
+            }
+          ]
+        },
+        {
+          "type": "title",
+          "label": "Beleid bij mCRPC post-chemo",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Beleid continueren\n{i} De beslisboom wordt opnieuw doorlopen",
+          "height": 20,
+          "id": "aanbeveling-beleid-continueren",
+          "gridX": 100,
+          "gridY": 100
+        },
+        {
+          "type": "dataItem",
+          "label": "Lokalisatie afstandsmetastasen",
+          "id": "lokalisatie-afstandsmetastasen",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "overig",
+              "label": "Overig",
+              "edge": "edge-lokalisatie-afstandsmetastasen-overig"
+            },
+            {
+              "value": "alleen-bot",
+              "label": "Alleen bot",
+              "edge": "edge-lokalisatie-afstandsmetastasen-alleen-bot"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-responsevaluatie",
+          "from": "titel",
+          "to": "responsevaluatie",
+          "arrow": true
+        },
+        {
+          "id": "edge-responsevaluatie-aanbeveling-beleid-continueren",
+          "from": "responsevaluatie",
+          "to": "aanbeveling-beleid-continueren",
+          "label": "Partiële respons, Complete respons, Stabiele ziekte, Onbekend",
+          "value": [
+            "stabiele-ziekte",
+            "partiele-respons",
+            "complete-respons",
+            "onbekend"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-cabazitaxel-25-mg-m2-verwijzing-best-supportive-care-bij-mcrpc",
+          "from": "aanbeveling-cabazitaxel-25-mg-m2",
+          "to": "verwijzing-best-supportive-care-bij-mcrpc",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-overweeg-radium-223-verwijzing-best-supportive-care-bij-mcrpc-2",
+          "from": "aanbeveling-overweeg-radium-223",
+          "to": "verwijzing-best-supportive-care-bij-mcrpc-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-responsevaluatie-progressieve-ziekte",
+          "from": "responsevaluatie",
+          "to": "lokalisatie-afstandsmetastasen",
+          "label": "Progressieve ziekte",
+          "value": "progressieve-ziekte",
+          "arrow": true
+        },
+        {
+          "id": "edge-lokalisatie-afstandsmetastasen-alleen-bot",
+          "from": "lokalisatie-afstandsmetastasen",
+          "to": "aanbeveling-overweeg-radium-223",
+          "label": "Alleen bot",
+          "value": "alleen-bot",
+          "arrow": true
+        },
+        {
+          "id": "edge-lokalisatie-afstandsmetastasen-overig",
+          "from": "lokalisatie-afstandsmetastasen",
+          "to": "aanbeveling-cabazitaxel-25-mg-m2",
+          "label": "Overig",
+          "value": "overig",
+          "arrow": true
+        }
+      ]
+    },
+    "best-supportive-care-bij-mcrpc": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "recommendation",
+          "text": "Overdracht naar huisarts en symptoom bestrijding",
+          "height": 20,
+          "id": "aanbeveling-overdracht-naar-huisarts-en-symptoom",
+          "gridX": 0,
+          "gridY": 135
+        },
+        {
+          "type": "recommendation",
+          "text": "Klinische behandeling naar aanleiding van symptomen",
+          "height": 20,
+          "id": "aanbeveling-klinische-behandeling-naar-aanleiding-van",
+          "gridX": 50,
+          "gridY": 135
+        },
+        {
+          "type": "recommendation",
+          "text": "Samarium-153-EDTMP\nOF\nStrontium-89-chloride\nOF\nOverweeg Radiotherapie (eenmaal 8 Gy)\nen oraal Bisfosfonaat\nOF\nZoledronaat\n(4 mg i.v. elke 3-4 weken)\nOF\nDenosumab (120 mg s.c)\nOF\nChirurgie voor gevaar dwarslaesie\nOF\nOverweeg botbescherming\n{x} Geen pamidronaat\n(90 mg i.v.)",
+          "height": 68,
+          "id": "aanbeveling-samarium-153-edtmp",
+          "gridX": 150,
+          "gridY": 135
+        },
+        {
+          "type": "recommendation",
+          "text": "Monitor symptomen",
+          "height": 20,
+          "id": "aanbeveling-monitor-symptomen",
+          "gridX": 100,
+          "gridY": 135
+        },
+        {
+          "type": "dataItem",
+          "label": "Complicatierisico",
+          "id": "complicatierisico",
+          "gridX": 100,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "hoog",
+              "label": "Hoog",
+              "edge": "edge-complicatierisico-hoog"
+            },
+            {
+              "value": "laag",
+              "label": "Laag",
+              "edge": "edge-complicatierisico-laag"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Symptomatisch",
+          "id": "symptomatisch",
+          "gridX": 100,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-symptomatisch-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-symptomatisch-ja"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Symptomatisch",
+          "id": "symptomatisch-2",
+          "gridX": 50,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-symptomatisch-2-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-symptomatisch-2-ja"
+            }
+          ]
+        },
+        {
+          "type": "title",
+          "label": "Best supportive care bij mCRPC",
+          "id": "titel",
+          "gridX": 50,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Lokalisatie afstandsmetastasen",
+          "id": "lokalisatie-afstandsmetastasen",
+          "gridX": 50,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "overig",
+              "label": "Overig",
+              "edge": "edge-lokalisatie-afstandsmetastasen-overig"
+            },
+            {
+              "value": "bot",
+              "label": "Bot",
+              "edge": "edge-lokalisatie-afstandsmetastasen-bot"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-symptomatisch-2-nee",
+          "from": "symptomatisch-2",
+          "to": "aanbeveling-overdracht-naar-huisarts-en-symptoom",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-complicatierisico-hoog",
+          "from": "complicatierisico",
+          "to": "aanbeveling-samarium-153-edtmp",
+          "label": "Hoog",
+          "value": "hoog",
+          "arrow": true
+        },
+        {
+          "id": "edge-complicatierisico-laag",
+          "from": "complicatierisico",
+          "to": "aanbeveling-monitor-symptomen",
+          "label": "Laag",
+          "value": "laag",
+          "arrow": true
+        },
+        {
+          "id": "edge-symptomatisch-nee",
+          "from": "symptomatisch",
+          "to": "complicatierisico",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-symptomatisch-2-ja",
+          "from": "symptomatisch-2",
+          "to": "aanbeveling-klinische-behandeling-naar-aanleiding-van",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-symptomatisch-ja",
+          "from": "symptomatisch",
+          "to": "aanbeveling-samarium-153-edtmp",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-lokalisatie-afstandsmetastasen",
+          "from": "titel",
+          "to": "lokalisatie-afstandsmetastasen",
+          "arrow": true
+        },
+        {
+          "id": "edge-lokalisatie-afstandsmetastasen-overig",
+          "from": "lokalisatie-afstandsmetastasen",
+          "to": "symptomatisch-2",
+          "label": "Overig",
+          "value": "overig",
+          "arrow": true
+        },
+        {
+          "id": "edge-lokalisatie-afstandsmetastasen-bot",
+          "from": "lokalisatie-afstandsmetastasen",
+          "to": "symptomatisch",
+          "label": "Bot",
+          "value": "bot",
+          "arrow": true
+        }
+      ]
+    },
+    "cn": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "cN",
+          "id": "titel",
+          "gridX": 50,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Aantal positieve regionale lymfeklieren",
+          "id": "aantal-positieve-regionale-lymfeklieren",
+          "gridX": 50,
+          "gridY": 30,
+          "measure": {
+            "unit": "aantal",
+            "integer": true
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "onbekend",
+              "label": "Onbekend",
+              "geenGetal": true,
+              "edge": "edge-aantal-positieve-regionale-lymfeklieren-onbekend"
+            },
+            {
+              "value": "lt-0",
+              "label": "<0",
+              "lt": 0,
+              "edge": "edge-aantal-positieve-regionale-lymfeklieren-lt-0"
+            },
+            {
+              "value": "gte-1",
+              "label": ">=1",
+              "gte": 1,
+              "edge": "edge-aantal-positieve-regionale-lymfeklieren-gte-1"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "cNX",
+          "height": 20,
+          "id": "aanbeveling-cnx",
+          "gridX": 0,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "cN1",
+          "height": 20,
+          "id": "aanbeveling-cn1",
+          "gridX": 100,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "cN0",
+          "height": 20,
+          "id": "aanbeveling-cn0",
+          "gridX": 50,
+          "gridY": 65
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-aantal-positieve-regionale-lymfeklieren",
+          "from": "titel",
+          "to": "aantal-positieve-regionale-lymfeklieren",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-positieve-regionale-lymfeklieren-onbekend",
+          "from": "aantal-positieve-regionale-lymfeklieren",
+          "to": "aanbeveling-cnx",
+          "label": "Onbekend",
+          "value": "onbekend",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-positieve-regionale-lymfeklieren-lt-0",
+          "from": "aantal-positieve-regionale-lymfeklieren",
+          "to": "aanbeveling-cn0",
+          "label": "<0",
+          "value": "lt-0",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-positieve-regionale-lymfeklieren-gte-1",
+          "from": "aantal-positieve-regionale-lymfeklieren",
+          "to": "aanbeveling-cn1",
+          "label": ">=1",
+          "value": "gte-1",
+          "arrow": true
+        }
+      ]
+    },
+    "pn": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "pN",
+          "id": "titel",
+          "gridX": 50,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Aantal positieve regionale lymfeklieren",
+          "id": "aantal-positieve-regionale-lymfeklieren",
+          "gridX": 50,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "onbekend",
+              "label": "Onbekend",
+              "edge": "edge-aantal-positieve-regionale-lymfeklieren-onbekend"
+            },
+            {
+              "value": "0",
+              "label": "0",
+              "edge": "edge-aantal-positieve-regionale-lymfeklieren-0"
+            },
+            {
+              "value": "gt-1",
+              "label": ">1",
+              "edge": "edge-aantal-positieve-regionale-lymfeklieren-gt-1"
+            }
+          ],
+          "interactionNote": "Gewone keuze zonder getal: in de bron overlappen de bereiken (optie \"0\" is vastgelegd als \"> 0\", \">1\" sluit 1 klier uit). Inhoudelijk te controleren."
+        },
+        {
+          "type": "recommendation",
+          "text": "pNX",
+          "height": 20,
+          "id": "aanbeveling-pnx",
+          "gridX": 0,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "pN1",
+          "height": 20,
+          "id": "aanbeveling-pn1",
+          "gridX": 100,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "pN0",
+          "height": 20,
+          "id": "aanbeveling-pn0",
+          "gridX": 50,
+          "gridY": 65
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-aantal-positieve-regionale-lymfeklieren",
+          "from": "titel",
+          "to": "aantal-positieve-regionale-lymfeklieren",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-positieve-regionale-lymfeklieren-onbekend",
+          "from": "aantal-positieve-regionale-lymfeklieren",
+          "to": "aanbeveling-pnx",
+          "label": "Onbekend",
+          "value": "onbekend",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-positieve-regionale-lymfeklieren-0",
+          "from": "aantal-positieve-regionale-lymfeklieren",
+          "to": "aanbeveling-pn0",
+          "label": "0",
+          "value": "0",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-positieve-regionale-lymfeklieren-gt-1",
+          "from": "aantal-positieve-regionale-lymfeklieren",
+          "to": "aanbeveling-pn1",
+          "label": ">1",
+          "value": "gt-1",
+          "arrow": true
+        }
+      ]
+    },
+    "pt": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "pT",
+          "id": "titel",
+          "gridX": 150,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Mobiliteit",
+          "id": "mobiliteit",
+          "gridX": 150,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "mobiel",
+              "label": "Mobiel",
+              "edge": "edge-mobiliteit-mobiel"
+            },
+            {
+              "value": "gefixeerd",
+              "label": "Gefixeerd",
+              "edge": "edge-mobiliteit-gefixeerd"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Extra prostatische uitbreiding",
+          "id": "extra-prostatische-uitbreiding",
+          "gridX": 150,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "niet-aangetroffen",
+              "label": "Niet aangetroffen",
+              "edge": "edge-extra-prostatische-uitbreiding-niet-aangetroffen"
+            },
+            {
+              "value": "aanwezig",
+              "label": "Aanwezig",
+              "edge": "edge-extra-prostatische-uitbreiding-aanwezig"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Aantal aangedane kwabben",
+          "id": "aantal-aangedane-kwabben",
+          "gridX": 150,
+          "gridY": 135,
+          "interactive": true,
+          "options": [
+            {
+              "value": "onbekend",
+              "label": "Onbekend",
+              "edge": "edge-aantal-aangedane-kwabben-onbekend"
+            },
+            {
+              "value": "1",
+              "label": "1",
+              "edge": "edge-aantal-aangedane-kwabben-1"
+            },
+            {
+              "value": "2",
+              "label": "2",
+              "edge": "edge-aantal-aangedane-kwabben-2"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Percentage aangedaan weefsel",
+          "id": "percentage-aangedaan-weefsel",
+          "gridX": 150,
+          "gridY": 170,
+          "measure": {
+            "unit": "%"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-50",
+              "label": "<=50 %",
+              "lte": 50,
+              "edge": "edge-percentage-aangedaan-weefsel-lte-50"
+            },
+            {
+              "value": "gt-50",
+              "label": ">50 %",
+              "gt": 50,
+              "edge": "edge-percentage-aangedaan-weefsel-gt-50"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Locatie uitgroei",
+          "id": "locatie-uitgroei",
+          "gridX": 350,
+          "gridY": 135,
+          "interactive": true,
+          "options": [
+            {
+              "value": "onbekend",
+              "label": "Onbekend",
+              "edge": "edge-locatie-uitgroei-onbekend"
+            },
+            {
+              "value": "extracapsulaire-uitbreiding-unilateraal",
+              "label": "Extracapsulaire uitbreiding (unilateraal)",
+              "edge": "edge-locatie-uitgroei-aanbeveling-pt3a"
+            },
+            {
+              "value": "extracapsulaire-uitbreiding-bilateraal",
+              "label": "Extracapsulaire uitbreiding (bilateraal)",
+              "edge": "edge-locatie-uitgroei-aanbeveling-pt3a"
+            },
+            {
+              "value": "microscopic-bladder-neck-involvement",
+              "label": "Microscopic bladder neck involvement",
+              "edge": "edge-locatie-uitgroei-aanbeveling-pt3a"
+            },
+            {
+              "value": "vesicula-seminalis",
+              "label": "Vesicula seminalis",
+              "edge": "edge-locatie-uitgroei-aanbeveling-pt3b"
+            },
+            {
+              "value": "ductus-ejaculatorius",
+              "label": "Ductus ejaculatorius",
+              "edge": "edge-locatie-uitgroei-aanbeveling-pt3b"
+            },
+            {
+              "value": "anders",
+              "label": "Anders",
+              "edge": "edge-locatie-uitgroei-anders"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "pT2A",
+          "height": 20,
+          "id": "aanbeveling-pt2a",
+          "gridX": 150,
+          "gridY": 205
+        },
+        {
+          "type": "recommendation",
+          "text": "pT4",
+          "height": 20,
+          "id": "aanbeveling-pt4",
+          "gridX": 450,
+          "gridY": 205
+        },
+        {
+          "type": "recommendation",
+          "text": "pT3B",
+          "height": 20,
+          "id": "aanbeveling-pt3b",
+          "gridX": 400,
+          "gridY": 205
+        },
+        {
+          "type": "recommendation",
+          "text": "pT3A",
+          "height": 20,
+          "id": "aanbeveling-pt3a",
+          "gridX": 350,
+          "gridY": 205
+        },
+        {
+          "type": "recommendation",
+          "text": "pT3",
+          "height": 20,
+          "id": "aanbeveling-pt3",
+          "gridX": 300,
+          "gridY": 205
+        },
+        {
+          "type": "recommendation",
+          "text": "pT2B",
+          "height": 20,
+          "id": "aanbeveling-pt2b",
+          "gridX": 200,
+          "gridY": 205
+        },
+        {
+          "type": "recommendation",
+          "text": "pT0",
+          "height": 20,
+          "id": "aanbeveling-pt0",
+          "gridX": 50,
+          "gridY": 205
+        },
+        {
+          "type": "recommendation",
+          "text": "pT2C",
+          "height": 20,
+          "id": "aanbeveling-pt2c",
+          "gridX": 250,
+          "gridY": 205
+        },
+        {
+          "type": "recommendation",
+          "text": "pT2",
+          "height": 20,
+          "id": "aanbeveling-pt2",
+          "gridX": 100,
+          "gridY": 205
+        },
+        {
+          "type": "dataItem",
+          "label": "Morfologie",
+          "id": "morfologie",
+          "gridX": 150,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "kan-niet-worden-bepaald",
+              "label": "Kan niet worden bepaald",
+              "edge": "edge-morfologie-kan-niet-worden-bepaald"
+            },
+            {
+              "value": "geen-bewijs-voor-maligniteit",
+              "label": "Geen bewijs voor maligniteit",
+              "edge": "edge-morfologie-aanbeveling-pt0"
+            },
+            {
+              "value": "benigne",
+              "label": "Benigne",
+              "edge": "edge-morfologie-aanbeveling-pt0"
+            },
+            {
+              "value": "maligne",
+              "label": "Maligne",
+              "edge": "edge-morfologie-maligne"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "pTX",
+          "height": 20,
+          "id": "aanbeveling-ptx",
+          "gridX": 0,
+          "gridY": 205
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-locatie-uitgroei-aanbeveling-pt3b",
+          "from": "locatie-uitgroei",
+          "to": "aanbeveling-pt3b",
+          "label": "Vesicula seminalis, Ductus ejaculatorius",
+          "value": [
+            "vesicula-seminalis",
+            "ductus-ejaculatorius"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-mobiliteit-mobiel",
+          "from": "mobiliteit",
+          "to": "extra-prostatische-uitbreiding",
+          "label": "Mobiel",
+          "value": "mobiel",
+          "arrow": true
+        },
+        {
+          "id": "edge-extra-prostatische-uitbreiding-niet-aangetroffen",
+          "from": "extra-prostatische-uitbreiding",
+          "to": "aantal-aangedane-kwabben",
+          "label": "Niet aangetroffen",
+          "value": "niet-aangetroffen",
+          "arrow": true
+        },
+        {
+          "id": "edge-extra-prostatische-uitbreiding-aanwezig",
+          "from": "extra-prostatische-uitbreiding",
+          "to": "locatie-uitgroei",
+          "label": "Aanwezig",
+          "value": "aanwezig",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-aangedane-kwabben-1",
+          "from": "aantal-aangedane-kwabben",
+          "to": "percentage-aangedaan-weefsel",
+          "label": "1",
+          "value": "1",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-aangedane-kwabben-onbekend",
+          "from": "aantal-aangedane-kwabben",
+          "to": "aanbeveling-pt2",
+          "label": "Onbekend",
+          "value": "onbekend",
+          "arrow": true
+        },
+        {
+          "id": "edge-locatie-uitgroei-onbekend",
+          "from": "locatie-uitgroei",
+          "to": "aanbeveling-pt3",
+          "label": "Onbekend",
+          "value": "onbekend",
+          "arrow": true
+        },
+        {
+          "id": "edge-morfologie-maligne",
+          "from": "morfologie",
+          "to": "mobiliteit",
+          "label": "Maligne",
+          "value": "maligne",
+          "arrow": true
+        },
+        {
+          "id": "edge-morfologie-aanbeveling-pt0",
+          "from": "morfologie",
+          "to": "aanbeveling-pt0",
+          "label": "Geen bewijs voor maligniteit, Benigne",
+          "value": [
+            "geen-bewijs-voor-maligniteit",
+            "benigne"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-locatie-uitgroei-anders",
+          "from": "locatie-uitgroei",
+          "to": "aanbeveling-pt4",
+          "label": "Anders",
+          "value": "anders",
+          "arrow": true
+        },
+        {
+          "id": "edge-mobiliteit-gefixeerd",
+          "from": "mobiliteit",
+          "to": "aanbeveling-pt4",
+          "label": "Gefixeerd",
+          "value": "gefixeerd",
+          "arrow": true
+        },
+        {
+          "id": "edge-percentage-aangedaan-weefsel-lte-50",
+          "from": "percentage-aangedaan-weefsel",
+          "to": "aanbeveling-pt2a",
+          "label": "<=50 %",
+          "value": "lte-50",
+          "arrow": true
+        },
+        {
+          "id": "edge-percentage-aangedaan-weefsel-gt-50",
+          "from": "percentage-aangedaan-weefsel",
+          "to": "aanbeveling-pt2b",
+          "label": ">50 %",
+          "value": "gt-50",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-morfologie",
+          "from": "titel",
+          "to": "morfologie",
+          "arrow": true
+        },
+        {
+          "id": "edge-morfologie-kan-niet-worden-bepaald",
+          "from": "morfologie",
+          "to": "aanbeveling-ptx",
+          "label": "Kan niet worden bepaald",
+          "value": "kan-niet-worden-bepaald",
+          "arrow": true
+        },
+        {
+          "id": "edge-locatie-uitgroei-aanbeveling-pt3a",
+          "from": "locatie-uitgroei",
+          "to": "aanbeveling-pt3a",
+          "label": "Extracapsulaire uitbreiding (unilateraal of bilateraal, inclusief microscopic bladder neck involvement",
+          "value": [
+            "microscopic-bladder-neck-involvement",
+            "extracapsulaire-uitbreiding-unilateraal",
+            "extracapsulaire-uitbreiding-bilateraal"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-aangedane-kwabben-2",
+          "from": "aantal-aangedane-kwabben",
+          "to": "aanbeveling-pt2c",
+          "label": "2",
+          "value": "2",
+          "arrow": true
+        }
+      ]
+    },
+    "ct": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "dataItem",
+          "label": "Locatie uitgroei",
+          "id": "locatie-uitgroei",
+          "gridX": 500,
+          "gridY": 170,
+          "interactive": true,
+          "options": [
+            {
+              "value": "onbekend",
+              "label": "Onbekend",
+              "edge": "edge-locatie-uitgroei-onbekend"
+            },
+            {
+              "value": "extracapsulaire-uitbreiding-unilateraal-of-bilateraal-inclusief-microscopic-bladder-neck-involvement",
+              "label": "Extracapsulaire uitbreiding (unilateraal of bilateraal) inclusief microscopic bladder neck involvement",
+              "edge": "edge-locatie-uitgroei-extracapsulaire-uitbreiding-unilateraal-of-bilateraal-inclusief-microscopic-bladder-neck-involvement"
+            },
+            {
+              "value": "vesicula-seminalis",
+              "label": "Vesicula seminalis",
+              "edge": "edge-locatie-uitgroei-aanbeveling-ct3b"
+            },
+            {
+              "value": "ductus-ejaculatorius",
+              "label": "Ductus ejaculatorius",
+              "edge": "edge-locatie-uitgroei-aanbeveling-ct3b"
+            },
+            {
+              "value": "anders",
+              "label": "Anders",
+              "edge": "edge-locatie-uitgroei-anders"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Morfologie",
+          "id": "morfologie",
+          "gridX": 350,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "kan-niet-worden-bepaald",
+              "label": "Kan niet worden bepaald",
+              "edge": "edge-morfologie-kan-niet-worden-bepaald"
+            },
+            {
+              "value": "geen-bewijs-voor-maligniteit",
+              "label": "Geen bewijs voor maligniteit",
+              "edge": "edge-morfologie-aanbeveling-ct0"
+            },
+            {
+              "value": "benigne",
+              "label": "Benigne",
+              "edge": "edge-morfologie-aanbeveling-ct0"
+            },
+            {
+              "value": "maligne",
+              "label": "Maligne",
+              "edge": "edge-morfologie-maligne"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "cT4",
+          "height": 20,
+          "id": "aanbeveling-ct4",
+          "gridX": 650,
+          "gridY": 240
+        },
+        {
+          "type": "dataItem",
+          "label": "Mobiliteit",
+          "id": "mobiliteit",
+          "gridX": 350,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "mobiel",
+              "label": "Mobiel",
+              "edge": "edge-mobiliteit-mobiel"
+            },
+            {
+              "value": "gefixeerd",
+              "label": "Gefixeerd",
+              "edge": "edge-mobiliteit-gefixeerd"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Incidentele histologische bevinding",
+          "id": "incidentele-histologische-bevinding",
+          "gridX": 250,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-incidentele-histologische-bevinding-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-incidentele-histologische-bevinding-ja"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Tumorload rereseceerd weefsel",
+          "id": "tumorload-rereseceerd-weefsel",
+          "gridX": 150,
+          "gridY": 135,
+          "measure": {
+            "unit": "%"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "onbekend",
+              "label": "Onbekend",
+              "geenGetal": true,
+              "edge": "edge-tumorload-rereseceerd-weefsel-onbekend"
+            },
+            {
+              "value": "lte-5",
+              "label": "<=5 %",
+              "lte": 5,
+              "edge": "edge-tumorload-rereseceerd-weefsel-lte-5"
+            },
+            {
+              "value": "gt-5",
+              "label": ">5 %",
+              "gt": 5,
+              "edge": "edge-tumorload-rereseceerd-weefsel-gt-5"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "cT1C",
+          "height": 20,
+          "id": "aanbeveling-ct1c",
+          "gridX": 250,
+          "gridY": 240
+        },
+        {
+          "type": "recommendation",
+          "text": "cT1",
+          "height": 20,
+          "id": "aanbeveling-ct1",
+          "gridX": 100,
+          "gridY": 240
+        },
+        {
+          "type": "recommendation",
+          "text": "cT1A",
+          "height": 20,
+          "id": "aanbeveling-ct1a",
+          "gridX": 150,
+          "gridY": 240
+        },
+        {
+          "type": "recommendation",
+          "text": "cT1B",
+          "height": 20,
+          "id": "aanbeveling-ct1b",
+          "gridX": 200,
+          "gridY": 240
+        },
+        {
+          "type": "dataItem",
+          "label": "Aantal aangedane kwabben",
+          "id": "aantal-aangedane-kwabben",
+          "gridX": 350,
+          "gridY": 170,
+          "interactive": true,
+          "options": [
+            {
+              "value": "onbekend",
+              "label": "Onbekend",
+              "edge": "edge-aantal-aangedane-kwabben-onbekend"
+            },
+            {
+              "value": "1",
+              "label": "1",
+              "edge": "edge-aantal-aangedane-kwabben-1"
+            },
+            {
+              "value": "2",
+              "label": "2",
+              "edge": "edge-aantal-aangedane-kwabben-2"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "cT2",
+          "height": 20,
+          "id": "aanbeveling-ct2",
+          "gridX": 300,
+          "gridY": 240
+        },
+        {
+          "type": "recommendation",
+          "text": "cT2A",
+          "height": 20,
+          "id": "aanbeveling-ct2a",
+          "gridX": 350,
+          "gridY": 240
+        },
+        {
+          "type": "dataItem",
+          "label": "Percentage aangedaan weefsel",
+          "id": "percentage-aangedaan-weefsel",
+          "gridX": 350,
+          "gridY": 205,
+          "measure": {
+            "unit": "%"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-50",
+              "label": "<=50 %",
+              "lte": 50,
+              "edge": "edge-percentage-aangedaan-weefsel-lte-50"
+            },
+            {
+              "value": "gt-50",
+              "label": ">50 %",
+              "gt": 50,
+              "edge": "edge-percentage-aangedaan-weefsel-gt-50"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "cT0",
+          "height": 20,
+          "id": "aanbeveling-ct0",
+          "gridX": 50,
+          "gridY": 240
+        },
+        {
+          "type": "recommendation",
+          "text": "cT2B",
+          "height": 20,
+          "id": "aanbeveling-ct2b",
+          "gridX": 400,
+          "gridY": 240
+        },
+        {
+          "type": "recommendation",
+          "text": "cT2C",
+          "height": 20,
+          "id": "aanbeveling-ct2c",
+          "gridX": 450,
+          "gridY": 240
+        },
+        {
+          "type": "recommendation",
+          "text": "cT3",
+          "height": 20,
+          "id": "aanbeveling-ct3",
+          "gridX": 500,
+          "gridY": 240
+        },
+        {
+          "type": "recommendation",
+          "text": "cT3A",
+          "height": 20,
+          "id": "aanbeveling-ct3a",
+          "gridX": 550,
+          "gridY": 240
+        },
+        {
+          "type": "recommendation",
+          "text": "cT3B",
+          "height": 20,
+          "id": "aanbeveling-ct3b",
+          "gridX": 600,
+          "gridY": 240
+        },
+        {
+          "type": "title",
+          "label": "cT",
+          "id": "titel",
+          "gridX": 350,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Extra prostatische uitbreiding",
+          "id": "extra-prostatische-uitbreiding",
+          "gridX": 350,
+          "gridY": 135,
+          "interactive": true,
+          "options": [
+            {
+              "value": "niet-aangetroffen",
+              "label": "Niet aangetroffen",
+              "edge": "edge-extra-prostatische-uitbreiding-niet-aangetroffen"
+            },
+            {
+              "value": "aanwezig",
+              "label": "Aanwezig",
+              "edge": "edge-extra-prostatische-uitbreiding-aanwezig"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Tumor klinisch geobjectiveerd",
+          "id": "tumor-klinisch-geobjectiveerd",
+          "gridX": 350,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-tumor-klinisch-geobjectiveerd-nee"
+            },
+            {
+              "value": "palpabel",
+              "label": "Palpabel",
+              "edge": "edge-tumor-klinisch-geobjectiveerd-mobiliteit"
+            },
+            {
+              "value": "zichtbaar-op-beeldvorming",
+              "label": "Zichtbaar op beeldvorming",
+              "edge": "edge-tumor-klinisch-geobjectiveerd-mobiliteit"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "cTX",
+          "height": 20,
+          "id": "aanbeveling-ctx",
+          "gridX": 0,
+          "gridY": 240
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-tumor-klinisch-geobjectiveerd-nee",
+          "from": "tumor-klinisch-geobjectiveerd",
+          "to": "incidentele-histologische-bevinding",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-morfologie-maligne",
+          "from": "morfologie",
+          "to": "tumor-klinisch-geobjectiveerd",
+          "label": "Maligne",
+          "value": "maligne",
+          "arrow": true
+        },
+        {
+          "id": "edge-morfologie-aanbeveling-ct0",
+          "from": "morfologie",
+          "to": "aanbeveling-ct0",
+          "label": "Geen bewijs voor maligniteit, Benigne",
+          "value": [
+            "benigne",
+            "geen-bewijs-voor-maligniteit"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-morfologie-kan-niet-worden-bepaald",
+          "from": "morfologie",
+          "to": "aanbeveling-ctx",
+          "label": "Kan niet worden bepaald",
+          "value": "kan-niet-worden-bepaald",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-morfologie",
+          "from": "titel",
+          "to": "morfologie",
+          "arrow": true
+        },
+        {
+          "id": "edge-extra-prostatische-uitbreiding-aanwezig",
+          "from": "extra-prostatische-uitbreiding",
+          "to": "locatie-uitgroei",
+          "label": "Aanwezig",
+          "value": "aanwezig",
+          "arrow": true
+        },
+        {
+          "id": "edge-mobiliteit-mobiel",
+          "from": "mobiliteit",
+          "to": "extra-prostatische-uitbreiding",
+          "label": "Mobiel",
+          "value": "mobiel",
+          "arrow": true
+        },
+        {
+          "id": "edge-incidentele-histologische-bevinding-ja",
+          "from": "incidentele-histologische-bevinding",
+          "to": "tumorload-rereseceerd-weefsel",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-incidentele-histologische-bevinding-nee",
+          "from": "incidentele-histologische-bevinding",
+          "to": "aanbeveling-ct1c",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-tumorload-rereseceerd-weefsel-onbekend",
+          "from": "tumorload-rereseceerd-weefsel",
+          "to": "aanbeveling-ct1",
+          "label": "Onbekend",
+          "value": "onbekend",
+          "arrow": true
+        },
+        {
+          "id": "edge-extra-prostatische-uitbreiding-niet-aangetroffen",
+          "from": "extra-prostatische-uitbreiding",
+          "to": "aantal-aangedane-kwabben",
+          "label": "Niet aangetroffen",
+          "value": "niet-aangetroffen",
+          "arrow": true
+        },
+        {
+          "id": "edge-locatie-uitgroei-aanbeveling-ct3b",
+          "from": "locatie-uitgroei",
+          "to": "aanbeveling-ct3b",
+          "label": "Vesicula seminalis, Ductus ejaculatorius",
+          "value": [
+            "vesicula-seminalis",
+            "ductus-ejaculatorius"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-tumor-klinisch-geobjectiveerd-mobiliteit",
+          "from": "tumor-klinisch-geobjectiveerd",
+          "to": "mobiliteit",
+          "label": "Palpabel, Zichtbaar op beeldvorming",
+          "value": [
+            "palpabel",
+            "zichtbaar-op-beeldvorming"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-aangedane-kwabben-onbekend",
+          "from": "aantal-aangedane-kwabben",
+          "to": "aanbeveling-ct2",
+          "label": "Onbekend",
+          "value": "onbekend",
+          "arrow": true
+        },
+        {
+          "id": "edge-mobiliteit-gefixeerd",
+          "from": "mobiliteit",
+          "to": "aanbeveling-ct4",
+          "label": "Gefixeerd",
+          "value": "gefixeerd",
+          "arrow": true
+        },
+        {
+          "id": "edge-locatie-uitgroei-anders",
+          "from": "locatie-uitgroei",
+          "to": "aanbeveling-ct4",
+          "label": "Anders",
+          "value": "anders",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-aangedane-kwabben-1",
+          "from": "aantal-aangedane-kwabben",
+          "to": "percentage-aangedaan-weefsel",
+          "label": "1",
+          "value": "1",
+          "arrow": true
+        },
+        {
+          "id": "edge-percentage-aangedaan-weefsel-gt-50",
+          "from": "percentage-aangedaan-weefsel",
+          "to": "aanbeveling-ct2b",
+          "label": ">50 %",
+          "value": "gt-50",
+          "arrow": true
+        },
+        {
+          "id": "edge-percentage-aangedaan-weefsel-lte-50",
+          "from": "percentage-aangedaan-weefsel",
+          "to": "aanbeveling-ct2a",
+          "label": "<=50 %",
+          "value": "lte-50",
+          "arrow": true
+        },
+        {
+          "id": "edge-locatie-uitgroei-extracapsulaire-uitbreiding-unilateraal-of-bilateraal-inclusief-microscopic-bladder-neck-involvement",
+          "from": "locatie-uitgroei",
+          "to": "aanbeveling-ct3a",
+          "label": "Extracapsulaire uitbreiding (unilateraal of bilateraal) inclusief microscopic bladder neck involvement",
+          "value": "extracapsulaire-uitbreiding-unilateraal-of-bilateraal-inclusief-microscopic-bladder-neck-involvement",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-aangedane-kwabben-2",
+          "from": "aantal-aangedane-kwabben",
+          "to": "aanbeveling-ct2c",
+          "label": "2",
+          "value": "2",
+          "arrow": true
+        },
+        {
+          "id": "edge-locatie-uitgroei-onbekend",
+          "from": "locatie-uitgroei",
+          "to": "aanbeveling-ct3",
+          "label": "Onbekend",
+          "value": "onbekend",
+          "arrow": true
+        },
+        {
+          "id": "edge-tumorload-rereseceerd-weefsel-gt-5",
+          "from": "tumorload-rereseceerd-weefsel",
+          "to": "aanbeveling-ct1b",
+          "label": ">5 %",
+          "value": "gt-5",
+          "arrow": true
+        },
+        {
+          "id": "edge-tumorload-rereseceerd-weefsel-lte-5",
+          "from": "tumorload-rereseceerd-weefsel",
+          "to": "aanbeveling-ct1a",
+          "label": "<=5 %",
+          "value": "lte-5",
+          "arrow": true
+        }
+      ]
+    },
+    "cm": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "recommendation",
+          "text": "cM1c",
+          "height": 20,
+          "id": "aanbeveling-cm1c",
+          "gridX": 200,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "cM1b",
+          "height": 20,
+          "id": "aanbeveling-cm1b",
+          "gridX": 150,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "cM1a",
+          "height": 20,
+          "id": "aanbeveling-cm1a",
+          "gridX": 100,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "cM1",
+          "height": 20,
+          "id": "aanbeveling-cm1",
+          "gridX": 50,
+          "gridY": 100
+        },
+        {
+          "type": "dataItem",
+          "label": "Lokalisatie afstandsmetastasen",
+          "id": "lokalisatie-afstandsmetastasen",
+          "gridX": 100,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "onbekend",
+              "label": "Onbekend",
+              "edge": "edge-lokalisatie-afstandsmetastasen-onbekend"
+            },
+            {
+              "value": "anders",
+              "label": "Anders",
+              "edge": "edge-lokalisatie-afstandsmetastasen-anders"
+            },
+            {
+              "value": "niet-regionale-ymfeklieren",
+              "label": "Niet regionale ymfeklieren",
+              "edge": "edge-lokalisatie-afstandsmetastasen-niet-regionale-ymfeklieren"
+            },
+            {
+              "value": "bot",
+              "label": "Bot",
+              "edge": "edge-lokalisatie-afstandsmetastasen-bot"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Aantal metastasen",
+          "id": "aantal-metastasen",
+          "gridX": 100,
+          "gridY": 30,
+          "measure": {
+            "unit": "aantal",
+            "integer": true
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "0",
+              "label": "0",
+              "lte": 0,
+              "edge": "edge-aantal-metastasen-0"
+            },
+            {
+              "value": "gte-1",
+              "label": ">=1",
+              "gte": 1,
+              "edge": "edge-aantal-metastasen-gte-1"
+            }
+          ]
+        },
+        {
+          "type": "title",
+          "label": "cM",
+          "id": "titel",
+          "gridX": 100,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "cM0",
+          "height": 20,
+          "id": "aanbeveling-cm0",
+          "gridX": 0,
+          "gridY": 100
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-aantal-metastasen",
+          "from": "titel",
+          "to": "aantal-metastasen",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-metastasen-0",
+          "from": "aantal-metastasen",
+          "to": "aanbeveling-cm0",
+          "label": "0",
+          "value": "0",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-metastasen-gte-1",
+          "from": "aantal-metastasen",
+          "to": "lokalisatie-afstandsmetastasen",
+          "label": ">=1",
+          "value": "gte-1",
+          "arrow": true
+        },
+        {
+          "id": "edge-lokalisatie-afstandsmetastasen-onbekend",
+          "from": "lokalisatie-afstandsmetastasen",
+          "to": "aanbeveling-cm1",
+          "label": "Onbekend",
+          "value": "onbekend",
+          "arrow": true
+        },
+        {
+          "id": "edge-lokalisatie-afstandsmetastasen-niet-regionale-ymfeklieren",
+          "from": "lokalisatie-afstandsmetastasen",
+          "to": "aanbeveling-cm1a",
+          "label": "Niet regionale ymfeklieren",
+          "value": "niet-regionale-ymfeklieren",
+          "arrow": true
+        },
+        {
+          "id": "edge-lokalisatie-afstandsmetastasen-anders",
+          "from": "lokalisatie-afstandsmetastasen",
+          "to": "aanbeveling-cm1c",
+          "label": "Anders",
+          "value": "anders",
+          "arrow": true
+        },
+        {
+          "id": "edge-lokalisatie-afstandsmetastasen-bot",
+          "from": "lokalisatie-afstandsmetastasen",
+          "to": "aanbeveling-cm1b",
+          "label": "Bot",
+          "value": "bot",
+          "arrow": true
+        }
+      ]
+    },
+    "primaire-behandeling": {
+      "bron": {
+        "url": "https://www.oncoline.nl/prostaatcarcinoom"
+      },
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "reference",
+          "label": "Behandeling gemetastaseerde ziekte",
+          "to": "behandeling-gemetastaseerde-ziekte",
+          "id": "verwijzing-behandeling-gemetastaseerde-ziekte",
+          "gridX": 50,
+          "gridY": 65
+        },
+        {
+          "type": "reference",
+          "label": "Lokale behandeling",
+          "to": "lokale-behandeling",
+          "id": "verwijzing-lokale-behandeling",
+          "gridX": 0,
+          "gridY": 65
+        },
+        {
+          "type": "dataItem",
+          "label": "cM",
+          "id": "cm",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "cm0",
+              "label": "CM0",
+              "edge": "edge-cm-cm0"
+            },
+            {
+              "value": "cm1",
+              "label": "CM1",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "cm1a",
+              "label": "CM1a",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "cm1b",
+              "label": "CM1b",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "cm1c",
+              "label": "CM1c",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "pm1",
+              "label": "PM1",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "pm1a",
+              "label": "PM1a",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "pm1b",
+              "label": "PM1b",
+              "edge": "edge-cm-cm1"
+            },
+            {
+              "value": "pm1c",
+              "label": "PM1c",
+              "edge": "edge-cm-cm1"
+            }
+          ],
+          "subtree": {
+            "tree": "cm",
+            "map": {
+              "aanbeveling-cm1c": "cm1c",
+              "aanbeveling-cm1b": "cm1b",
+              "aanbeveling-cm1a": "cm1a",
+              "aanbeveling-cm1": "cm1",
+              "aanbeveling-cm0": "cm0"
+            }
+          }
+        },
+        {
+          "type": "title",
+          "label": "Primaire behandeling",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-cm",
+          "from": "titel",
+          "to": "cm",
+          "arrow": true
+        },
+        {
+          "id": "edge-cm-cm0",
+          "from": "cm",
+          "to": "verwijzing-lokale-behandeling",
+          "label": "CM0",
+          "value": "cm0",
+          "arrow": true
+        },
+        {
+          "id": "edge-cm-cm1",
+          "from": "cm",
+          "to": "verwijzing-behandeling-gemetastaseerde-ziekte",
+          "label": "CM1, pM1",
+          "value": [
+            "cm1",
+            "cm1a",
+            "cm1b",
+            "cm1c",
+            "pm1",
+            "pm1a",
+            "pm1b",
+            "pm1c"
+          ],
+          "arrow": true
+        }
+      ]
+    },
+    "behandeling-gemetastaseerde-ziekte": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling",
+          "gridX": 0,
+          "gridY": 172
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-2",
+          "gridX": 50,
+          "gridY": 172
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-3",
+          "gridX": 100,
+          "gridY": 172
+        },
+        {
+          "type": "title",
+          "label": "Behandeling gemetastaseerde ziekte",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Abiraterone\nEN\nAndrogeen deprivatie\nOF\nDocetaxel\nEN\nAndrogeen deprivatie\n{i} gecombineerde androgeen blokkade alleen kortdurend bij preventie flare",
+          "height": 45,
+          "id": "aanbeveling-abiraterone",
+          "gridX": 100,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Androgeen receptor blokker monotherapie\nOF\nOverweeg lokale bestraling primaire tumor\nOF\nGerichte behandeling metastasen\n(dit is op basis van meest recente literatuur)\n{i} gecombineerde androgeen blokkade alleen kortdurend bij preventie flare",
+          "height": 55,
+          "id": "aanbeveling-androgeen-receptor-blokker-monotherapie",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "dataItem",
+          "label": "Aantal botmetastasen",
+          "id": "aantal-botmetastasen",
+          "gridX": 0,
+          "gridY": 30,
+          "measure": {
+            "unit": "aantal",
+            "integer": true
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-3",
+              "label": "<=3",
+              "lte": 3,
+              "edge": "edge-aantal-botmetastasen-lte-3"
+            },
+            {
+              "value": "gte-4",
+              "label": ">=4",
+              "gte": 4,
+              "edge": "edge-aantal-botmetastasen-gte-4"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Androgeen receptor blokker monotherapie\nOF\nOverweeg lokale bestraling primaire tumor\n(dit is op basis van meest recente literatuur)\nOF\nGerichte behandeling metastasen\n(dit is op basis van meest recente literatuur)\n{i} gecombineerde androgeen blokkade alleen kortdurend bij preventie flare",
+          "height": 62,
+          "id": "aanbeveling-androgeen-receptor-blokker-monotherapie-2",
+          "gridX": 50,
+          "gridY": 100
+        },
+        {
+          "type": "dataItem",
+          "label": "Lokalisatie metastasen",
+          "id": "lokalisatie-metastasen",
+          "gridX": 50,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "wervel",
+              "label": "Wervel",
+              "edge": "edge-lokalisatie-metastasen-wervel"
+            },
+            {
+              "value": "bekken",
+              "label": "Bekken",
+              "edge": "edge-lokalisatie-metastasen-wervel"
+            },
+            {
+              "value": "visceraal",
+              "label": "Visceraal",
+              "edge": "edge-lokalisatie-metastasen-wervel"
+            },
+            {
+              "value": "anders",
+              "label": "Anders",
+              "edge": "edge-lokalisatie-metastasen-anders"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-aantal-botmetastasen-lte-3",
+          "from": "aantal-botmetastasen",
+          "to": "aanbeveling-androgeen-receptor-blokker-monotherapie",
+          "label": "<=3",
+          "value": "lte-3",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-aantal-botmetastasen",
+          "from": "titel",
+          "to": "aantal-botmetastasen",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-abiraterone-verwijzing-follow-up-schema-na-primaire-behandeling-3",
+          "from": "aanbeveling-abiraterone",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-3",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-androgeen-receptor-blokker-monotherapie-2-verwijzing-follow-up-schema-na-primaire-behandeling-2",
+          "from": "aanbeveling-androgeen-receptor-blokker-monotherapie-2",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-androgeen-receptor-blokker-monotherapie-verwijzing-follow-up-schema-na-primaire-behandeling",
+          "from": "aanbeveling-androgeen-receptor-blokker-monotherapie",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-botmetastasen-gte-4",
+          "from": "aantal-botmetastasen",
+          "to": "lokalisatie-metastasen",
+          "label": ">=4",
+          "value": "gte-4",
+          "arrow": true
+        },
+        {
+          "id": "edge-lokalisatie-metastasen-anders",
+          "from": "lokalisatie-metastasen",
+          "to": "aanbeveling-androgeen-receptor-blokker-monotherapie-2",
+          "label": "Anders",
+          "value": "anders",
+          "arrow": true
+        },
+        {
+          "id": "edge-lokalisatie-metastasen-wervel",
+          "from": "lokalisatie-metastasen",
+          "to": "aanbeveling-abiraterone",
+          "label": "Wervel, Bekken, Visceraal",
+          "value": [
+            "wervel",
+            "bekken",
+            "visceraal"
+          ],
+          "arrow": true
+        }
+      ]
+    },
+    "lokale-behandeling": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "reference",
+          "label": "Beleid na prostatectomie met of zonder lymfeklierdissectie",
+          "to": "beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+          "id": "verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+          "gridX": 300,
+          "gridY": 235
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling",
+          "gridX": 250,
+          "gridY": 235
+        },
+        {
+          "type": "recommendation",
+          "text": "Waakzaam afwachten",
+          "height": 20,
+          "id": "aanbeveling-waakzaam-afwachten",
+          "gridX": 250,
+          "gridY": 170
+        },
+        {
+          "type": "dataItem",
+          "label": "Levensverwachting",
+          "id": "levensverwachting",
+          "gridX": 100,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "laag",
+              "label": "Laag",
+              "edge": "edge-levensverwachting-laag"
+            },
+            {
+              "value": "hoog",
+              "label": "Hoog",
+              "edge": "edge-levensverwachting-hoog"
+            }
+          ]
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-2",
+          "gridX": 100,
+          "gridY": 235
+        },
+        {
+          "type": "recommendation",
+          "text": "Waakzaam afwachten",
+          "height": 20,
+          "id": "aanbeveling-waakzaam-afwachten-2",
+          "gridX": 100,
+          "gridY": 170
+        },
+        {
+          "type": "reference",
+          "label": "Beleid na prostatectomie met of zonder lymfeklierdissectie",
+          "to": "beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+          "id": "verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-2",
+          "gridX": 350,
+          "gridY": 235
+        },
+        {
+          "type": "recommendation",
+          "text": "Radicale prostatectomie\nOF\nBrachytherapie\n(low-dose)\nOF\nUitwendige radiotherapie\nEN\nLymfeklierdissectie\nOF\nActieve surveillance\nOF\nRadiotherapie\nEN\nHormonale therapie",
+          "height": 52,
+          "id": "aanbeveling-radicale-prostatectomie",
+          "gridX": 200,
+          "gridY": 170
+        },
+        {
+          "type": "dataItem",
+          "label": "Kans op lymfklierbetrokkenheid (Briganti)",
+          "id": "kans-op-lymfklierbetrokkenheid",
+          "gridX": 150,
+          "gridY": 135,
+          "measure": {
+            "unit": "%"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lt-5",
+              "label": "<5 %",
+              "lt": 5,
+              "edge": "edge-kans-op-lymfklierbetrokkenheid-lt-5"
+            },
+            {
+              "value": "gte-5",
+              "label": ">=5 %",
+              "gte": 5,
+              "edge": "edge-kans-op-lymfklierbetrokkenheid-gte-5"
+            }
+          ]
+        },
+        {
+          "type": "reference",
+          "label": "Beleid na prostatectomie met of zonder lymfeklierdissectie",
+          "to": "beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+          "id": "verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-3",
+          "gridX": 400,
+          "gridY": 235
+        },
+        {
+          "type": "recommendation",
+          "text": "Radicale prostatectomie\n+/- lymfeklierdissectie\nOF\nUitwendige radiotherapie\n+/- lymfeklierdissectie\n+/- (neo-)adjuvante hormonale therapie\nOF\nHormonale therapie\nOF\nWaakzaam afwachten",
+          "height": 42,
+          "id": "aanbeveling-radicale-prostatectomie-2",
+          "gridX": 400,
+          "gridY": 170
+        },
+        {
+          "type": "dataItem",
+          "label": "Levensverwachting",
+          "id": "levensverwachting-2",
+          "gridX": 250,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "laag",
+              "label": "Laag",
+              "edge": "edge-levensverwachting-2-laag"
+            },
+            {
+              "value": "hoog",
+              "label": "Hoog",
+              "edge": "edge-levensverwachting-2-hoog"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Kans op lymfklierbetrokkenheid (Briganti)",
+          "id": "kans-op-lymfklierbetrokkenheid-2",
+          "gridX": 300,
+          "gridY": 135,
+          "measure": {
+            "unit": "%"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lt-5",
+              "label": "<5 %",
+              "lt": 5,
+              "edge": "edge-kans-op-lymfklierbetrokkenheid-2-lt-5"
+            },
+            {
+              "value": "gte-5",
+              "label": ">=5 %",
+              "gte": 5,
+              "edge": "edge-kans-op-lymfklierbetrokkenheid-2-gte-5"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Uitgebreidheid ziekte",
+          "id": "uitgebreidheid-ziekte",
+          "gridX": 200,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "gelokaliseerd",
+              "label": "Gelokaliseerd",
+              "edge": "edge-uitgebreidheid-ziekte-gelokaliseerd"
+            },
+            {
+              "value": "lokaal-gevorderd",
+              "label": "Lokaal gevorderd",
+              "edge": "edge-uitgebreidheid-ziekte-lokaal-gevorderd"
+            }
+          ],
+          "subtree": {
+            "tree": "uitgebreidheid-ziekte",
+            "map": {
+              "aanbeveling-gelokaliseerde-ziekte": "gelokaliseerd",
+              "aanbeveling-lokaal-gevorderd": "lokaal-gevorderd"
+            }
+          }
+        },
+        {
+          "type": "recommendation",
+          "text": "Radicale prostatectomie\nOF\nBrachytherapie\n(low-dose)\nOF\nUitwendige radiotherapie\nOF\nActieve surveillance\nOF\nRadiotherapie\nEN\nHormonale therapie",
+          "height": 46,
+          "id": "aanbeveling-radicale-prostatectomie-3",
+          "gridX": 150,
+          "gridY": 170
+        },
+        {
+          "type": "title",
+          "label": "Lokale behandeling",
+          "id": "titel",
+          "gridX": 200,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Aantal positieve biopten",
+          "id": "aantal-positieve-biopten",
+          "gridX": 50,
+          "gridY": 100,
+          "measure": {
+            "unit": "aantal",
+            "integer": true
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-2",
+              "label": "<=2",
+              "lte": 2,
+              "edge": "edge-aantal-positieve-biopten-lte-2"
+            },
+            {
+              "value": "gte-3",
+              "label": ">=3",
+              "gte": 3,
+              "edge": "edge-aantal-positieve-biopten-gte-3"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Actieve surveillance\n(Gebruik PRIAS protocol)\n{i} Uitleggen aan de patiënt dat kans op significant worden van de tumor erg klein is en dat er bij progressie genezende behandeling kan worden ingesteld.\n{x} Geen waakzaam afwachten",
+          "height": 45,
+          "id": "aanbeveling-actieve-surveillance",
+          "gridX": 0,
+          "gridY": 170
+        },
+        {
+          "type": "dataItem",
+          "label": "EAU/ESTRO Risicogroep",
+          "id": "eau-estro-risicogroep",
+          "gridX": 100,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "laag",
+              "label": "Laag",
+              "edge": "edge-eau-estro-risicogroep-laag"
+            },
+            {
+              "value": "matig",
+              "label": "Matig",
+              "edge": "edge-eau-estro-risicogroep-matig"
+            },
+            {
+              "value": "hoog",
+              "label": "Hoog",
+              "edge": "edge-eau-estro-risicogroep-hoog"
+            }
+          ],
+          "subtree": {
+            "tree": "eau-estro-risicogroep",
+            "map": {
+              "aanbeveling-matig": "matig",
+              "aanbeveling-hoog": "hoog",
+              "aanbeveling-hoog-2": "hoog",
+              "aanbeveling-hoog-3": "hoog",
+              "aanbeveling-matig-2": "matig",
+              "aanbeveling-laag": "laag",
+              "aanbeveling-matig-3": "matig"
+            }
+          }
+        },
+        {
+          "type": "recommendation",
+          "text": "Uitwendige radiotherapie\nEN\n(neo-)adjuvante hormonale therapie\nOF\nBrachytherapie\n(high-dose)\nOF\nRadicale prostatectomie",
+          "height": 36,
+          "id": "aanbeveling-uitwendige-radiotherapie",
+          "gridX": 300,
+          "gridY": 170
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-3",
+          "gridX": 400,
+          "gridY": 265
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-4",
+          "gridX": 300,
+          "gridY": 265
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-5",
+          "gridX": 200,
+          "gridY": 265
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-6",
+          "gridX": 150,
+          "gridY": 265
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-7",
+          "gridX": 50,
+          "gridY": 265
+        },
+        {
+          "type": "reference",
+          "label": "Beleid na prostatectomie met of zonder lymfeklierdissectie",
+          "to": "beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+          "id": "verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-4",
+          "gridX": 150,
+          "gridY": 235
+        },
+        {
+          "type": "reference",
+          "label": "Beleid na prostatectomie met of zonder lymfeklierdissectie",
+          "to": "beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+          "id": "verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-5",
+          "gridX": 200,
+          "gridY": 235
+        },
+        {
+          "type": "reference",
+          "label": "Beleid na prostatectomie met of zonder lymfeklierdissectie",
+          "to": "beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+          "id": "verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-6",
+          "gridX": 50,
+          "gridY": 235
+        },
+        {
+          "type": "recommendation",
+          "text": "Radicale prostatectomie\nOF\nBrachytherapie\nOF\nUitwendige radiotherapie\nOF\nActieve surveillance\nOF\nRadiotherapie\nEN\nHormonale therapie",
+          "height": 42,
+          "id": "aanbeveling-radicale-prostatectomie-4",
+          "gridX": 50,
+          "gridY": 170
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-8",
+          "gridX": 350,
+          "gridY": 265
+        },
+        {
+          "type": "recommendation",
+          "text": "Uitwendige radiotherapie\nEN\n(neo-)adjuvante hormonale therapie\nEN\nLymfeklierdissectie\nOF\nBrachytherapie\n(high-dose)\nEN\nHormonale therapie\nOF\nRadicale prostatectomie\nEN\nLymfeklierdissectie",
+          "height": 55,
+          "id": "aanbeveling-uitwendige-radiotherapie-2",
+          "gridX": 350,
+          "gridY": 170
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-aanbeveling-waakzaam-afwachten-verwijzing-follow-up-schema-na-primaire-behandeling",
+          "from": "aanbeveling-waakzaam-afwachten",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling",
+          "arrow": true
+        },
+        {
+          "id": "edge-kans-op-lymfklierbetrokkenheid-2-gte-5",
+          "from": "kans-op-lymfklierbetrokkenheid-2",
+          "to": "aanbeveling-uitwendige-radiotherapie-2",
+          "label": ">=5 %",
+          "value": "gte-5",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-uitwendige-radiotherapie-verwijzing-follow-up-schema-na-primaire-behandeling-4",
+          "from": "aanbeveling-uitwendige-radiotherapie",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-4",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-uitgebreidheid-ziekte",
+          "from": "titel",
+          "to": "uitgebreidheid-ziekte",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-radicale-prostatectomie-verwijzing-follow-up-schema-na-primaire-behandeling-5",
+          "from": "aanbeveling-radicale-prostatectomie",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-5",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-uitwendige-radiotherapie-2-verwijzing-follow-up-schema-na-primaire-behandeling-8",
+          "from": "aanbeveling-uitwendige-radiotherapie-2",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-8",
+          "arrow": true
+        },
+        {
+          "id": "edge-uitgebreidheid-ziekte-lokaal-gevorderd",
+          "from": "uitgebreidheid-ziekte",
+          "to": "aanbeveling-radicale-prostatectomie-2",
+          "label": "Lokaal gevorderd",
+          "value": "lokaal-gevorderd",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-radicale-prostatectomie-2-verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-3",
+          "from": "aanbeveling-radicale-prostatectomie-2",
+          "to": "verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-3",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-radicale-prostatectomie-3-verwijzing-follow-up-schema-na-primaire-behandeling-6",
+          "from": "aanbeveling-radicale-prostatectomie-3",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-6",
+          "arrow": true
+        },
+        {
+          "id": "edge-kans-op-lymfklierbetrokkenheid-lt-5",
+          "from": "kans-op-lymfklierbetrokkenheid",
+          "to": "aanbeveling-radicale-prostatectomie-3",
+          "label": "<5 %",
+          "value": "lt-5",
+          "arrow": true
+        },
+        {
+          "id": "edge-uitgebreidheid-ziekte-gelokaliseerd",
+          "from": "uitgebreidheid-ziekte",
+          "to": "eau-estro-risicogroep",
+          "label": "Gelokaliseerd",
+          "value": "gelokaliseerd",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-radicale-prostatectomie-4-verwijzing-follow-up-schema-na-primaire-behandeling-7",
+          "from": "aanbeveling-radicale-prostatectomie-4",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-7",
+          "arrow": true
+        },
+        {
+          "id": "edge-eau-estro-risicogroep-matig",
+          "from": "eau-estro-risicogroep",
+          "to": "levensverwachting",
+          "label": "Matig",
+          "value": "matig",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-positieve-biopten-lte-2",
+          "from": "aantal-positieve-biopten",
+          "to": "aanbeveling-actieve-surveillance",
+          "label": "<=2",
+          "value": "lte-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-radicale-prostatectomie-2-verwijzing-follow-up-schema-na-primaire-behandeling-3",
+          "from": "aanbeveling-radicale-prostatectomie-2",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-3",
+          "arrow": true
+        },
+        {
+          "id": "edge-levensverwachting-2-hoog",
+          "from": "levensverwachting-2",
+          "to": "kans-op-lymfklierbetrokkenheid-2",
+          "label": "Hoog",
+          "value": "hoog",
+          "arrow": true
+        },
+        {
+          "id": "edge-eau-estro-risicogroep-laag",
+          "from": "eau-estro-risicogroep",
+          "to": "aantal-positieve-biopten",
+          "label": "Laag",
+          "value": "laag",
+          "arrow": true
+        },
+        {
+          "id": "edge-levensverwachting-hoog",
+          "from": "levensverwachting",
+          "to": "kans-op-lymfklierbetrokkenheid",
+          "label": "Hoog",
+          "value": "hoog",
+          "arrow": true
+        },
+        {
+          "id": "edge-levensverwachting-laag",
+          "from": "levensverwachting",
+          "to": "aanbeveling-waakzaam-afwachten-2",
+          "label": "Laag",
+          "value": "laag",
+          "arrow": true
+        },
+        {
+          "id": "edge-eau-estro-risicogroep-hoog",
+          "from": "eau-estro-risicogroep",
+          "to": "levensverwachting-2",
+          "label": "Hoog",
+          "value": "hoog",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-waakzaam-afwachten-2-verwijzing-follow-up-schema-na-primaire-behandeling-2",
+          "from": "aanbeveling-waakzaam-afwachten-2",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-kans-op-lymfklierbetrokkenheid-2-lt-5",
+          "from": "kans-op-lymfklierbetrokkenheid-2",
+          "to": "aanbeveling-uitwendige-radiotherapie",
+          "label": "<5 %",
+          "value": "lt-5",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-uitwendige-radiotherapie-verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+          "from": "aanbeveling-uitwendige-radiotherapie",
+          "to": "verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-uitwendige-radiotherapie-2-verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-2",
+          "from": "aanbeveling-uitwendige-radiotherapie-2",
+          "to": "verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-aantal-positieve-biopten-gte-3",
+          "from": "aantal-positieve-biopten",
+          "to": "aanbeveling-radicale-prostatectomie-4",
+          "label": ">=3",
+          "value": "gte-3",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-radicale-prostatectomie-4-verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-6",
+          "from": "aanbeveling-radicale-prostatectomie-4",
+          "to": "verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-6",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-radicale-prostatectomie-verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-5",
+          "from": "aanbeveling-radicale-prostatectomie",
+          "to": "verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-5",
+          "arrow": true
+        },
+        {
+          "id": "edge-kans-op-lymfklierbetrokkenheid-gte-5",
+          "from": "kans-op-lymfklierbetrokkenheid",
+          "to": "aanbeveling-radicale-prostatectomie",
+          "label": ">=5 %",
+          "value": "gte-5",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-radicale-prostatectomie-3-verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-4",
+          "from": "aanbeveling-radicale-prostatectomie-3",
+          "to": "verwijzing-beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie-4",
+          "arrow": true
+        },
+        {
+          "id": "edge-levensverwachting-2-laag",
+          "from": "levensverwachting-2",
+          "to": "aanbeveling-waakzaam-afwachten",
+          "label": "Laag",
+          "value": "laag",
+          "arrow": true
+        }
+      ]
+    },
+    "beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "dataItem",
+          "label": "Snijvlakken",
+          "id": "snijvlakken",
+          "gridX": 150,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "vrij",
+              "label": "Vrij",
+              "edge": "edge-snijvlakken-vrij"
+            },
+            {
+              "value": "niet-vrij",
+              "label": "Niet vrij",
+              "edge": "edge-snijvlakken-niet-vrij"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Wait and see\nOF\nRadiotherapie\n{i} in MDO bespreken",
+          "height": 23,
+          "id": "aanbeveling-wait-and-see",
+          "gridX": 50,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling",
+          "gridX": 100,
+          "gridY": 136
+        },
+        {
+          "type": "recommendation",
+          "text": "{x} Geen adjuvante radiotherapie\n{i} in MDO bespreken",
+          "height": 20,
+          "id": "aanbeveling-geen-adjuvante-radiotherapie",
+          "gridX": 100,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-2",
+          "gridX": 50,
+          "gridY": 136
+        },
+        {
+          "type": "dataItem",
+          "label": "Snijvlakken",
+          "id": "snijvlakken-2",
+          "gridX": 50,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "vrij",
+              "label": "Vrij",
+              "edge": "edge-snijvlakken-2-vrij"
+            },
+            {
+              "value": "niet-vrij",
+              "label": "Niet vrij",
+              "edge": "edge-snijvlakken-2-niet-vrij"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "{x} Geen adjuvante radiotherapie\n{i} in MDO bespreken",
+          "height": 20,
+          "id": "aanbeveling-geen-adjuvante-radiotherapie-2",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-3",
+          "gridX": 0,
+          "gridY": 136
+        },
+        {
+          "type": "title",
+          "label": "Beleid na prostatectomie met of zonder lymfeklierdissectie",
+          "id": "titel",
+          "gridX": 100,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "pN",
+          "id": "pn",
+          "gridX": 100,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "pnx",
+              "label": "PNX",
+              "edge": "edge-pn-pnx"
+            },
+            {
+              "value": "pn0",
+              "label": "PN0",
+              "edge": "edge-pn-pn0"
+            },
+            {
+              "value": "pn1",
+              "label": "PN1",
+              "edge": "edge-pn-pn1"
+            }
+          ],
+          "subtree": {
+            "tree": "pn",
+            "map": {
+              "aanbeveling-pnx": "pnx",
+              "aanbeveling-pn1": "pn1",
+              "aanbeveling-pn0": "pn0"
+            }
+          }
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-4",
+          "gridX": 200,
+          "gridY": 136
+        },
+        {
+          "type": "recommendation",
+          "text": "ADT mono\nADT EN Radiotherapie\nOF\nWait and see\n{i} in MDO bespreken",
+          "height": 26,
+          "id": "aanbeveling-adt-mono",
+          "gridX": 200,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up schema na primaire behandeling",
+          "to": "follow-up-schema",
+          "id": "verwijzing-follow-up-schema-na-primaire-behandeling-5",
+          "gridX": 150,
+          "gridY": 136
+        },
+        {
+          "type": "recommendation",
+          "text": "Wait and see\nOF\nRadiotherapie\n{i} in MDO bespreken",
+          "height": 23,
+          "id": "aanbeveling-wait-and-see-2",
+          "gridX": 150,
+          "gridY": 100
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-aanbeveling-adt-mono-verwijzing-follow-up-schema-na-primaire-behandeling-4",
+          "from": "aanbeveling-adt-mono",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-4",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-wait-and-see-2-verwijzing-follow-up-schema-na-primaire-behandeling-5",
+          "from": "aanbeveling-wait-and-see-2",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-5",
+          "arrow": true
+        },
+        {
+          "id": "edge-pn-pn1",
+          "from": "pn",
+          "to": "aanbeveling-adt-mono",
+          "label": "PN1",
+          "value": "pn1",
+          "arrow": true
+        },
+        {
+          "id": "edge-snijvlakken-2-niet-vrij",
+          "from": "snijvlakken-2",
+          "to": "aanbeveling-wait-and-see",
+          "label": "Niet vrij",
+          "value": "niet-vrij",
+          "arrow": true
+        },
+        {
+          "id": "edge-snijvlakken-2-vrij",
+          "from": "snijvlakken-2",
+          "to": "aanbeveling-geen-adjuvante-radiotherapie-2",
+          "label": "Vrij",
+          "value": "vrij",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-geen-adjuvante-radiotherapie-2-verwijzing-follow-up-schema-na-primaire-behandeling-3",
+          "from": "aanbeveling-geen-adjuvante-radiotherapie-2",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-3",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-wait-and-see-verwijzing-follow-up-schema-na-primaire-behandeling-2",
+          "from": "aanbeveling-wait-and-see",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-pn-pnx",
+          "from": "pn",
+          "to": "snijvlakken-2",
+          "label": "PNX",
+          "value": "pnx",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-geen-adjuvante-radiotherapie-verwijzing-follow-up-schema-na-primaire-behandeling",
+          "from": "aanbeveling-geen-adjuvante-radiotherapie",
+          "to": "verwijzing-follow-up-schema-na-primaire-behandeling",
+          "arrow": true
+        },
+        {
+          "id": "edge-snijvlakken-vrij",
+          "from": "snijvlakken",
+          "to": "aanbeveling-geen-adjuvante-radiotherapie",
+          "label": "Vrij",
+          "value": "vrij",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-pn",
+          "from": "titel",
+          "to": "pn",
+          "arrow": true
+        },
+        {
+          "id": "edge-pn-pn0",
+          "from": "pn",
+          "to": "snijvlakken",
+          "label": "PN0",
+          "value": "pn0",
+          "arrow": true
+        },
+        {
+          "id": "edge-snijvlakken-niet-vrij",
+          "from": "snijvlakken",
+          "to": "aanbeveling-wait-and-see-2",
+          "label": "Niet vrij",
+          "value": "niet-vrij",
+          "arrow": true
+        }
+      ]
+    },
+    "uitgebreidheid-ziekte": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Uitgebreidheid ziekte",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "cN",
+          "id": "cn",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "cn0",
+              "label": "CN0",
+              "edge": "edge-cn-cn0"
+            },
+            {
+              "value": "cn1",
+              "label": "CN1",
+              "edge": "edge-cn-cn1"
+            }
+          ],
+          "subtree": {
+            "tree": "cn",
+            "map": {
+              "aanbeveling-cnx": "cn0",
+              "aanbeveling-cn1": "cn1",
+              "aanbeveling-cn0": "cn0"
+            }
+          }
+        },
+        {
+          "type": "dataItem",
+          "label": "cT",
+          "id": "ct",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-ct2",
+              "label": "<=cT2",
+              "edge": "edge-ct-lte-ct2"
+            },
+            {
+              "value": "gte-ct3",
+              "label": ">=cT3",
+              "edge": "edge-ct-gte-ct3"
+            }
+          ],
+          "subtree": {
+            "tree": "ct",
+            "map": {
+              "aanbeveling-ct4": "gte-ct3",
+              "aanbeveling-ct1c": "lte-ct2",
+              "aanbeveling-ct1": "lte-ct2",
+              "aanbeveling-ct1a": "lte-ct2",
+              "aanbeveling-ct1b": "lte-ct2",
+              "aanbeveling-ct2": "lte-ct2",
+              "aanbeveling-ct2a": "lte-ct2",
+              "aanbeveling-ct0": "lte-ct2",
+              "aanbeveling-ct2b": "lte-ct2",
+              "aanbeveling-ct2c": "lte-ct2",
+              "aanbeveling-ct3": "gte-ct3",
+              "aanbeveling-ct3a": "gte-ct3",
+              "aanbeveling-ct3b": "gte-ct3",
+              "aanbeveling-ctx": "lte-ct2"
+            }
+          }
+        },
+        {
+          "type": "recommendation",
+          "text": "Gelokaliseerde ziekte",
+          "height": 20,
+          "id": "aanbeveling-gelokaliseerde-ziekte",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Lokaal gevorderd",
+          "height": 20,
+          "id": "aanbeveling-lokaal-gevorderd",
+          "gridX": 60,
+          "gridY": 100
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-ct-gte-ct3",
+          "from": "ct",
+          "to": "aanbeveling-lokaal-gevorderd",
+          "label": ">=cT3",
+          "value": "gte-ct3",
+          "arrow": true
+        },
+        {
+          "id": "edge-cn-cn1",
+          "from": "cn",
+          "to": "aanbeveling-lokaal-gevorderd",
+          "label": "CN1",
+          "value": "cn1",
+          "arrow": true
+        },
+        {
+          "id": "edge-ct-lte-ct2",
+          "from": "ct",
+          "to": "aanbeveling-gelokaliseerde-ziekte",
+          "label": "<=cT2",
+          "value": "lte-ct2",
+          "arrow": true
+        },
+        {
+          "id": "edge-cn-cn0",
+          "from": "cn",
+          "to": "ct",
+          "label": "CN0",
+          "value": "cn0",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-cn",
+          "from": "titel",
+          "to": "cn",
+          "arrow": true
+        }
+      ]
+    },
+    "eau-estro-risicogroep": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "recommendation",
+          "text": "Matig",
+          "height": 20,
+          "id": "aanbeveling-matig",
+          "gridX": 50,
+          "gridY": 170
+        },
+        {
+          "type": "recommendation",
+          "text": "Hoog",
+          "height": 20,
+          "id": "aanbeveling-hoog",
+          "gridX": 100,
+          "gridY": 170
+        },
+        {
+          "type": "recommendation",
+          "text": "Hoog",
+          "height": 20,
+          "id": "aanbeveling-hoog-2",
+          "gridX": 300,
+          "gridY": 170
+        },
+        {
+          "type": "dataItem",
+          "label": "Gleason score",
+          "id": "gleason-score",
+          "gridX": 250,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-7",
+              "label": "<= 7",
+              "edge": "edge-gleason-score-lte-7"
+            },
+            {
+              "value": "gt-7",
+              "label": ">7",
+              "edge": "edge-gleason-score-gt-7"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "iPSA",
+          "id": "ipsa",
+          "gridX": 150,
+          "gridY": 135,
+          "measure": {
+            "unit": "ng/ml"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-20-ng-ml",
+              "label": "<=20 ng/ml",
+              "lte": 20,
+              "edge": "edge-ipsa-lte-20-ng-ml"
+            },
+            {
+              "value": "gt-20-ng-ml",
+              "label": ">20 ng/ml",
+              "gt": 20,
+              "edge": "edge-ipsa-gt-20-ng-ml"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Hoog",
+          "height": 20,
+          "id": "aanbeveling-hoog-3",
+          "gridX": 200,
+          "gridY": 170
+        },
+        {
+          "type": "recommendation",
+          "text": "Matig",
+          "height": 20,
+          "id": "aanbeveling-matig-2",
+          "gridX": 150,
+          "gridY": 170
+        },
+        {
+          "type": "dataItem",
+          "label": "Gleason score",
+          "id": "gleason-score-2",
+          "gridX": 150,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-6",
+              "label": "<=6",
+              "edge": "edge-gleason-score-2-lte-6"
+            },
+            {
+              "value": "7",
+              "label": "7",
+              "edge": "edge-gleason-score-2-7"
+            },
+            {
+              "value": "gt-7",
+              "label": ">7",
+              "edge": "edge-gleason-score-2-gt-7"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "iPSA",
+          "id": "ipsa-2",
+          "gridX": 250,
+          "gridY": 135,
+          "measure": {
+            "unit": "ng/ml"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-20-ng-ml",
+              "label": "<=20 ng/ml",
+              "lte": 20,
+              "edge": "edge-ipsa-2-lte-20-ng-ml"
+            },
+            {
+              "value": "gt-20-ng-ml",
+              "label": ">20 ng/ml",
+              "gt": 20,
+              "edge": "edge-ipsa-2-gt-20-ng-ml"
+            }
+          ]
+        },
+        {
+          "type": "title",
+          "label": "EAU/ESTRO Risicogroep",
+          "id": "titel",
+          "gridX": 250,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Laag",
+          "height": 20,
+          "id": "aanbeveling-laag",
+          "gridX": 0,
+          "gridY": 170
+        },
+        {
+          "type": "dataItem",
+          "label": "iPSA",
+          "id": "ipsa-3",
+          "gridX": 50,
+          "gridY": 135,
+          "measure": {
+            "unit": "ng/ml"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lt-10ng-ml",
+              "label": "<10ng/ml",
+              "lt": 10,
+              "edge": "edge-ipsa-3-lt-10ng-ml"
+            },
+            {
+              "value": "10-20ng-ml",
+              "label": "10-20ng/ml",
+              "gte": 10,
+              "lte": 20,
+              "edge": "edge-ipsa-3-10-20ng-ml"
+            },
+            {
+              "value": "gt-20ng-ml",
+              "label": ">20ng/ml",
+              "gt": 20,
+              "edge": "edge-ipsa-3-gt-20ng-ml"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "cN",
+          "id": "cn",
+          "gridX": 250,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "cn0",
+              "label": "CN0",
+              "edge": "edge-cn-cn0"
+            },
+            {
+              "value": "cn1",
+              "label": "CN1",
+              "edge": "edge-cn-cn1"
+            }
+          ],
+          "subtree": {
+            "tree": "cn",
+            "map": {
+              "aanbeveling-cnx": "cn0",
+              "aanbeveling-cn1": "cn1",
+              "aanbeveling-cn0": "cn0"
+            }
+          }
+        },
+        {
+          "type": "recommendation",
+          "text": "Lokaal gevorderd",
+          "height": 20,
+          "id": "aanbeveling-lokaal-gevorderd",
+          "gridX": 350,
+          "gridY": 170
+        },
+        {
+          "type": "recommendation",
+          "text": "Matig",
+          "height": 20,
+          "id": "aanbeveling-matig-3",
+          "gridX": 250,
+          "gridY": 170
+        },
+        {
+          "type": "dataItem",
+          "label": "cT",
+          "id": "ct",
+          "gridX": 250,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-ct2a",
+              "label": "<=cT2A",
+              "edge": "edge-ct-lte-ct2a"
+            },
+            {
+              "value": "ct2b",
+              "label": "CT2B",
+              "edge": "edge-ct-ct2b"
+            },
+            {
+              "value": "ct2c",
+              "label": "CT2C",
+              "edge": "edge-ct-ct2c"
+            },
+            {
+              "value": "gte-ct3",
+              "label": ">=cT3",
+              "edge": "edge-ct-gte-ct3"
+            }
+          ],
+          "subtree": {
+            "tree": "ct",
+            "map": {
+              "aanbeveling-ct4": "gte-ct3",
+              "aanbeveling-ct1c": "lte-ct2a",
+              "aanbeveling-ct1": "lte-ct2a",
+              "aanbeveling-ct1a": "lte-ct2a",
+              "aanbeveling-ct1b": "lte-ct2a",
+              "aanbeveling-ct2": "lte-ct2a",
+              "aanbeveling-ct2a": "lte-ct2a",
+              "aanbeveling-ct0": "lte-ct2a",
+              "aanbeveling-ct2b": "ct2b",
+              "aanbeveling-ct2c": "ct2c",
+              "aanbeveling-ct3": "gte-ct3",
+              "aanbeveling-ct3a": "gte-ct3",
+              "aanbeveling-ct3b": "gte-ct3",
+              "aanbeveling-ctx": "lte-ct2a"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-ipsa-gt-20-ng-ml",
+          "from": "ipsa",
+          "to": "aanbeveling-hoog-3",
+          "label": ">20 ng/ml",
+          "value": "gt-20-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-cn-cn1",
+          "from": "cn",
+          "to": "aanbeveling-lokaal-gevorderd",
+          "label": "CN1",
+          "value": "cn1",
+          "arrow": true
+        },
+        {
+          "id": "edge-ipsa-3-lt-10ng-ml",
+          "from": "ipsa-3",
+          "to": "aanbeveling-laag",
+          "label": "<10ng/ml",
+          "value": "lt-10ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-cn",
+          "from": "titel",
+          "to": "cn",
+          "arrow": true
+        },
+        {
+          "id": "edge-ipsa-2-lte-20-ng-ml",
+          "from": "ipsa-2",
+          "to": "aanbeveling-matig-3",
+          "label": "<=20 ng/ml",
+          "value": "lte-20-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-ct-lte-ct2a",
+          "from": "ct",
+          "to": "gleason-score-2",
+          "label": "<=cT2A",
+          "value": "lte-ct2a",
+          "arrow": true
+        },
+        {
+          "id": "edge-gleason-score-2-lte-6",
+          "from": "gleason-score-2",
+          "to": "ipsa-3",
+          "label": "<=6",
+          "value": "lte-6",
+          "arrow": true
+        },
+        {
+          "id": "edge-gleason-score-2-7",
+          "from": "gleason-score-2",
+          "to": "ipsa",
+          "label": "7",
+          "value": "7",
+          "arrow": true
+        },
+        {
+          "id": "edge-ipsa-lte-20-ng-ml",
+          "from": "ipsa",
+          "to": "aanbeveling-matig-2",
+          "label": "<=20 ng/ml",
+          "value": "lte-20-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-gleason-score-2-gt-7",
+          "from": "gleason-score-2",
+          "to": "aanbeveling-hoog-3",
+          "label": ">7",
+          "value": "gt-7",
+          "arrow": true
+        },
+        {
+          "id": "edge-gleason-score-lte-7",
+          "from": "gleason-score",
+          "to": "ipsa-2",
+          "label": "<= 7",
+          "value": "lte-7",
+          "arrow": true
+        },
+        {
+          "id": "edge-ct-ct2b",
+          "from": "ct",
+          "to": "gleason-score",
+          "label": "CT2B",
+          "value": "ct2b",
+          "arrow": true
+        },
+        {
+          "id": "edge-gleason-score-gt-7",
+          "from": "gleason-score",
+          "to": "aanbeveling-hoog-2",
+          "label": ">7",
+          "value": "gt-7",
+          "arrow": true
+        },
+        {
+          "id": "edge-ct-ct2c",
+          "from": "ct",
+          "to": "aanbeveling-hoog-2",
+          "label": "CT2C",
+          "value": "ct2c",
+          "arrow": true
+        },
+        {
+          "id": "edge-ipsa-2-gt-20-ng-ml",
+          "from": "ipsa-2",
+          "to": "aanbeveling-hoog-2",
+          "label": ">20 ng/ml",
+          "value": "gt-20-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-ipsa-3-gt-20ng-ml",
+          "from": "ipsa-3",
+          "to": "aanbeveling-hoog",
+          "label": ">20ng/ml",
+          "value": "gt-20ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-ipsa-3-10-20ng-ml",
+          "from": "ipsa-3",
+          "to": "aanbeveling-matig",
+          "label": "10-20ng/ml",
+          "value": "10-20ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-ct-gte-ct3",
+          "from": "ct",
+          "to": "aanbeveling-lokaal-gevorderd",
+          "label": ">=cT3",
+          "value": "gte-ct3",
+          "arrow": true
+        },
+        {
+          "id": "edge-cn-cn0",
+          "from": "cn",
+          "to": "ct",
+          "label": "CN0",
+          "value": "cn0",
+          "arrow": true
+        }
+      ]
+    },
+    "beleid-na-uitslag-psa": {
+      "bron": {
+        "url": "https://www.oncoline.nl/prostaatcarcinoom"
+      },
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Beleid na uitslag PSA",
+          "id": "titel",
+          "gridX": 100,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "PSA",
+          "id": "psa",
+          "gridX": 100,
+          "gridY": 30,
+          "measure": {
+            "unit": "ng/ml"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lt-2-ng-ml",
+              "label": "<2 ng/ml",
+              "gt": 0,
+              "lt": 2,
+              "edge": "edge-psa-lt-2-ng-ml"
+            },
+            {
+              "value": "2-3-ng-ml",
+              "label": "2-3 ng/ml",
+              "gte": 2,
+              "lte": 3,
+              "edge": "edge-psa-2-3-ng-ml"
+            },
+            {
+              "value": "gt-3-10-ng-ml",
+              "label": ">3-10 ng/ml",
+              "gt": 3,
+              "lte": 10,
+              "edge": "edge-psa-gt-3-10-ng-ml"
+            },
+            {
+              "value": "gt-10-ng-ml",
+              "label": ">10 ng/ml",
+              "gt": 10,
+              "edge": "edge-psa-gt-10-ng-ml"
+            }
+          ]
+        },
+        {
+          "type": "reference",
+          "label": "Beleid na biopt",
+          "to": "beleid-na-biopt",
+          "id": "verwijzing-beleid-na-biopt",
+          "gridX": 200,
+          "gridY": 172
+        },
+        {
+          "type": "reference",
+          "label": "Beleid na biopt",
+          "to": "beleid-na-biopt",
+          "id": "verwijzing-beleid-na-biopt-2",
+          "gridX": 100,
+          "gridY": 172
+        },
+        {
+          "type": "reference",
+          "label": "Beleid na biopt",
+          "to": "beleid-na-biopt",
+          "id": "verwijzing-beleid-na-biopt-3",
+          "gridX": 250,
+          "gridY": 172
+        },
+        {
+          "type": "recommendation",
+          "text": "Overweeg biopten\n{i} Geleid door transrectale grijswaarde echografie\n{x} Geen contrast-\nversterkte echografie\nmet gericht biopten\n{x} Geen histoscanning\nen elastografie\n{x} Geen CT-scan",
+          "height": 42,
+          "id": "aanbeveling-overweeg-biopten",
+          "gridX": 100,
+          "gridY": 100
+        },
+        {
+          "type": "dataItem",
+          "label": "Uitslag prostaatwijzer",
+          "id": "uitslag-prostaatwijzer",
+          "gridX": 200,
+          "gridY": 65,
+          "measure": {
+            "unit": "%"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lt-12-5",
+              "label": "<12.5 %",
+              "lt": 12.5,
+              "edge": "edge-uitslag-prostaatwijzer-lt-12-5"
+            },
+            {
+              "value": "gte-12-5-lt-20",
+              "label": ">=12.5 <20 %",
+              "gte": 12.5,
+              "lt": 20,
+              "edge": "edge-uitslag-prostaatwijzer-gte-12-5-lt-20"
+            },
+            {
+              "value": "gte-20",
+              "label": ">=20 %",
+              "gte": 20,
+              "edge": "edge-uitslag-prostaatwijzer-gte-20"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Risicofactoren",
+          "id": "risicofactoren",
+          "gridX": 50,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-risicofactoren-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-risicofactoren-ja"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Verwijzen naar huisarts\nPSA bepaling\n(binnen 4-8 jaar)\n{x} Geen prostaatbiopsie\nBeslisboom wordt opnieuw doorlopen",
+          "height": 26,
+          "id": "aanbeveling-verwijzen-naar-huisarts",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "Beleid na biopt",
+          "to": "beleid-na-biopt",
+          "id": "verwijzing-beleid-na-biopt-4",
+          "gridX": 300,
+          "gridY": 172
+        },
+        {
+          "type": "recommendation",
+          "text": "Verwijzen naar huisarts\nPSA bepaling\n(binnen 1-2 jaar)\n{x} Geen prostaatbiopsie\nBeslisboom wordt opnieuw doorlopen",
+          "height": 26,
+          "id": "aanbeveling-verwijzen-naar-huisarts-2",
+          "gridX": 50,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Verwijzen naar huisarts\nPSA bepaling\n(binnen 1-2 jaar)\n{x} Geen prostaatbiopsie\nBeslisboom wordt opnieuw doorlopen",
+          "height": 26,
+          "id": "aanbeveling-verwijzen-naar-huisarts-3",
+          "gridX": 150,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Overweeg biopten\n{i} Geleid door transrectale grijswaarde echografie\n{x} Geen contrast-\nversterkte echografie\nmet gericht biopten\n{x} Geen histoscanning\nen elastografie\n{x} Geen CT-scan\n{i} Afhankelijk van comorbiditeiten en\nindien verhoogd\nrisico op agressief prostaatcarcinoom (>4%)",
+          "height": 62,
+          "id": "aanbeveling-overweeg-biopten-2",
+          "gridX": 200,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Prostaatbiopsie\n{i} Geleid door transrectale grijswaarde echografie\n{x} Geen contrast-\nversterkte echografie\nmet gericht biopten\n{x} Geen histoscanning\nen elastografie",
+          "height": 39,
+          "id": "aanbeveling-prostaatbiopsie",
+          "gridX": 250,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "TRUS biopsie\n{x} Geen contrast-\nversterkte echografie\nmet gericht biopten\n{x} Geen histoscanning\nen elastografie",
+          "height": 26,
+          "id": "aanbeveling-trus-biopsie",
+          "gridX": 300,
+          "gridY": 100
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-psa",
+          "from": "titel",
+          "to": "psa",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-overweeg-biopten-verwijzing-beleid-na-biopt-2",
+          "from": "aanbeveling-overweeg-biopten",
+          "to": "verwijzing-beleid-na-biopt-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-risicofactoren-ja",
+          "from": "risicofactoren",
+          "to": "aanbeveling-overweeg-biopten",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-psa-gt-3-10-ng-ml",
+          "from": "psa",
+          "to": "uitslag-prostaatwijzer",
+          "label": ">3-10 ng/ml",
+          "value": "gt-3-10-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-psa-lt-2-ng-ml",
+          "from": "psa",
+          "to": "aanbeveling-verwijzen-naar-huisarts",
+          "label": "<2 ng/ml",
+          "value": "lt-2-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-psa-2-3-ng-ml",
+          "from": "psa",
+          "to": "risicofactoren",
+          "label": "2-3 ng/ml",
+          "value": "2-3-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-uitslag-prostaatwijzer-gte-12-5-lt-20",
+          "from": "uitslag-prostaatwijzer",
+          "to": "aanbeveling-overweeg-biopten-2",
+          "label": ">=12.5 <20 %",
+          "value": "gte-12-5-lt-20",
+          "arrow": true
+        },
+        {
+          "id": "edge-uitslag-prostaatwijzer-lt-12-5",
+          "from": "uitslag-prostaatwijzer",
+          "to": "aanbeveling-verwijzen-naar-huisarts-3",
+          "label": "<12.5 %",
+          "value": "lt-12-5",
+          "arrow": true
+        },
+        {
+          "id": "edge-risicofactoren-nee",
+          "from": "risicofactoren",
+          "to": "aanbeveling-verwijzen-naar-huisarts-2",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-uitslag-prostaatwijzer-gte-20",
+          "from": "uitslag-prostaatwijzer",
+          "to": "aanbeveling-prostaatbiopsie",
+          "label": ">=20 %",
+          "value": "gte-20",
+          "arrow": true
+        },
+        {
+          "id": "edge-psa-gt-10-ng-ml",
+          "from": "psa",
+          "to": "aanbeveling-trus-biopsie",
+          "label": ">10 ng/ml",
+          "value": "gt-10-ng-ml",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-trus-biopsie-verwijzing-beleid-na-biopt-4",
+          "from": "aanbeveling-trus-biopsie",
+          "to": "verwijzing-beleid-na-biopt-4",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-prostaatbiopsie-verwijzing-beleid-na-biopt-3",
+          "from": "aanbeveling-prostaatbiopsie",
+          "to": "verwijzing-beleid-na-biopt-3",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-overweeg-biopten-2-verwijzing-beleid-na-biopt",
+          "from": "aanbeveling-overweeg-biopten-2",
+          "to": "verwijzing-beleid-na-biopt",
+          "arrow": true
+        }
+      ]
+    },
+    "beleid-na-biopt": {
+      "bron": {
+        "url": "https://www.oncoline.nl/prostaatcarcinoom"
+      },
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "dataItem",
+          "label": "cT",
+          "id": "ct",
+          "gridX": 250,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-ct2",
+              "label": "<=cT2",
+              "edge": "edge-ct-lte-ct2"
+            },
+            {
+              "value": "gte-ct3",
+              "label": ">=cT3",
+              "edge": "edge-ct-gte-ct3"
+            }
+          ],
+          "subtree": {
+            "tree": "ct",
+            "map": {
+              "aanbeveling-ct4": "gte-ct3",
+              "aanbeveling-ct1c": "lte-ct2",
+              "aanbeveling-ct1": "lte-ct2",
+              "aanbeveling-ct1a": "lte-ct2",
+              "aanbeveling-ct1b": "lte-ct2",
+              "aanbeveling-ct2": "lte-ct2",
+              "aanbeveling-ct2a": "lte-ct2",
+              "aanbeveling-ct0": "lte-ct2",
+              "aanbeveling-ct2b": "lte-ct2",
+              "aanbeveling-ct2c": "lte-ct2",
+              "aanbeveling-ct3": "gte-ct3",
+              "aanbeveling-ct3a": "gte-ct3",
+              "aanbeveling-ct3b": "gte-ct3",
+              "aanbeveling-ctx": "lte-ct2"
+            }
+          }
+        },
+        {
+          "type": "title",
+          "label": "Beleid na biopt",
+          "id": "titel",
+          "gridX": 200,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "{x} Geen (mp) MRI onderzoek",
+          "height": 20,
+          "id": "aanbeveling-geen-mp-mri-onderzoek",
+          "gridX": 250,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "Primaire behandeling",
+          "to": "primaire-behandeling",
+          "id": "verwijzing-primaire-behandeling",
+          "gridX": 250,
+          "gridY": 152
+        },
+        {
+          "type": "dataItem",
+          "label": "Blijvende klinische verdenking",
+          "id": "blijvende-klinische-verdenking",
+          "gridX": 50,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-blijvende-klinische-verdenking-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-blijvende-klinische-verdenking-ja"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Herhaal biopt\n{i} Vermeld aanwezigheid van multifocaal (>=2 foci) hooggradig PIN\nBeslisboom wordt opnieuw doorlopen",
+          "height": 29,
+          "id": "aanbeveling-herhaal-biopt",
+          "gridX": 150,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Herhaal PSA test\n(binnen 1-2 jaar)",
+          "height": 20,
+          "id": "aanbeveling-herhaal-psa-test",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Overweeg\n(mp) MRI-onderzoek\n(Conform ESUR 2012)\n{i} bij herbiopt overweeg herhaal PSA test\nbinnen 1-2 jaar\n{x} Geen CT-scan\nvoor lokale en lymfklierstagering\n{x} Geen Choline PET/CT",
+          "height": 42,
+          "id": "aanbeveling-overweeg",
+          "gridX": 50,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Serie biopten herhalen met extra biopten uit het verdachte gebied\n{i} IDC-P graad 3 in MDO bespreken\nBeslisboom wordt opnieuw doorlopen",
+          "height": 33,
+          "id": "aanbeveling-serie-biopten-herhalen-met-extra-biopten",
+          "gridX": 200,
+          "gridY": 100
+        },
+        {
+          "type": "dataItem",
+          "label": "Tumordistributie",
+          "id": "tumordistributie",
+          "gridX": 150,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "unifocaal",
+              "label": "Unifocaal",
+              "edge": "edge-tumordistributie-unifocaal"
+            },
+            {
+              "value": "multifocaal",
+              "label": "Multifocaal",
+              "edge": "edge-tumordistributie-multifocaal"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Herhaal PSA test\n(binnen 1-2 jaar)",
+          "height": 20,
+          "id": "aanbeveling-herhaal-psa-test-2",
+          "gridX": 100,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Overweeg\n(mp) MRI onderzoek\n(Conform ESUR 2012)\nEN\nBeeldvorming metastasen\n{x} Geen CT-scan\nvoor lokale en lymfeklierstagering",
+          "height": 33,
+          "id": "aanbeveling-overweeg-2",
+          "gridX": 300,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "Primaire behandeling",
+          "to": "primaire-behandeling",
+          "id": "verwijzing-primaire-behandeling-2",
+          "gridX": 300,
+          "gridY": 152
+        },
+        {
+          "type": "dataItem",
+          "label": "Uitslag biopt",
+          "id": "uitslag-biopt",
+          "gridX": 200,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "benigne",
+              "label": "Benigne",
+              "edge": "edge-uitslag-biopt-benigne"
+            },
+            {
+              "value": "highgrade-pin",
+              "label": "Highgrade PIN",
+              "edge": "edge-uitslag-biopt-highgrade-pin"
+            },
+            {
+              "value": "intraductaal-carcinoom-prostaat-idc-p",
+              "label": "Intraductaal carcinoom - Prostaat (IDC-P)",
+              "edge": "edge-uitslag-biopt-intraductaal-carcinoom-prostaat-idc-p"
+            },
+            {
+              "value": "maligne",
+              "label": "Maligne",
+              "edge": "edge-uitslag-biopt-maligne"
+            }
+          ]
+        },
+        {
+          "type": "reference",
+          "label": "Uitslag na MRI en negatief biopt",
+          "to": "uitslag-na-mri-en-negatief-biopt",
+          "id": "verwijzing-uitslag-na-mri-en-negatief-biopt",
+          "gridX": 50,
+          "gridY": 152
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-blijvende-klinische-verdenking-ja",
+          "from": "blijvende-klinische-verdenking",
+          "to": "aanbeveling-overweeg",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-uitslag-biopt-highgrade-pin",
+          "from": "uitslag-biopt",
+          "to": "tumordistributie",
+          "label": "Highgrade PIN",
+          "value": "highgrade-pin",
+          "arrow": true
+        },
+        {
+          "id": "edge-tumordistributie-unifocaal",
+          "from": "tumordistributie",
+          "to": "aanbeveling-herhaal-psa-test-2",
+          "label": "Unifocaal",
+          "value": "unifocaal",
+          "arrow": true
+        },
+        {
+          "id": "edge-tumordistributie-multifocaal",
+          "from": "tumordistributie",
+          "to": "aanbeveling-herhaal-biopt",
+          "label": "Multifocaal",
+          "value": "multifocaal",
+          "arrow": true
+        },
+        {
+          "id": "edge-blijvende-klinische-verdenking-nee",
+          "from": "blijvende-klinische-verdenking",
+          "to": "aanbeveling-herhaal-psa-test",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-uitslag-biopt-benigne",
+          "from": "uitslag-biopt",
+          "to": "blijvende-klinische-verdenking",
+          "label": "Benigne",
+          "value": "benigne",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-overweeg-2-verwijzing-primaire-behandeling-2",
+          "from": "aanbeveling-overweeg-2",
+          "to": "verwijzing-primaire-behandeling-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-uitslag-biopt-intraductaal-carcinoom-prostaat-idc-p",
+          "from": "uitslag-biopt",
+          "to": "aanbeveling-serie-biopten-herhalen-met-extra-biopten",
+          "label": "Intraductaal carcinoom - Prostaat (IDC-P)",
+          "value": "intraductaal-carcinoom-prostaat-idc-p",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-overweeg-verwijzing-uitslag-na-mri-en-negatief-biopt",
+          "from": "aanbeveling-overweeg",
+          "to": "verwijzing-uitslag-na-mri-en-negatief-biopt",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-geen-mp-mri-onderzoek-verwijzing-primaire-behandeling",
+          "from": "aanbeveling-geen-mp-mri-onderzoek",
+          "to": "verwijzing-primaire-behandeling",
+          "arrow": true
+        },
+        {
+          "id": "edge-ct-gte-ct3",
+          "from": "ct",
+          "to": "aanbeveling-overweeg-2",
+          "label": ">=cT3",
+          "value": "gte-ct3",
+          "arrow": true
+        },
+        {
+          "id": "edge-uitslag-biopt-maligne",
+          "from": "uitslag-biopt",
+          "to": "ct",
+          "label": "Maligne",
+          "value": "maligne",
+          "arrow": true
+        },
+        {
+          "id": "edge-ct-lte-ct2",
+          "from": "ct",
+          "to": "aanbeveling-geen-mp-mri-onderzoek",
+          "label": "<=cT2",
+          "value": "lte-ct2",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-uitslag-biopt",
+          "from": "titel",
+          "to": "uitslag-biopt",
+          "arrow": true
+        }
+      ]
+    },
+    "uitslag-na-mri-en-negatief-biopt": {
+      "bron": {
+        "url": "https://www.oncoline.nl/prostaatcarcinoom"
+      },
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "recommendation",
+          "text": "Overweeg TRUS MRI,\necho MRI fusie,\ncognitieve MRI\nof biopten op basis van cognitieve MRI",
+          "height": 23,
+          "id": "aanbeveling-overweeg-trus-mri",
+          "gridX": 50,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Herhaal PSA test\n(binnen 1-2 jaar)",
+          "height": 20,
+          "id": "aanbeveling-herhaal-psa-test",
+          "gridX": 0,
+          "gridY": 65
+        },
+        {
+          "type": "dataItem",
+          "label": "PI-RADS score",
+          "id": "pi-rads-score",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "1-3",
+              "label": "1-3",
+              "edge": "edge-pi-rads-score-1-3"
+            },
+            {
+              "value": "4",
+              "label": "4",
+              "edge": "edge-pi-rads-score-4"
+            },
+            {
+              "value": "5",
+              "label": "5",
+              "edge": "edge-pi-rads-score-4"
+            }
+          ]
+        },
+        {
+          "type": "title",
+          "label": "Uitslag na MRI en negatief biopt",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "reference",
+          "label": "Primaire behandeling",
+          "to": "primaire-behandeling",
+          "id": "verwijzing-primaire-behandeling",
+          "gridX": 50,
+          "gridY": 98
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-pi-rads-score-4",
+          "from": "pi-rads-score",
+          "to": "aanbeveling-overweeg-trus-mri",
+          "label": "4, 5",
+          "value": [
+            "4",
+            "5"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-pi-rads-score-1-3",
+          "from": "pi-rads-score",
+          "to": "aanbeveling-herhaal-psa-test",
+          "label": "1-3",
+          "value": "1-3",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-pi-rads-score",
+          "from": "titel",
+          "to": "pi-rads-score",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-overweeg-trus-mri-verwijzing-primaire-behandeling",
+          "from": "aanbeveling-overweeg-trus-mri",
+          "to": "verwijzing-primaire-behandeling",
+          "arrow": true
+        }
+      ]
+    }
+  }
+}

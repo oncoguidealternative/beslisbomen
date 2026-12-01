@@ -4,61 +4,77 @@
       "id": "borderline-ovarium",
       "titel": "Borderline ovariumtumoren",
       "afbeelding": "images/Gynaecologie_vierkant.png",
-      "status": "available"
+      "status": "available",
+      "vakgebied": "gynaecologie"
     },
     {
       "id": "cervixcarcinoom",
       "titel": "Cervixcarcinoom",
       "afbeelding": "images/Gynaecologie_vierkant.png",
-      "status": "available"
+      "status": "available",
+      "vakgebied": "gynaecologie"
     },
     {
       "id": "cervixcytologie",
       "titel": "Cervixcytologie",
       "afbeelding": "images/Gynaecologie_vierkant.png",
-      "status": "available"
+      "status": "available",
+      "vakgebied": "gynaecologie"
     },
     {
       "id": "cin-ais-vain",
       "titel": "CIN, AIS, VAIN",
       "afbeelding": "images/Gynaecologie_vierkant.png",
-      "status": "available"
+      "status": "available",
+      "vakgebied": "gynaecologie"
     },
     {
       "id": "endometrium",
       "titel": "Endometrium carcinoom",
       "afbeelding": "images/Gynaecologie_vierkant.png",
-      "status": "available"
+      "status": "available",
+      "vakgebied": "gynaecologie"
     },
     {
       "id": "epitheliaal-ovarium",
       "titel": "Epitheliaal ovariumcarcinoom",
       "afbeelding": "images/Gynaecologie_vierkant.png",
-      "status": "available"
+      "status": "available",
+      "vakgebied": "gynaecologie"
     },
     {
       "id": "niet-epitheliaal-ovarium",
       "titel": "Niet epitheliale ovarium maligniteiten",
       "afbeelding": "images/Gynaecologie_vierkant.png",
-      "status": "available"
+      "status": "available",
+      "vakgebied": "gynaecologie"
     },
     {
       "id": "trofoblast",
       "titel": "Trofoblastziekten",
       "afbeelding": "images/Gynaecologie_vierkant.png",
-      "status": "available"
+      "status": "available",
+      "vakgebied": "gynaecologie"
     },
     {
       "id": "vergroot-ovarium",
       "titel": "Vergroot ovarium",
       "afbeelding": "images/Gynaecologie_vierkant.png",
-      "status": "available"
+      "status": "available",
+      "vakgebied": "gynaecologie"
     },
     {
       "id": "vulva",
       "titel": "Vulvacarcinoom",
       "afbeelding": "images/Gynaecologie_vierkant.png",
-      "status": "available"
+      "status": "available",
+      "vakgebied": "gynaecologie"
+    },
+    {
+      "id": "prostaatcarcinoom",
+      "titel": "Prostaatcarcinoom",
+      "status": "available",
+      "vakgebied": "urologie"
     }
   ]
 }

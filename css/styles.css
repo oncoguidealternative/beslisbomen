@@ -1330,3 +1330,20 @@ body[data-page="zorgpad"] { height: 100vh; height: 100dvh; min-height: 0; }
 .st-bron,
 .st-zoom,
 .ns-bar { display: none !important; }
+
+/* ===== Andere zorgpaden (buiten de gynaecologie) ===== */
+.other-link { margin: 34px 0 0; text-align: center; font-size: 1rem; }
+.other-link a { color: #FFFFFF; font-weight: 600; text-underline-offset: 4px; }
+.other-link a:hover { color: #E3F0F5; }
+.other-link[hidden] { display: none; }
+.back-link { margin: 0 auto 14px !important; font-size: .95rem !important; }
+.back-link a { color: #E3F0F5; text-underline-offset: 3px; }
+.vakgebied-title { grid-column: 1 / -1; margin: 6px 0 0; font-size: 1.2rem; font-weight: 600; color: #E3F0F5; text-align: left; }
+.tumor-tile {
+  display: grid; place-items: center; width: 150px; height: 150px;
+  background: #13B4E9; box-shadow: 0 7px 18px rgba(10,43,56,.16);
+  color: #FFFFFF; font-size: 1.05rem; font-weight: 600; letter-spacing: .02em;
+}
+.tumor-card:hover .tumor-tile { filter: brightness(1.06); }
+.back-link { text-align: center; }
+.tumor-title { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: normal; }
