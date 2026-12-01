@@ -17,7 +17,7 @@
         "type": "title",
         "label": "Zorgpad Prostaatcarcinoom",
         "id": "start",
-        "gridX": 50,
+        "gridX": 135,
         "gridY": 0
       },
       {
@@ -25,151 +25,151 @@
         "drill": true,
         "id": "follow-up-na-radicale-prostatectomie",
         "gridX": 0,
-        "gridY": 250
+        "gridY": 300
       },
       {
         "label": "Follow-up onderzoek",
         "drill": true,
         "id": "follow-up-onderzoek",
-        "gridX": 50,
-        "gridY": 225
+        "gridX": 135,
+        "gridY": 270
       },
       {
         "type": "recommendation",
         "text": "Gemetastaseerd",
         "height": 20,
         "id": "aanbeveling-gemetastaseerd",
-        "gridX": 90,
-        "gridY": 120
+        "gridX": 180,
+        "gridY": 150
       },
       {
         "type": "recommendation",
         "text": "Lokaal /\nLokaal gevorderd",
         "height": 20,
         "id": "aanbeveling-lokaal",
-        "gridX": 10,
-        "gridY": 120
+        "gridX": 45,
+        "gridY": 150
       },
       {
         "label": "Primaire behandeling",
         "drill": true,
         "id": "primaire-behandeling",
-        "gridX": 50,
-        "gridY": 100
+        "gridX": 135,
+        "gridY": 120
       },
       {
         "label": "Beleid na prostatectomie met of zonder lymfeklierdissectie",
         "drill": true,
         "id": "beleid-na-prostatectomie-met-of-zonder-lymfeklierdissectie",
-        "gridX": 10,
-        "gridY": 170
+        "gridX": 45,
+        "gridY": 210
       },
       {
         "type": "recommendation",
         "text": "mCRPC",
         "height": 20,
         "id": "aanbeveling-mcrpc",
-        "gridX": 100,
-        "gridY": 275
+        "gridX": 225,
+        "gridY": 330
       },
       {
         "label": "Follow-up na radiotherapie en brachytherapie",
         "drill": true,
         "id": "follow-up-na-radiotherapie-en-brachytherapie",
-        "gridX": 50,
-        "gridY": 250
+        "gridX": 135,
+        "gridY": 300
       },
       {
         "label": "Beleid na uitslag PSA",
         "drill": true,
         "id": "beleid-na-uitslag-psa",
-        "gridX": 50,
-        "gridY": 25
+        "gridX": 135,
+        "gridY": 30
       },
       {
         "label": "Beleid na biopt",
         "drill": true,
         "id": "beleid-na-biopt",
-        "gridX": 50,
-        "gridY": 50
+        "gridX": 135,
+        "gridY": 60
       },
       {
         "type": "recommendation",
         "text": "Recidief",
         "height": 20,
         "id": "aanbeveling-recidief",
-        "gridX": 25,
-        "gridY": 275
+        "gridX": 90,
+        "gridY": 330
       },
       {
         "label": "Beleid bij mCRPC post-chemo",
         "drill": true,
         "id": "beleid-bij-mcrpc-post-chemo",
-        "gridX": 100,
-        "gridY": 325
+        "gridX": 225,
+        "gridY": 390
       },
       {
         "label": "Lokale behandeling",
         "drill": true,
         "id": "lokale-behandeling",
-        "gridX": 10,
-        "gridY": 145
+        "gridX": 45,
+        "gridY": 180
       },
       {
         "label": "Behandeling gemetastaseerde ziekte",
         "drill": true,
         "id": "behandeling-gemetastaseerde-ziekte",
-        "gridX": 90,
-        "gridY": 145
+        "gridX": 180,
+        "gridY": 180
       },
       {
         "label": "Behandeling recidief",
         "drill": true,
         "id": "behandeling-recidief",
-        "gridX": 25,
-        "gridY": 300
+        "gridX": 90,
+        "gridY": 360
       },
       {
         "label": "Beleid mCRPC pre-chemo",
         "drill": true,
         "id": "beleid-mcrpc-pre-chemo",
-        "gridX": 100,
-        "gridY": 300
+        "gridX": 225,
+        "gridY": 360
       },
       {
         "label": "Uitslag na MRI en negatief biopt",
         "drill": true,
         "id": "uitslag-na-mri-en-negatief-biopt",
-        "gridX": 10,
-        "gridY": 75
+        "gridX": 45,
+        "gridY": 90
       },
       {
         "label": "Follow-up schema na primaire behandeling",
         "drill": true,
         "id": "follow-up-schema",
-        "gridX": 50,
-        "gridY": 200
+        "gridX": 135,
+        "gridY": 240
       },
       {
         "label": "Follow-up onder hormonale therapie",
         "drill": true,
         "id": "follow-up-onder-hormonale-therapie",
-        "gridX": 100,
-        "gridY": 250
+        "gridX": 225,
+        "gridY": 300
       },
       {
         "label": "Best supportive care bij mCRPC",
         "drill": true,
         "id": "best-supportive-care-bij-mcrpc",
-        "gridX": 100,
-        "gridY": 350
+        "gridX": 225,
+        "gridY": 420
       },
       {
         "label": "Follow-up schema",
         "drill": true,
         "id": "follow-up-schema-2",
-        "gridX": 25,
-        "gridY": 325
+        "gridX": 90,
+        "gridY": 390
       }
     ],
     "edges": [
