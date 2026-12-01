@@ -24,11 +24,11 @@ Paneel met patiëntinformatie: alle gegevens van een beslisboom invullen vanuit 
 Bronvermelding per zorgpad en beslisboom (klik op de titel)
 Keuzes in de link: een link opent precies hetzelfde pad, en keuzes blijven bewaard bij verversen
 Kopieer samenvatting (gegevens, aanbeveling, bron en link) en kopieer link, in het aanbevelingenoverzicht
-Bron (richtlijn, module, beoordelingsdatum) linksonder in beeld en onderaan het aanbevelingenoverzicht
+Bron (richtlijn, module, beoordelingsdatum) onderaan het aanbevelingenoverzicht
 Per aanbeveling "Klopt dit niet? Meld het": opent een vooraf ingevulde melding op GitHub
-Zoomknoppen (inzoomen, uitzoomen, passend maken, beginweergave); grotere beginweergave op brede schermen; zorgpadoverzicht zo veel mogelijk passend
+Grotere beginweergave op brede schermen; zorgpadoverzicht zo veel mogelijk passend (zoomknoppen, bronregel en balk Volgende vraag onder in het werkvlak staan verborgen via CSS)
 Een bereikte aanbeveling komt na een keuze in beeld, ook als het aanbevelingenoverzicht open staat; van een lange aanbeveling het begin
-Balk "Volgende vraag" onderin met de opties als knoppen; sneltoetsen 1 t/m 9 om te kiezen, Backspace om de laatste keuze ongedaan te maken
+Sneltoetsen: 1 t/m 9 kiest een optie van de volgende vraag, Backspace maakt de laatste keuze ongedaan
 Gegevens uit eerdere beslisbomen van hetzelfde zorgpad worden voorgesteld om over te nemen (altijd na bevestiging)
 Op een breed scherm (vanaf 1600 px) staat het aanbevelingenoverzicht naast het diagram, ook tegelijk met Patiëntinformatie
 Zoeken over alle beslisbomen (startpagina en kop), Recent geopend op de startpagina; 'In voorbereiding' bij een zorgpad zonder beslisbomen
