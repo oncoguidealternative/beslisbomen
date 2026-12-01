@@ -17,7 +17,7 @@
      stage-tools.js           zoomknoppen en bronregel op het werkvlak
      next-step.js             balk met de volgende vraag en sneltoetsen
      carry-over.js            gegevens uit eerdere bomen voorstellen om over te nemen
-     search.js, recent.js     zoeken over alle beslisbomen; recent geopend (startpagina)
+     search.js                zoeken over alle beslisbomen
      help.js                  uitleg bij het eerste bezoek; balk met de gebruiksvoorwaarden
      app.js                   dit bestand: laden, navigatie en het selectiepad
 
@@ -490,7 +490,6 @@
       updateMobileLink();
       offerCarry();
       if (view.treeId) {
-        if (typeof Recent !== "undefined") Recent.add({ tumorId: tumorId, tumorTitle: zorgpad.titel, treeId: view.treeId, title: view.label });
         if (typeof Help !== "undefined") Help.treeShown();
       }
       subtrees.refreshBar();

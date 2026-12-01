@@ -338,7 +338,6 @@
         desktop: '../zorgpad.html?tumor=' + encodeURIComponent(tumorId) + '#/' + encodeURIComponent(treeId) +
           (Object.keys(v.selections).length ? '?' + new URLSearchParams(v.selections).toString() : '')
       });
-      if (typeof Recent !== 'undefined' && !parent) Recent.add({ tumorId: tumorId, tumorTitle: zp.titel, treeId: treeId, title: title });
 
       var html = '';
       if (parent) {

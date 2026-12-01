@@ -31,7 +31,7 @@ Een bereikte aanbeveling komt na een keuze in beeld, ook als het aanbevelingenov
 Sneltoetsen: 1 t/m 9 kiest een optie van de volgende vraag, Backspace maakt de laatste keuze ongedaan
 Gegevens uit eerdere beslisbomen van hetzelfde zorgpad worden voorgesteld om over te nemen (altijd na bevestiging)
 Op een breed scherm (vanaf 1600 px) staat het aanbevelingenoverzicht naast het diagram, ook tegelijk met Patiëntinformatie
-Zoeken over alle beslisbomen (startpagina en kop), Recent geopend op de startpagina; 'In voorbereiding' bij een zorgpad zonder beslisbomen
+Zoeken over alle beslisbomen (startpagina en kop); 'In voorbereiding' bij een zorgpad zonder beslisbomen
 Uitleg in drie stappen bij het eerste bezoek aan een beslisboom (later terug te halen via Uitleg in de kop)
 Gebruiksvoorwaarden: na "Begrepen" verdwijnt de balk onderaan en staan de voorwaarden als link in de kop
 Automatische controle van alle inhoud (tools/check.js, ook op GitHub); ontbrekende inhoud (onderbouwing, bron) staat apart onder "Nog te doen"
@@ -85,7 +85,6 @@ js/
   next-step.js             balk met de volgende vraag en sneltoetsen
   carry-over.js            gegevens uit eerdere bomen voorstellen om over te nemen
   search.js                zoeken over alle beslisbomen
-  recent.js                recent geopende beslisbomen
   help.js                  uitleg bij het eerste bezoek; balk met de gebruiksvoorwaarden
   bron.js                  bronvermelding
   content-panel.js         informatiepaneel
