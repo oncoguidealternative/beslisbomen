@@ -1,0 +1,11 @@
+{
+  "tumor": "borstkanker",
+  "export": "../exports/oncoguide-borstkanker.json",
+  "titel": "Zorgpad borstkanker",
+  "menu": 17,
+  "vakgebied": "mammachirurgie",
+  "bron": {
+    "richtlijn": "Borstkanker"
+  },
+  "behoudOverzicht": false
+}
