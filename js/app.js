@@ -82,7 +82,7 @@
       if (isError) p.className = "error";
       p.textContent = text;
       refs.message.appendChild(p);
-      if (homeLink) {
+      if (homeLink !== false) {   // elke melding is een doodlopend punt: altijd een weg terug
         const a = document.createElement("a");
         a.className = "zp-message-link";
         a.href = "index.html";
