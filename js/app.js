@@ -746,16 +746,6 @@
     }
     window.addEventListener("hashchange", showRoute);
 
-    // Zorgpaden buiten de gynaecologie: het huisje in de kop gaat naar "Andere zorgpaden".
-    fetch("data/tumoren.json").then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-      const t = d && (d.tumoren || []).filter(function (x) { return x.id === tumorId; })[0];
-      const home = document.querySelector(".breadcrumb-home");
-      if (t && home && t.vakgebied && t.vakgebied !== "gynaecologie") {
-        home.href = "andere-zorgpaden.html";
-        home.setAttribute("aria-label", "Andere zorgpaden");
-      }
-    }).catch(function () { /* het huisje blijft naar de startpagina gaan */ });
-
     if (typeof Search !== "undefined") {
       const searchInput = document.getElementById("zp-search");
       if (searchInput) Search.attach(searchInput, { base: "./" });

@@ -52,7 +52,7 @@ Maak `tools/oncoguide/configs/<tumor-id>.json`:
 | `overzicht` | Optioneel: aanpassingen per stap in het overzicht, bijvoorbeeld `{"stap-id": {"tumor": "…", "tree": "…"}}` |
 | `menu` | Optioneel: nummer van de menuboom (het zorgpad) in Oncoguide, het nummer uit de link. Nodig als een project meer menubomen heeft, zoals Trofoblastziekten (Nederlands, Engels en een test). Alleen bomen die vanuit dit menu bereikbaar zijn, worden omgezet. |
 | `eenheden` | Optioneel: eenheid per meting als Oncoguide die leeg laat, bijv. `{"Leeftijd": "jaar"}`. Zonder deze instelling kiest het script een redelijke eenheid (jaar, kuren, score, aantal of getal). |
-| `vakgebied` | Optioneel, standaard `gynaecologie`. Een ander vakgebied (bijv. `urologie`, `mammachirurgie`) komt niet op de homepage maar op de pagina *Andere zorgpaden*, zonder afbeelding. |
+| `vakgebied` | Optioneel, standaard `gynaecologie`. Een ander vakgebied (bijv. `urologie`, `mammachirurgie`) komt niet op de homepage (de site is puur gynaecologisch); er is nu geen pagina voor andere vakgebieden. |
 | `project` | Optioneel: projectnummer bij een publicatiebestand, als dat er niet in staat. |
 | `behoudOverzicht` | `true`: het bestaande overzicht blijft staan. Elke stap wordt op naam gekoppeld aan de Oncoguide-boom, en die boom krijgt het id van de stap. Stappen die bij een andere tumor horen, gaan naar die tumor. |
 

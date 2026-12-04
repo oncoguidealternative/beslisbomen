@@ -702,6 +702,22 @@
 
   /* ---------- infopagina's ---------- */
 
+  /* Tekst met klikbare adressen (https://, www., e-mail, DOI), veilig ge-escaped. */
+  function linkify(text) {
+    var re = /(https?:\/\/[^\s;,)]+|www\.[^\s;,)]+|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}|\b10\.\d{4,9}\/[^\s;,)]+)/g;
+    var str = String(text || ''), out = '', last = 0, m;
+    while ((m = re.exec(str))) {
+      var raw = m[0].replace(/[.:]+$/, '');
+      var href = /^https?:/i.test(raw) ? raw : /^www\./i.test(raw) ? 'https://' + raw
+        : raw.indexOf('@') > 0 ? 'mailto:' + raw : 'https://doi.org/' + raw;
+      out += esc(str.slice(last, m.index)) + '<a href="' + esc(href) + '"' +
+        (/^mailto:/.test(href) ? '' : ' target="_blank" rel="noopener noreferrer"') + '>' + esc(raw) + '</a>';
+      last = m.index + raw.length;
+      re.lastIndex = last;
+    }
+    return out + esc(str.slice(last));
+  }
+
   function renderInfo(page) {
     frame({ up: { href: '#/', label: 'Alle zorgpaden' } });
     loadJSON(DATA + 'pages/' + encodeURIComponent(page) + '.json').then(function (d) {
@@ -710,8 +726,15 @@
       (d.sections || []).forEach(function (s) {
         html += '<h2 class="section-title">' + esc((s.number ? s.number + '. ' : '') + (s.title || '')) + '</h2>';
         (s.blocks || []).forEach(function (b) {
-          if (b.items) html += '<ul class="prose-list">' + b.items.map(function (it) { return '<li>' + esc(it.text || it) + '</li>'; }).join('') + '</ul>';
-          if (b.text) html += '<p class="prose">' + esc((b.number ? b.number + ' ' : '') + b.text) + '</p>';
+          if (b.type === 'definitionList' && b.items) {
+            // Vraag en antwoord (bv. de veelgestelde vragen); een antwoord kan meer alinea's hebben
+            html += '<dl class="prose-dl">' + b.items.map(function (it) {
+              return '<dt>' + esc(it.term || '') + '</dt><dd>' + String(it.definition || '').split(/\n\s*\n/).map(function (part) {
+                return '<p class="prose">' + linkify(part.trim()) + '</p>';
+              }).join('') + '</dd>';
+            }).join('') + '</dl>';
+          } else if (b.items) html += '<ul class="prose-list">' + b.items.map(function (it) { return '<li>' + linkify(it.text || it) + '</li>'; }).join('') + '</ul>';
+          if (b.text) html += '<p class="prose">' + linkify((b.number ? b.number + ' ' : '') + b.text) + '</p>';
         });
       });
       show('<div class="page">' + html + '</div>');

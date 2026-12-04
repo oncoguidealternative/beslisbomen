@@ -69,18 +69,6 @@
       "afbeelding": "images/Gynaecologie_vierkant.png",
       "status": "available",
       "vakgebied": "gynaecologie"
-    },
-    {
-      "id": "prostaatcarcinoom",
-      "titel": "Prostaatcarcinoom",
-      "status": "available",
-      "vakgebied": "urologie"
-    },
-    {
-      "id": "borstkanker",
-      "titel": "Borstkanker",
-      "status": "available",
-      "vakgebied": "mammachirurgie"
     }
   ]
 }
