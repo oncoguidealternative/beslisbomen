@@ -1,0 +1,60 @@
+# Publiceert de website én de testomgeving op GitHub Pages.
+#   main     → https://oncoguidealternative.github.io/beslisbomen/          (de echte site)
+#   staging  → https://oncoguidealternative.github.io/beslisbomen/staging/  (testomgeving, niet voor gebruik in de zorg)
+# Draait bij elke wijziging op main, en via staging.yml bij elke wijziging op de branch staging.
+# Vereist: Settings → Pages → Source: "GitHub Actions".
+name: Publiceren (site en testomgeving)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main
+      - name: Branch staging ophalen (als die bestaat)
+        id: staging
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: staging
+          path: staging
+      - name: Site samenstellen
+        run: |
+          mkdir -p _site
+          rsync -a --exclude .git --exclude .github main/ _site/
+          if [ "${{ steps.staging.outcome }}" = "success" ]; then
+            rsync -a --exclude .git --exclude .github staging/ _site/staging/
+            node main/tools/testomgeving.js _site/staging
+          else
+            echo "Geen branch staging: alleen de site gepubliceerd."
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

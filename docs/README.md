@@ -101,6 +101,7 @@ docs/
   layout-engine.md             posities en lijnen
   hulpbeslisbomen.md           keuzes via een hulpbeslisboom
   oncoguide-import.md          een zorgpad overnemen uit Oncoguide
+  testomgeving.md              de testomgeving (branch staging, adres /staging/)
 
 tools/
   check.js                 controle van alle inhoud: node tools/check.js
@@ -108,6 +109,7 @@ tools/
   check-raster.js          controle of alle blokken en afstanden het standaardraster volgen: node tools/check-raster.js
   check-witruimte.js       aanbevelingen met te veel witruimte vinden en passend maken: node tools/check-witruimte.js [--fix]
   oncoguide/               een zorgpad overnemen uit Oncoguide (zie docs/oncoguide-import.md)
+  testomgeving.js          markeert de kopie op /staging/ als testomgeving (label en noindex)
 
 .github/workflows/check.yml    draait de controle bij elke wijziging op GitHub
 
