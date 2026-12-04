@@ -5,9 +5,9 @@
    - Onder de titel "In voorbereiding" als een zorgpad nog geen beslisbomen heeft.
    - Zoeken over alle beslisbomen (js/search.js).
    Vakgebied ("vakgebied" in tumoren.json, standaard "gynaecologie"):
-   - index.html (body zonder data-vakgebied) toont alleen gynaecologie, met een link naar de andere zorgpaden als
-     die er zijn;
-   - andere-zorgpaden.html (body data-vakgebied="overig") toont alle andere vakgebieden, met een kop per vakgebied.
+   - index.html (body zonder data-vakgebied) toont alleen gynaecologie (de site is puur gynaecologisch);
+   - een pagina met body data-vakgebied="overig" zou alle andere vakgebieden tonen, met een kop per vakgebied
+     (die pagina is er nu niet).
    Zonder "afbeelding" krijgt een kaart een effen tegel met de naam van het vakgebied. */
 (function () {
   'use strict';
