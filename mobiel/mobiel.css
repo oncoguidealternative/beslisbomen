@@ -271,6 +271,10 @@ a.row:hover, a.row:focus-visible { background: var(--accent-soft); }
 .bron p { margin: 0; }
 .bron a { color: var(--on-bg); }
 .page .prose, .page .prose-list { color: var(--on-bg-soft); }
+.page .prose-dl { margin: 0 0 8px; }
+.page .prose-dl dt { margin-top: 18px; font-weight: 700; color: var(--on-bg); }
+.page .prose-dl dd { margin: 4px 0 0; }
+.page .prose a { color: var(--on-bg); overflow-wrap: anywhere; }
 .foot {
   display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 10px;
   padding: 14px var(--gutter) calc(14px + env(safe-area-inset-bottom));

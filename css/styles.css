@@ -496,8 +496,9 @@ body[data-page="zorgpad"] { line-height: normal; }
 .content-paragraph { margin: 0 0 15px; }
 .content-number { color: #173f50; }
 .content-definition-list { margin: 0 0 16px; }
-.content-definition-list dt { margin-top: 13px; color: #173f50; font-weight: 700; }
+.content-definition-list dt { margin-top: 20px; color: #173f50; font-weight: 700; }
 .content-definition-list dd { margin: 4px 0 0; }
+.content-definition-list dd .content-paragraph:last-child { margin-bottom: 0; }
 .content-grouped-list ul { margin: 8px 0 18px; padding-left: 22px; }
 .content-links { display: block; margin-top: 8px; }
 .content-link { color: #126f93; overflow-wrap: anywhere; }

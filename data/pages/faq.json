@@ -1,13 +1,111 @@
 {
   "id": "faq",
   "title": "Veelgestelde vragen",
+  "version": "1 januari 2027",
   "sections": [
     {
-      "title": "Veelgestelde vragen",
+      "title": "Over Oncoguide",
       "blocks": [
         {
-          "type": "paragraph",
-          "text": "Deze pagina wordt later toegevoegd."
+          "type": "definitionList",
+          "items": [
+            {
+              "term": "Wat is het beoogd gebruik van Oncoguide?",
+              "definition": "Het is niet de bedoeling van Oncoguide om een behandeling voor de patiënt voor te schrijven. Artsen en patiënten beslissen samen welke behandeling het beste is voor elke individuele patiënt in een specifieke situatie. Oncoguide geeft op een transparante manier toegang tot inzichten uit verschillende kennisbronnen, toegankelijk voor zorgprofessionals op elk moment in de tijd. Oncoguide kan door artsen worden gebruikt tijdens klinische (gedeelde) besluitvorming.\n\nHet beoogd gebruik van Oncoguide is het ontwikkelen, publiceren en raadplegen van medische kennisbronnen voor de website. De informatie in Oncoguide is gebaseerd op de oncologische richtlijnen, expertprotocollen, predictiemodellen en de trialdatabase. Deze richtlijnen zijn in Oncoguide weergegeven als digitale beslisbomen die leiden tot aanbevelingen voor diagnostiek en behandeling. De beslisbomen tonen op basis van individuele patiënt- en ziektekenmerken de keuzemogelijkheden in het zorgproces. Bij elke stap worden relevante afwegingen aangegeven en kan onderbouwd worden afgeweken van de richtlijn. Deze behandeladviezen zijn ter ondersteuning van het multidisciplinair overleg (MDO) en de gedeelde besluitvorming met de patiënt, waarin de context en voorkeuren van de patiënt worden meegewogen."
+            },
+            {
+              "term": "Wat is het doel van Oncoguide?",
+              "definition": "Het doel van Oncoguide is om zorgprofessionals en patiënten te ondersteunen bij het nemen van behandelbeslissingen. Elke dag komen er nieuwe inzichten uit wetenschappelijk onderzoek bij die relevant kunnen zijn voor persoonsgerichte behandelingen. Het wordt steeds uitdagender voor medisch specialisten om alle kennis uit medische literatuur en databases in het hoofd te hebben. Oncoguide kan hierbij ondersteunen door alle relevante literatuur, data en afwegingen die relevant zijn voor de individuele patiënt samen te brengen."
+            },
+            {
+              "term": "Hoe kunnen zorgprofessionals Oncoguide gebruiken?",
+              "definition": "Zorgprofessionals kunnen Oncoguide gebruiken om in het MDO en samen met de patiënt relevante kennis voor de klinische besluitvorming samen te brengen. Oncoguide kan door specialisten gebruikt worden in gesprek met de patiënt, maar ook als naslagwerk om te zoeken wat de richtlijn adviseert voor een individuele patiënt met specifieke kenmerken, zoals hoge leeftijd, comorbiditeit of specifieke tumorkenmerken. Daarnaast kunnen specialisten Oncoguide ook gebruiken in het onderwijs om arts-assistenten uit te leggen waar de verschillende keuzemomenten liggen."
+            },
+            {
+              "term": "Is Oncoguide er ook voor patiënten?",
+              "definition": "De huidige versie van Oncoguide is ontwikkeld met en voor zorgprofessionals. Deze versie kunnen zorgprofessionals samen met patiënten gebruiken bij de gedeelde besluitvorming (Shared Decision Making). Oncoguide kan helpen om patiënten mee te nemen in het besluitvormingsproces en eventuele alternatieven te laten zien."
+            },
+            {
+              "term": "Voor welke tumorsoorten is Oncoguide nu beschikbaar?",
+              "definition": "In Oncoguide zijn beslisbomen te vinden van gynaecologische (oncologische) richtlijnen. Beslisbomen voor palliatieve zorg zijn beschikbaar op www.palliaguide.nl."
+            },
+            {
+              "term": "Is de methodiek van beslisbomen maken op basis van richtlijnen onderbouwd?",
+              "definition": "Over de methodiek van beslisbomen zijn meerdere wetenschappelijke publicaties verschenen, onder andere: DOI: 10.1200/CCI.18.00150; DOI: 10.3233/SHTI240662; DOI: 10.1093/intqhc/mzac007"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Inhoud Oncoguide",
+      "blocks": [
+        {
+          "type": "definitionList",
+          "items": [
+            {
+              "term": "Wie bepaalt de inhoud van Oncoguide?",
+              "definition": "De landelijke richtlijn-, tumor- en onderzoeksgroepen zijn inhoudelijk verantwoordelijk voor de beslisbomen in Oncoguide."
+            },
+            {
+              "term": "Hoe zijn de richtlijnen in Oncoguide weergegeven?",
+              "definition": "De richtlijnen in Oncoguide zijn weergegeven als beslisbomen. Beslisbomen zijn modulaire, compacte kennisrepresentaties van richtlijnen. Knooppunten in de beslisbomen representeren de patiënt- of ziektekenmerken, de takken de mogelijke uitkomsten daarvan. Ingevoerde kenmerken worden geprojecteerd op de beslisboom en leiden uiteindelijk op een transparante manier naar gerichte aanbevelingen. Het is (net als bij tekstuele richtlijnen) aan de zorgprofessional om te kiezen of deze aanbevelingen worden gevolgd of dat er redenen zijn om daar gemotiveerd van af te wijken."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Toegankelijkheid",
+      "blocks": [
+        {
+          "type": "definitionList",
+          "items": [
+            {
+              "term": "Kost Oncoguide geld?",
+              "definition": "U kunt Oncoguide.nl kosteloos gebruiken. Er is geen licentie nodig. Voor gebruik dient u akkoord te gaan met de gebruiksvoorwaarden."
+            },
+            {
+              "term": "Moet ik inloggen bij Oncoguide?",
+              "definition": "Oncoguide is te gebruiken zonder inlog."
+            },
+            {
+              "term": "Waar kan ik mijn suggesties voor verbeteringen qua inhoud kwijt?",
+              "definition": "Heeft u suggesties voor aanpassingen en/of verbeteringen? Neem contact op met Kees Ebben via k.ebben@iknl.nl."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Privacy en rechten",
+      "blocks": [
+        {
+          "type": "definitionList",
+          "items": [
+            {
+              "term": "Hoe zit het met de privacy van Oncoguide?",
+              "definition": "De door u verstrekte gegevens ten behoeve van het gebruik van Oncoguide worden door IKNL op vertrouwelijke wijze behandeld. IKNL zal de rol van verwerker in de zin van de AVG (Algemene Verordening Gegevensbescherming) niet overstijgen."
+            },
+            {
+              "term": "Mag ik Oncoguide ook voor andere doeleinden gebruiken?",
+              "definition": "Het is toegestaan om op een andere website een hyperlink naar Oncoguide op te nemen via www.oncoguide.nl. Het is echter niet toegestaan de Oncoguide-producten, de computer-interpreteerbare representaties van de medische kennisbronnen, buiten Oncoguide om (gedeeltelijk) te verveelvoudigen en/of openbaar te maken en/of te (her)gebruiken, zonder uitdrukkelijke schriftelijke toestemming van IKNL. Het is tevens niet toegestaan om een verwijzing of verbinding (een hyperlink) naar Oncoguide op dusdanige wijze te gebruiken dat een gebruiker Oncoguide te zien krijgt in een frame van een andere webpagina of geautomatiseerde toepassing. U kunt een verzoek voor toestemming richten aan k.ebben@iknl.nl. IKNL behandelt dit verzoek samen met de relevante houder van de medische kennisbron."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Beheer",
+      "blocks": [
+        {
+          "type": "definitionList",
+          "items": [
+            {
+              "term": "Wie beheert en ontwikkelt Oncoguide?",
+              "definition": "IKNL draagt zorg voor het technisch beheer van Oncoguide."
+            }
+          ]
         }
       ]
     }

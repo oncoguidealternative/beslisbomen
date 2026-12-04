@@ -83,6 +83,32 @@ const ContentPanel = (function () {
     if (wrapper.childNodes.length > 0) container.appendChild(wrapper);
   }
 
+  /* Tekst met klikbare adressen: https://…, www.…, e-mailadressen en DOI's (10.xxxx/…) worden links. */
+  const LINK_RE = /(https?:\/\/[^\s;,)]+|www\.[^\s;,)]+|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}|\b10\.\d{4,9}\/[^\s;,)]+)/g;
+  function appendText(container, text) {
+    const str = String(text || '');
+    let last = 0, m;
+    LINK_RE.lastIndex = 0;
+    while ((m = LINK_RE.exec(str))) {
+      let raw = m[0];
+      const trail = /[.:]+$/.exec(raw);          // een punt aan het eind hoort bij de zin, niet bij het adres
+      if (trail) raw = raw.slice(0, -trail[0].length);
+      container.appendChild(document.createTextNode(str.slice(last, m.index)));
+      let href;
+      if (/^https?:/i.test(raw)) href = raw;
+      else if (/^www\./i.test(raw)) href = 'https://' + raw;
+      else if (raw.indexOf('@') > 0) href = 'mailto:' + raw;
+      else href = 'https://doi.org/' + raw;
+      const a = createElement('a', 'content-link', raw);
+      a.href = href;
+      if (!/^mailto:/.test(href)) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+      container.appendChild(a);
+      last = m.index + raw.length;
+      LINK_RE.lastIndex = last;
+    }
+    container.appendChild(document.createTextNode(str.slice(last)));
+  }
+
   function appendParagraph(container, block) {
     const paragraph = createElement('p', 'content-paragraph');
 
@@ -92,7 +118,7 @@ const ContentPanel = (function () {
       );
     }
 
-    paragraph.appendChild(document.createTextNode(block.text || ''));
+    appendText(paragraph, block.text);
     appendLinks(paragraph, block.links);
     container.appendChild(paragraph);
   }
@@ -102,7 +128,14 @@ const ContentPanel = (function () {
 
     (block.items || []).forEach(function (item) {
       list.appendChild(createElement('dt', null, item.term || ''));
-      list.appendChild(createElement('dd', null, item.definition || ''));
+      // Een antwoord kan uit meer alinea's bestaan (gescheiden door een lege regel)
+      const dd = createElement('dd');
+      String(item.definition || '').split(/\n\s*\n/).forEach(function (part) {
+        const p = createElement('p', 'content-paragraph');
+        appendText(p, part.trim());
+        dd.appendChild(p);
+      });
+      list.appendChild(dd);
     });
 
     container.appendChild(list);
