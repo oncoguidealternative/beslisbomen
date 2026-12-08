@@ -608,9 +608,6 @@
   },
   "trees": {
     "beleid-na-gtn-chirurgie": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -658,9 +655,6 @@
       ]
     },
     "uitslag-hcg-na-chirurgie": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -903,9 +897,6 @@
       ]
     },
     "klinische-verdenking": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -953,9 +944,6 @@
       ]
     },
     "primaire-behandeling": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -1260,9 +1248,6 @@
       ]
     },
     "behandeling-pstt": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -1368,9 +1353,6 @@
       ]
     },
     "pstt-hcg-surveillance": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -1418,9 +1400,6 @@
       ]
     },
     "uitslag-hcg-na-pstt": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -1542,9 +1521,6 @@
       ]
     },
     "surveillance-na-mola": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -1593,9 +1569,6 @@
     },
     "uitslag-hcg-na-mola": {
       "onderbouwing": "Er is een GTN wanneer bij hCG follow-up na evacuatie van een molazwangerschap sprake is van:\n\neen plateau van het hCG in 4 opeenvolgende wekelijkse metingen gedurende 3 weken, óf als er een stijging van het hCG is in 3 metingen gedurende 2 opeenvolgende weken. bovendien dient 1 van de waarden buiten de P95 van de regressiecurve te vallen.",
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -1795,9 +1768,6 @@
       ]
     },
     "behandeling-gtn": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -2015,9 +1985,6 @@
       ]
     },
     "evaluatie-ema-co": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -2247,9 +2214,6 @@
       ]
     },
     "evaluatie-laag-risico": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -2446,9 +2410,6 @@
       ]
     },
     "beleid-na-primaire-behandeling-gtn": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -2631,9 +2592,6 @@
       ]
     },
     "evaluatie-dactinomycine": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -2783,9 +2741,6 @@
       ]
     },
     "beleid-methotrexaat-dactinomycine": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -2833,9 +2788,6 @@
       ]
     },
     "surveillance-non-mola": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -2883,9 +2835,6 @@
       ]
     },
     "uitslag-hcg-non-mola": {
-      "bron": {
-        "url": "https://www.oncoline.nl/trofoblastziekten"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,

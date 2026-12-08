@@ -1779,9 +1779,6 @@
       ]
     },
     "fu-24-behandeld-cin23": {
-      "bron": {
-        "url": "https://www.oncoline.nl/cin-ais-en-vain"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -1944,9 +1941,6 @@
       ]
     },
     "fu-30-behandeld-cin23": {
-      "bron": {
-        "url": "https://www.oncoline.nl/cin-ais-en-vain"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -2038,9 +2032,6 @@
       ]
     },
     "beleid-histologie-primair-behandeld-cin23": {
-      "bron": {
-        "url": "https://www.oncoline.nl/cin-ais-en-vain"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -2153,9 +2144,6 @@
       ]
     },
     "fu-6-behandeld-cin23": {
-      "bron": {
-        "url": "https://www.oncoline.nl/cin-ais-en-vain"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -2319,9 +2307,6 @@
       ]
     },
     "fu-12-behandeld-cin23": {
-      "bron": {
-        "url": "https://www.oncoline.nl/cin-ais-en-vain"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -2427,9 +2412,6 @@
       ]
     },
     "beleid-histologie-primair-onbehandeld-laaggradig": {
-      "bron": {
-        "url": "https://www.oncoline.nl/cin-ais-en-vain"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -3503,9 +3485,6 @@
       ]
     },
     "fu-12-laaggradig": {
-      "bron": {
-        "url": "https://www.oncoline.nl/cin-ais-en-vain"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
@@ -3668,9 +3647,6 @@
       ]
     },
     "fu-24-laaggradig": {
-      "bron": {
-        "url": "https://www.oncoline.nl/cin-ais-en-vain"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
