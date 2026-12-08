@@ -1,70 +1,78 @@
 {
   "id": "cervixcytologie",
   "titel": "Zorgpad richtlijn Cervixcytologie",
+  "bron": {
+    "richtlijn": "Cervixcytologie",
+    "organisatie": "NVOG (Nederlandse Vereniging voor Obstetrie en Gynaecologie)",
+    "url": "https://www.oncoline.nl/cervixcytologie",
+    "opmerking": "Omgezet uit Oncoguide (IKNL, project 29, publicatie 31-07-2019)."
+  },
   "overview": {
     "layout": {
       "unit": 5,
-      "blockWidth": 60,
-      "blockHeight": 30,
-      "margin": 23
+      "blockWidth": 40,
+      "blockHeight": 20,
+      "margin": 10
     },
-    "wrap": 25,
     "nodes": [
       {
+        "type": "title",
+        "label": "Zorgpad richtlijn Cervixcytologie",
         "id": "start",
-        "gridX": 106,
-        "gridY": 23,
-        "label": "Zorgpad richtlijn Cervixcytologie"
+        "gridX": 50,
+        "gridY": 0
       },
       {
+        "label": "Initiële diagnostiek",
+        "drill": true,
         "id": "initiele-diagnostiek",
-        "gridX": 106,
-        "gridY": 62,
-        "drill": true,
-        "label": "Initiële diagnostiek"
+        "gridX": 50,
+        "gridY": 30
       },
       {
-        "id": "indicatie-bvo",
-        "gridX": 31,
-        "gridY": 101,
+        "label": "Indicatie cytologie volgens BVO",
         "drill": true,
-        "label": "Indicatie cytologie volgens BVO"
+        "id": "indicatie-cytologie-volgens-bvo",
+        "gridX": 0,
+        "gridY": 60
       },
       {
-        "id": "beleid-cervixcytologie",
-        "gridX": 106,
-        "gridY": 140,
+        "label": "Beleid na cervixcytologie",
         "drill": true,
-        "label": "Beleid na cervixcytologie"
+        "id": "beleid-na-cervixcytologie",
+        "gridX": 50,
+        "gridY": 90
       },
       {
-        "id": "beleid-hrhpv-klachten",
-        "gridX": 181,
-        "gridY": 179,
-        "drill": true,
         "label": "Beleid na hrHPV-bepaling bij klachten",
-        "text": "Beleid na hrHPV-\nbepaling bij klachten"
+        "drill": true,
+        "id": "beleid-na-hrhpv-bepaling-bij-klachten",
+        "gridX": 100,
+        "gridY": 120
       },
       {
-        "id": "followup-bvo",
-        "gridX": 31,
-        "gridY": 218,
+        "label": "Follow-up 6 maanden na BVO",
         "drill": true,
-        "label": "Follow-up 6 maanden na BVO"
+        "id": "follow-up-6-maanden-na-bvo",
+        "gridX": 0,
+        "gridY": 150
       },
       {
-        "id": "cin-ais-vain",
-        "gridX": 106,
-        "gridY": 218,
+        "label": "Follow-up 6 maanden na klachten",
         "drill": true,
-        "label": "Zorgpad richtlijn CIN, AIS, VAIN"
+        "id": "follow-up-6-maanden-na-klachten",
+        "gridX": 100,
+        "gridY": 150
       },
       {
-        "id": "followup-klachten",
-        "gridX": 181,
-        "gridY": 218,
-        "drill": true,
-        "label": "Follow-up 6 maanden na klachten"
+        "type": "recommendation",
+        "text": "Zorgpad richtlijn CIN, AIS, VAIN",
+        "height": 20,
+        "tumor": "cin-ais-vain",
+        "icon": "plus-light",
+        "id": "aanbeveling-zorgpad-richtlijn-cin-ais-vain",
+        "gridX": 50,
+        "gridY": 150
       }
     ],
     "edges": [
@@ -72,150 +80,1566 @@
         "id": "edge-start-initiele-diagnostiek",
         "from": "start",
         "to": "initiele-diagnostiek",
-        "points": [
-          [
-            680,
-            265
-          ],
-          [
-            680,
-            310
-          ]
-        ],
-        "arrow": true,
-        "width": 3
+        "arrow": true
       },
       {
-        "id": "edge-initiele-diagnostiek-indicatie-bvo",
+        "id": "edge-initiele-diagnostiek-indicatie-cytologie-volgens-bvo",
         "from": "initiele-diagnostiek",
-        "to": "indicatie-bvo",
-        "points": [
-          [
-            530,
-            385
-          ],
-          [
-            305,
-            385
-          ],
-          [
-            305,
-            505
-          ]
-        ],
-        "arrow": true,
-        "width": 3
+        "to": "indicatie-cytologie-volgens-bvo",
+        "arrow": true
       },
       {
-        "id": "edge-initiele-diagnostiek-beleid-cervixcytologie",
+        "id": "edge-initiele-diagnostiek-beleid-na-cervixcytologie",
         "from": "initiele-diagnostiek",
-        "to": "beleid-cervixcytologie",
-        "points": [
-          [
-            680,
-            460
-          ],
-          [
-            680,
-            700
-          ]
-        ],
-        "arrow": true,
-        "width": 3
+        "to": "beleid-na-cervixcytologie",
+        "arrow": true
       },
       {
-        "id": "edge-indicatie-bvo-beleid-cervixcytologie",
-        "from": "indicatie-bvo",
-        "points": [
-          [
-            455,
-            580
-          ],
-          [
-            680,
-            580
-          ]
-        ],
-        "width": 3,
-        "to": "beleid-cervixcytologie"
+        "id": "edge-indicatie-cytologie-volgens-bvo-beleid-na-cervixcytologie",
+        "from": "indicatie-cytologie-volgens-bvo",
+        "to": "beleid-na-cervixcytologie",
+        "arrow": true
       },
       {
-        "id": "edge-beleid-cervixcytologie-followup-bvo",
-        "from": "beleid-cervixcytologie",
-        "to": "followup-bvo",
-        "points": [
-          [
-            530,
-            775
-          ],
-          [
-            305,
-            775
-          ],
-          [
-            305,
-            1090
-          ]
-        ],
-        "arrow": true,
-        "width": 3
+        "id": "edge-beleid-na-cervixcytologie-beleid-na-hrhpv-bepaling-bij-klachten",
+        "from": "beleid-na-cervixcytologie",
+        "to": "beleid-na-hrhpv-bepaling-bij-klachten",
+        "arrow": true
       },
       {
-        "id": "edge-beleid-cervixcytologie-cin-ais-vain",
-        "from": "beleid-cervixcytologie",
-        "to": "cin-ais-vain",
-        "points": [
-          [
-            680,
-            850
-          ],
-          [
-            680,
-            1090
-          ]
-        ],
-        "arrow": true,
-        "width": 3
+        "id": "edge-beleid-na-cervixcytologie-follow-up-6-maanden-na-bvo",
+        "from": "beleid-na-cervixcytologie",
+        "to": "follow-up-6-maanden-na-bvo",
+        "arrow": true
       },
       {
-        "id": "edge-beleid-cervixcytologie-beleid-hrhpv-klachten",
-        "from": "beleid-cervixcytologie",
-        "to": "beleid-hrhpv-klachten",
-        "points": [
-          [
-            830,
-            775
-          ],
-          [
-            1055,
-            775
-          ],
-          [
-            1055,
-            895
-          ]
-        ],
-        "arrow": true,
-        "width": 3
+        "id": "edge-beleid-na-hrhpv-bepaling-bij-klachten-follow-up-6-maanden-na-klachten",
+        "from": "beleid-na-hrhpv-bepaling-bij-klachten",
+        "to": "follow-up-6-maanden-na-klachten",
+        "arrow": true
       },
       {
-        "id": "edge-beleid-hrhpv-klachten-followup-klachten",
-        "from": "beleid-hrhpv-klachten",
-        "to": "followup-klachten",
-        "points": [
-          [
-            1055,
-            1045
-          ],
-          [
-            1055,
-            1090
-          ]
-        ],
-        "arrow": true,
-        "width": 3
+        "id": "edge-beleid-na-cervixcytologie-aanbeveling-zorgpad-richtlijn-cin-ais-vain",
+        "from": "beleid-na-cervixcytologie",
+        "to": "aanbeveling-zorgpad-richtlijn-cin-ais-vain",
+        "arrow": true
       }
     ]
   },
-  "trees": {}
+  "trees": {
+    "initiele-diagnostiek": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "dataItem",
+          "label": "Cervicale afwijkingen",
+          "id": "cervicale-afwijkingen",
+          "gridX": 150,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-cervicale-afwijkingen-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-cervicale-afwijkingen-ja"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Geen indicatie voor cervixcytologie of hrHPV-bepaling\n{i} Heroverweeg indicatie uitstrijk",
+          "height": 26,
+          "id": "aanbeveling-geen-indicatie-voor-cervixcytologie-of",
+          "gridX": 150,
+          "gridY": 135
+        },
+        {
+          "type": "recommendation",
+          "text": "Neem cervixcytologie af\n{i} Op indicatie hrHPV (na)bepalen",
+          "height": 20,
+          "id": "aanbeveling-neem-cervixcytologie-af",
+          "gridX": 100,
+          "gridY": 135
+        },
+        {
+          "type": "title",
+          "label": "Initiële diagnostiek",
+          "id": "titel",
+          "gridX": 100,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Aanleiding uitstrijkje",
+          "id": "aanleiding-uitstrijkje",
+          "gridX": 100,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "bevolkingsonderzoek",
+              "label": "Bevolkingsonderzoek",
+              "edge": "edge-aanleiding-uitstrijkje-bevolkingsonderzoek"
+            },
+            {
+              "value": "indicatieve-uitstrijk",
+              "label": "Indicatieve uitstrijk",
+              "edge": "edge-aanleiding-uitstrijkje-indicatieve-uitstrijk"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Neem cervixcytologie af\n{i} hrHPV wordt in eerste instantie bepaald",
+          "height": 20,
+          "id": "aanbeveling-neem-cervixcytologie-af-2",
+          "gridX": 50,
+          "gridY": 135
+        },
+        {
+          "type": "dataItem",
+          "label": "Gynaecologische klachten",
+          "id": "gynaecologische-klachten",
+          "gridX": 150,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-gynaecologische-klachten-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-gynaecologische-klachten-ja"
+            }
+          ],
+          "subtree": {
+            "tree": "gynaecologische-klachten",
+            "map": {
+              "aanbeveling-nee": "nee",
+              "aanbeveling-ja": "ja"
+            }
+          }
+        },
+        {
+          "type": "dataItem",
+          "label": "hrHPV-zelfafnameset (ZAS) gebruikt",
+          "id": "hrhpv-zelfafnameset-zas-gebruikt",
+          "gridX": 50,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-hrhpv-zelfafnameset-zas-gebruikt-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-hrhpv-zelfafnameset-zas-gebruikt-ja"
+            }
+          ]
+        },
+        {
+          "type": "reference",
+          "label": "Indicatie cytologie volgens BVO",
+          "to": "indicatie-cytologie-volgens-bvo",
+          "id": "verwijzing-indicatie-cytologie-volgens-bvo",
+          "gridX": 0,
+          "gridY": 165
+        },
+        {
+          "type": "reference",
+          "label": "Indicatie cytologie volgens BVO",
+          "to": "indicatie-cytologie-volgens-bvo",
+          "id": "verwijzing-indicatie-cytologie-volgens-bvo-2",
+          "gridX": 50,
+          "gridY": 165
+        },
+        {
+          "type": "reference",
+          "label": "Beleid na cervixcytologie",
+          "to": "beleid-na-cervixcytologie",
+          "id": "verwijzing-beleid-na-cervixcytologie",
+          "gridX": 100,
+          "gridY": 165
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-gynaecologische-klachten-nee",
+          "from": "gynaecologische-klachten",
+          "to": "cervicale-afwijkingen",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanleiding-uitstrijkje-indicatieve-uitstrijk",
+          "from": "aanleiding-uitstrijkje",
+          "to": "gynaecologische-klachten",
+          "label": "Indicatieve uitstrijk",
+          "value": "indicatieve-uitstrijk",
+          "arrow": true
+        },
+        {
+          "id": "edge-cervicale-afwijkingen-nee",
+          "from": "cervicale-afwijkingen",
+          "to": "aanbeveling-geen-indicatie-voor-cervixcytologie-of",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-aanleiding-uitstrijkje",
+          "from": "titel",
+          "to": "aanleiding-uitstrijkje",
+          "arrow": true
+        },
+        {
+          "id": "edge-cervicale-afwijkingen-ja",
+          "from": "cervicale-afwijkingen",
+          "to": "aanbeveling-neem-cervixcytologie-af",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-gynaecologische-klachten-ja",
+          "from": "gynaecologische-klachten",
+          "to": "aanbeveling-neem-cervixcytologie-af",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanleiding-uitstrijkje-bevolkingsonderzoek",
+          "from": "aanleiding-uitstrijkje",
+          "to": "hrhpv-zelfafnameset-zas-gebruikt",
+          "label": "Bevolkingsonderzoek",
+          "value": "bevolkingsonderzoek",
+          "arrow": true
+        },
+        {
+          "id": "edge-hrhpv-zelfafnameset-zas-gebruikt-nee",
+          "from": "hrhpv-zelfafnameset-zas-gebruikt",
+          "to": "aanbeveling-neem-cervixcytologie-af-2",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-hrhpv-zelfafnameset-zas-gebruikt-ja",
+          "from": "hrhpv-zelfafnameset-zas-gebruikt",
+          "to": "verwijzing-indicatie-cytologie-volgens-bvo",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-neem-cervixcytologie-af-2-verwijzing-indicatie-cytologie-volgens-bvo-2",
+          "from": "aanbeveling-neem-cervixcytologie-af-2",
+          "to": "verwijzing-indicatie-cytologie-volgens-bvo-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-neem-cervixcytologie-af-verwijzing-beleid-na-cervixcytologie",
+          "from": "aanbeveling-neem-cervixcytologie-af",
+          "to": "verwijzing-beleid-na-cervixcytologie",
+          "arrow": true
+        }
+      ]
+    },
+    "indicatie-cytologie-volgens-bvo": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Indicatie cytologie volgens BVO",
+          "id": "titel",
+          "gridX": 50,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "hrHPV-status",
+          "id": "hrhpv-status",
+          "gridX": 50,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "positief",
+              "label": "Positief",
+              "edge": "edge-hrhpv-status-positief"
+            },
+            {
+              "value": "negatief",
+              "label": "Negatief",
+              "edge": "edge-hrhpv-status-negatief"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Volgend uitstrijkje volgens BVO",
+          "height": 20,
+          "id": "aanbeveling-volgend-uitstrijkje-volgens-bvo",
+          "gridX": 100,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Cervixcytologie wordt nabepaald",
+          "height": 20,
+          "id": "aanbeveling-cervixcytologie-wordt-nabepaald",
+          "gridX": 50,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Neem cervixcytologie af",
+          "height": 20,
+          "id": "aanbeveling-neem-cervixcytologie-af",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "dataItem",
+          "label": "hrHPV-zelfafnameset (ZAS) gebruikt",
+          "id": "hrhpv-zelfafnameset-zas-gebruikt",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-hrhpv-zelfafnameset-zas-gebruikt-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-hrhpv-zelfafnameset-zas-gebruikt-ja"
+            }
+          ]
+        },
+        {
+          "type": "reference",
+          "label": "Beleid na cervixcytologie",
+          "to": "beleid-na-cervixcytologie",
+          "id": "verwijzing-beleid-na-cervixcytologie",
+          "gridX": 0,
+          "gridY": 130
+        },
+        {
+          "type": "reference",
+          "label": "Beleid na cervixcytologie",
+          "to": "beleid-na-cervixcytologie",
+          "id": "verwijzing-beleid-na-cervixcytologie-2",
+          "gridX": 50,
+          "gridY": 130
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-hrhpv-status",
+          "from": "titel",
+          "to": "hrhpv-status",
+          "arrow": true
+        },
+        {
+          "id": "edge-hrhpv-status-negatief",
+          "from": "hrhpv-status",
+          "to": "aanbeveling-volgend-uitstrijkje-volgens-bvo",
+          "label": "Negatief",
+          "value": "negatief",
+          "arrow": true
+        },
+        {
+          "id": "edge-hrhpv-status-positief",
+          "from": "hrhpv-status",
+          "to": "hrhpv-zelfafnameset-zas-gebruikt",
+          "label": "Positief",
+          "value": "positief",
+          "arrow": true
+        },
+        {
+          "id": "edge-hrhpv-zelfafnameset-zas-gebruikt-ja",
+          "from": "hrhpv-zelfafnameset-zas-gebruikt",
+          "to": "aanbeveling-neem-cervixcytologie-af",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-hrhpv-zelfafnameset-zas-gebruikt-nee",
+          "from": "hrhpv-zelfafnameset-zas-gebruikt",
+          "to": "aanbeveling-cervixcytologie-wordt-nabepaald",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-neem-cervixcytologie-af-verwijzing-beleid-na-cervixcytologie",
+          "from": "aanbeveling-neem-cervixcytologie-af",
+          "to": "verwijzing-beleid-na-cervixcytologie",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-cervixcytologie-wordt-nabepaald-verwijzing-beleid-na-cervixcytologie-2",
+          "from": "aanbeveling-cervixcytologie-wordt-nabepaald",
+          "to": "verwijzing-beleid-na-cervixcytologie-2",
+          "arrow": true
+        }
+      ]
+    },
+    "beleid-na-cervixcytologie": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "recommendation",
+          "text": "Herhaal uitstrijkje (HA)\n{i} Niet binnen 6 weken\n{i} Bij 2x een PAP 0 contact met huisarts over vervolgtraject",
+          "height": 26,
+          "id": "aanbeveling-herhaal-uitstrijkje-ha",
+          "gridX": 0,
+          "gridY": 135
+        },
+        {
+          "type": "recommendation",
+          "text": "Verwijs naar gynaecoloog\n{i} Vermeld de KOPAC-B-score in de brief",
+          "height": 20,
+          "id": "aanbeveling-verwijs-naar-gynaecoloog",
+          "gridX": 300,
+          "gridY": 135
+        },
+        {
+          "type": "title",
+          "label": "Beleid na cervixcytologie",
+          "id": "titel",
+          "gridX": 150,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Aanleiding uitstrijkje",
+          "id": "aanleiding-uitstrijkje",
+          "gridX": 150,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "bevolkingsonderzoek",
+              "label": "Bevolkingsonderzoek",
+              "edge": "edge-aanleiding-uitstrijkje-bevolkingsonderzoek"
+            },
+            {
+              "value": "indicatieve-uitstrijk",
+              "label": "Indicatieve uitstrijk",
+              "edge": "edge-aanleiding-uitstrijkje-indicatieve-uitstrijk"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Herhaal uitstrijkje (HA)\n{i} Niet binnen 6 weken",
+          "height": 20,
+          "id": "aanbeveling-herhaal-uitstrijkje-ha-2",
+          "gridX": 150,
+          "gridY": 135
+        },
+        {
+          "type": "dataItem",
+          "label": "PAP-score",
+          "id": "pap-score",
+          "gridX": 250,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "pap-0",
+              "label": "PAP 0",
+              "edge": "edge-pap-score-pap-0"
+            },
+            {
+              "value": "pap-1",
+              "label": "PAP 1",
+              "edge": "edge-pap-score-pap-1"
+            },
+            {
+              "value": "pap-2-pap-3a1",
+              "label": "PAP 2-PAP 3a1",
+              "edge": "edge-pap-score-pap-2-pap-3a1"
+            },
+            {
+              "value": "gte-pap-3a2",
+              "label": ">=PAP 3a2",
+              "edge": "edge-pap-score-gte-pap-3a2"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Volgend uitstrijkje volgens BVO",
+          "height": 20,
+          "id": "aanbeveling-volgend-uitstrijkje-volgens-bvo",
+          "gridX": 200,
+          "gridY": 135
+        },
+        {
+          "type": "dataItem",
+          "label": "Indicatie triage hrHPV",
+          "id": "indicatie-triage-hrhpv",
+          "gridX": 200,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-indicatie-triage-hrhpv-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-indicatie-triage-hrhpv-ja"
+            }
+          ],
+          "subtree": {
+            "tree": "indicatie-triage-hrhpv",
+            "map": {
+              "aanbeveling-nee": "nee",
+              "aanbeveling-ja": "ja"
+            }
+          }
+        },
+        {
+          "type": "recommendation",
+          "text": "Voer een hrHPV-test uit\n{i} Of bepaal hrHPV na uit eerste uitstrijkje",
+          "height": 20,
+          "id": "aanbeveling-voer-een-hrhpv-test-uit",
+          "gridX": 250,
+          "gridY": 135
+        },
+        {
+          "type": "dataItem",
+          "label": "PAP-score",
+          "id": "pap-score-2",
+          "gridX": 50,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "pap-0",
+              "label": "PAP 0",
+              "edge": "edge-pap-score-2-pap-0"
+            },
+            {
+              "value": "pap-1",
+              "label": "PAP 1",
+              "edge": "edge-pap-score-2-pap-1"
+            },
+            {
+              "value": "gte-pap-2",
+              "label": ">=PAP 2",
+              "edge": "edge-pap-score-2-gte-pap-2"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Neem cervixcytologie af\n{i} Na 6 maanden",
+          "height": 20,
+          "id": "aanbeveling-neem-cervixcytologie-af",
+          "gridX": 50,
+          "gridY": 135
+        },
+        {
+          "type": "recommendation",
+          "text": "Verwijs naar gynaecoloog\n{i} Vermeld de KOPAC-B-score in de brief",
+          "height": 20,
+          "id": "aanbeveling-verwijs-naar-gynaecoloog-2",
+          "gridX": 100,
+          "gridY": 135
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up 6 maanden na BVO",
+          "to": "follow-up-6-maanden-na-bvo",
+          "id": "verwijzing-follow-up-6-maanden-na-bvo",
+          "gridX": 50,
+          "gridY": 165
+        },
+        {
+          "type": "reference",
+          "label": "Beleid na hrHPV-bepaling bij klachten",
+          "to": "beleid-na-hrhpv-bepaling-bij-klachten",
+          "id": "verwijzing-beleid-na-hrhpv-bepaling-bij-klachten",
+          "gridX": 250,
+          "gridY": 165
+        },
+        {
+          "type": "recommendation",
+          "text": "Beleid tijdens colposcopie",
+          "height": 20,
+          "tumor": "cin-ais-vain",
+          "tree": "beleid-tijdens-colposcopie",
+          "icon": "plus-light",
+          "id": "aanbeveling-beleid-tijdens-colposcopie",
+          "gridX": 100,
+          "gridY": 165
+        },
+        {
+          "type": "recommendation",
+          "text": "Beleid tijdens colposcopie",
+          "height": 20,
+          "tumor": "cin-ais-vain",
+          "tree": "beleid-tijdens-colposcopie",
+          "icon": "plus-light",
+          "id": "aanbeveling-beleid-tijdens-colposcopie-2",
+          "gridX": 300,
+          "gridY": 165
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-indicatie-triage-hrhpv-ja",
+          "from": "indicatie-triage-hrhpv",
+          "to": "aanbeveling-voer-een-hrhpv-test-uit",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-2-pap-1",
+          "from": "pap-score-2",
+          "to": "aanbeveling-neem-cervixcytologie-af",
+          "label": "PAP 1",
+          "value": "pap-1",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-2-gte-pap-2",
+          "from": "pap-score-2",
+          "to": "aanbeveling-verwijs-naar-gynaecoloog-2",
+          "label": ">=PAP 2",
+          "value": "gte-pap-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-aanleiding-uitstrijkje",
+          "from": "titel",
+          "to": "aanleiding-uitstrijkje",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanleiding-uitstrijkje-indicatieve-uitstrijk",
+          "from": "aanleiding-uitstrijkje",
+          "to": "pap-score",
+          "label": "Indicatieve uitstrijk",
+          "value": "indicatieve-uitstrijk",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanleiding-uitstrijkje-bevolkingsonderzoek",
+          "from": "aanleiding-uitstrijkje",
+          "to": "pap-score-2",
+          "label": "Bevolkingsonderzoek",
+          "value": "bevolkingsonderzoek",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-gte-pap-3a2",
+          "from": "pap-score",
+          "to": "aanbeveling-verwijs-naar-gynaecoloog",
+          "label": ">=PAP 3a2",
+          "value": "gte-pap-3a2",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-2-pap-0",
+          "from": "pap-score-2",
+          "to": "aanbeveling-herhaal-uitstrijkje-ha",
+          "label": "PAP 0",
+          "value": "pap-0",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-pap-0",
+          "from": "pap-score",
+          "to": "aanbeveling-herhaal-uitstrijkje-ha-2",
+          "label": "PAP 0",
+          "value": "pap-0",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-pap-2-pap-3a1",
+          "from": "pap-score",
+          "to": "aanbeveling-voer-een-hrhpv-test-uit",
+          "label": "PAP 2-PAP 3a1",
+          "value": "pap-2-pap-3a1",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-pap-1",
+          "from": "pap-score",
+          "to": "indicatie-triage-hrhpv",
+          "label": "PAP 1",
+          "value": "pap-1",
+          "arrow": true
+        },
+        {
+          "id": "edge-indicatie-triage-hrhpv-nee",
+          "from": "indicatie-triage-hrhpv",
+          "to": "aanbeveling-volgend-uitstrijkje-volgens-bvo",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-neem-cervixcytologie-af-verwijzing-follow-up-6-maanden-na-bvo",
+          "from": "aanbeveling-neem-cervixcytologie-af",
+          "to": "verwijzing-follow-up-6-maanden-na-bvo",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-verwijs-naar-gynaecoloog-2-aanbeveling-beleid-tijdens-colposcopie",
+          "from": "aanbeveling-verwijs-naar-gynaecoloog-2",
+          "to": "aanbeveling-beleid-tijdens-colposcopie",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-voer-een-hrhpv-test-uit-verwijzing-beleid-na-hrhpv-bepaling-bij-klachten",
+          "from": "aanbeveling-voer-een-hrhpv-test-uit",
+          "to": "verwijzing-beleid-na-hrhpv-bepaling-bij-klachten",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-verwijs-naar-gynaecoloog-aanbeveling-beleid-tijdens-colposcopie-2",
+          "from": "aanbeveling-verwijs-naar-gynaecoloog",
+          "to": "aanbeveling-beleid-tijdens-colposcopie-2",
+          "arrow": true
+        }
+      ]
+    },
+    "follow-up-6-maanden-na-bvo": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Follow-up 6 maanden na BVO",
+          "id": "titel",
+          "gridX": 50,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "PAP-score",
+          "id": "pap-score",
+          "gridX": 50,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "pap-0",
+              "label": "PAP 0",
+              "edge": "edge-pap-score-pap-0"
+            },
+            {
+              "value": "pap-1",
+              "label": "PAP 1",
+              "edge": "edge-pap-score-pap-1"
+            },
+            {
+              "value": "gte-pap-2",
+              "label": ">=PAP 2",
+              "edge": "edge-pap-score-gte-pap-2"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Herhaal uitstrijkje (HA)\n{i} Niet binnen 6 weken",
+          "height": 20,
+          "id": "aanbeveling-herhaal-uitstrijkje-ha",
+          "gridX": 0,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Volgend uitstrijkje volgens BVO",
+          "height": 20,
+          "id": "aanbeveling-volgend-uitstrijkje-volgens-bvo",
+          "gridX": 50,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Verwijs naar gynaecoloog\n{i} Vermeld de KOPAC-B-score in de verwijsbrief",
+          "height": 23,
+          "id": "aanbeveling-verwijs-naar-gynaecoloog",
+          "gridX": 100,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Beleid tijdens colposcopie",
+          "height": 20,
+          "tumor": "cin-ais-vain",
+          "tree": "beleid-tijdens-colposcopie",
+          "icon": "plus-light",
+          "id": "aanbeveling-beleid-tijdens-colposcopie",
+          "gridX": 100,
+          "gridY": 98
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-pap-score-pap-0",
+          "from": "pap-score",
+          "to": "aanbeveling-herhaal-uitstrijkje-ha",
+          "label": "PAP 0",
+          "value": "pap-0",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-pap-score",
+          "from": "titel",
+          "to": "pap-score",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-pap-1",
+          "from": "pap-score",
+          "to": "aanbeveling-volgend-uitstrijkje-volgens-bvo",
+          "label": "PAP 1",
+          "value": "pap-1",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-gte-pap-2",
+          "from": "pap-score",
+          "to": "aanbeveling-verwijs-naar-gynaecoloog",
+          "label": ">=PAP 2",
+          "value": "gte-pap-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-verwijs-naar-gynaecoloog-aanbeveling-beleid-tijdens-colposcopie",
+          "from": "aanbeveling-verwijs-naar-gynaecoloog",
+          "to": "aanbeveling-beleid-tijdens-colposcopie",
+          "arrow": true
+        }
+      ]
+    },
+    "beleid-na-hrhpv-bepaling-bij-klachten": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "recommendation",
+          "text": "Neem cervixcytologie af (na 6 maanden)",
+          "height": 20,
+          "id": "aanbeveling-neem-cervixcytologie-af-na-6-maanden",
+          "gridX": 100,
+          "gridY": 100
+        },
+        {
+          "type": "dataItem",
+          "label": "hrHPV-status",
+          "id": "hrhpv-status",
+          "gridX": 100,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "positief",
+              "label": "Positief",
+              "edge": "edge-hrhpv-status-positief"
+            },
+            {
+              "value": "negatief",
+              "label": "Negatief",
+              "edge": "edge-hrhpv-status-negatief"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Neem cervixcytologie af (na 6 maanden)\n{i} Overleg met patiënte indien persisterende klachten, contact HA en dan nieuw cytologisch onderzoek (geen routine FU, afmelden bij screening volgende ronde)",
+          "height": 39,
+          "id": "aanbeveling-neem-cervixcytologie-af-na-6-maanden-2",
+          "gridX": 50,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Volgend uitstrijkje volgens BVO\n{i} Indien persisterende klachten; verricht aanvullend onderzoek of verwijs naar de gynaecoloog",
+          "height": 33,
+          "id": "aanbeveling-volgend-uitstrijkje-volgens-bvo",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "dataItem",
+          "label": "hrHPV-status",
+          "id": "hrhpv-status-2",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "positief",
+              "label": "Positief",
+              "edge": "edge-hrhpv-status-2-positief"
+            },
+            {
+              "value": "negatief",
+              "label": "Negatief",
+              "edge": "edge-hrhpv-status-2-negatief"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "PAP-score",
+          "id": "pap-score",
+          "gridX": 50,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "pap-1",
+              "label": "PAP 1",
+              "edge": "edge-pap-score-pap-1"
+            },
+            {
+              "value": "gte-pap-2",
+              "label": ">=PAP 2",
+              "edge": "edge-pap-score-gte-pap-2"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Verwijs naar gynaecoloog\n{i} Vermeld de KOPAC-B-score in de verwijsbrief",
+          "height": 23,
+          "id": "aanbeveling-verwijs-naar-gynaecoloog",
+          "gridX": 150,
+          "gridY": 100
+        },
+        {
+          "type": "title",
+          "label": "Beleid na hrHPV-bepaling bij klachten",
+          "id": "titel",
+          "gridX": 50,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Beleid tijdens colposcopie",
+          "height": 20,
+          "tumor": "cin-ais-vain",
+          "tree": "beleid-tijdens-colposcopie",
+          "icon": "plus-light",
+          "id": "aanbeveling-beleid-tijdens-colposcopie",
+          "gridX": 150,
+          "gridY": 149
+        },
+        {
+          "type": "reference",
+          "label": "Follow-up 6 maanden na klachten",
+          "to": "follow-up-6-maanden-na-klachten",
+          "id": "verwijzing-follow-up-6-maanden-na-klachten",
+          "gridX": 50,
+          "gridY": 149
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-pap-score",
+          "from": "titel",
+          "to": "pap-score",
+          "arrow": true
+        },
+        {
+          "id": "edge-hrhpv-status-positief",
+          "from": "hrhpv-status",
+          "to": "aanbeveling-verwijs-naar-gynaecoloog",
+          "label": "Positief",
+          "value": "positief",
+          "arrow": true
+        },
+        {
+          "id": "edge-hrhpv-status-negatief",
+          "from": "hrhpv-status",
+          "to": "aanbeveling-neem-cervixcytologie-af-na-6-maanden",
+          "label": "Negatief",
+          "value": "negatief",
+          "arrow": true
+        },
+        {
+          "id": "edge-hrhpv-status-2-positief",
+          "from": "hrhpv-status-2",
+          "to": "aanbeveling-neem-cervixcytologie-af-na-6-maanden-2",
+          "label": "Positief",
+          "value": "positief",
+          "arrow": true
+        },
+        {
+          "id": "edge-hrhpv-status-2-negatief",
+          "from": "hrhpv-status-2",
+          "to": "aanbeveling-volgend-uitstrijkje-volgens-bvo",
+          "label": "Negatief",
+          "value": "negatief",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-pap-1",
+          "from": "pap-score",
+          "to": "hrhpv-status-2",
+          "label": "PAP 1",
+          "value": "pap-1",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-gte-pap-2",
+          "from": "pap-score",
+          "to": "hrhpv-status",
+          "label": ">=PAP 2",
+          "value": "gte-pap-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-verwijs-naar-gynaecoloog-aanbeveling-beleid-tijdens-colposcopie",
+          "from": "aanbeveling-verwijs-naar-gynaecoloog",
+          "to": "aanbeveling-beleid-tijdens-colposcopie",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-neem-cervixcytologie-af-na-6-maanden-2-verwijzing-follow-up-6-maanden-na-klachten",
+          "from": "aanbeveling-neem-cervixcytologie-af-na-6-maanden-2",
+          "to": "verwijzing-follow-up-6-maanden-na-klachten",
+          "arrow": true
+        }
+      ]
+    },
+    "follow-up-6-maanden-na-klachten": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Follow-up 6 maanden na klachten",
+          "id": "titel",
+          "gridX": 50,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "PAP-score",
+          "id": "pap-score",
+          "gridX": 50,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "pap-0",
+              "label": "PAP 0",
+              "edge": "edge-pap-score-pap-0"
+            },
+            {
+              "value": "pap-1",
+              "label": "PAP 1",
+              "edge": "edge-pap-score-pap-1"
+            },
+            {
+              "value": "gte-pap-2",
+              "label": ">=PAP 2",
+              "edge": "edge-pap-score-gte-pap-2"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Herhaal uitstrijkje (HA)\n{i} Niet binnen 6 weken",
+          "height": 20,
+          "id": "aanbeveling-herhaal-uitstrijkje-ha",
+          "gridX": 0,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Volgend uitstrijkje volgens BVO",
+          "height": 20,
+          "id": "aanbeveling-volgend-uitstrijkje-volgens-bvo",
+          "gridX": 50,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Verwijs naar de gynaecoloog\n{i} Vermeld de KOPAC-B-score in de verwijsbrief",
+          "height": 26,
+          "id": "aanbeveling-verwijs-naar-de-gynaecoloog",
+          "gridX": 100,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Beleid tijdens colposcopie",
+          "height": 20,
+          "tumor": "cin-ais-vain",
+          "tree": "beleid-tijdens-colposcopie",
+          "icon": "plus-light",
+          "id": "aanbeveling-beleid-tijdens-colposcopie",
+          "gridX": 100,
+          "gridY": 101
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-pap-score",
+          "from": "titel",
+          "to": "pap-score",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-pap-0",
+          "from": "pap-score",
+          "to": "aanbeveling-herhaal-uitstrijkje-ha",
+          "label": "PAP 0",
+          "value": "pap-0",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-pap-1",
+          "from": "pap-score",
+          "to": "aanbeveling-volgend-uitstrijkje-volgens-bvo",
+          "label": "PAP 1",
+          "value": "pap-1",
+          "arrow": true
+        },
+        {
+          "id": "edge-pap-score-gte-pap-2",
+          "from": "pap-score",
+          "to": "aanbeveling-verwijs-naar-de-gynaecoloog",
+          "label": ">=PAP 2",
+          "value": "gte-pap-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-verwijs-naar-de-gynaecoloog-aanbeveling-beleid-tijdens-colposcopie",
+          "from": "aanbeveling-verwijs-naar-de-gynaecoloog",
+          "to": "aanbeveling-beleid-tijdens-colposcopie",
+          "arrow": true
+        }
+      ]
+    },
+    "indicatie-triage-hrhpv": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Indicatie triage hrHPV",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Beelden lastig te interpreteren",
+          "id": "beelden-lastig-te-interpreteren",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-beelden-lastig-te-interpreteren-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-beelden-lastig-te-interpreteren-ja"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Onderscheid endometrium/endocervicale pathologie",
+          "id": "onderscheid-endometrium-endocervicale-pathologie",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-onderscheid-endometrium-endocervicale-pathologie-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-onderscheid-endometrium-endocervicale-pathologie-ja"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Onduidelijke aard afwijking (atrofie)",
+          "id": "onduidelijke-aard-afwijking-atrofie",
+          "gridX": 0,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-onduidelijke-aard-afwijking-atrofie-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-onduidelijke-aard-afwijking-atrofie-ja"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Discrepanties tussen cytologisch beeld en colposcopie of medische gegevens",
+          "id": "discrepanties-tussen-cytologisch-beeld-en-colposcopie-of-medische-gegevens",
+          "gridX": 0,
+          "gridY": 135,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-discrepanties-tussen-cytologisch-beeld-en-colposcopie-of-medische-gegevens-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-discrepanties-tussen-cytologisch-beeld-en-colposcopie-of-medische-gegevens-ja"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Nee",
+          "height": 20,
+          "id": "aanbeveling-nee",
+          "gridX": 0,
+          "gridY": 170
+        },
+        {
+          "type": "recommendation",
+          "text": "Ja",
+          "height": 20,
+          "id": "aanbeveling-ja",
+          "gridX": 50,
+          "gridY": 170
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-beelden-lastig-te-interpreteren",
+          "from": "titel",
+          "to": "beelden-lastig-te-interpreteren",
+          "arrow": true
+        },
+        {
+          "id": "edge-beelden-lastig-te-interpreteren-nee",
+          "from": "beelden-lastig-te-interpreteren",
+          "to": "onderscheid-endometrium-endocervicale-pathologie",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-onderscheid-endometrium-endocervicale-pathologie-nee",
+          "from": "onderscheid-endometrium-endocervicale-pathologie",
+          "to": "onduidelijke-aard-afwijking-atrofie",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-onduidelijke-aard-afwijking-atrofie-nee",
+          "from": "onduidelijke-aard-afwijking-atrofie",
+          "to": "discrepanties-tussen-cytologisch-beeld-en-colposcopie-of-medische-gegevens",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-discrepanties-tussen-cytologisch-beeld-en-colposcopie-of-medische-gegevens-nee",
+          "from": "discrepanties-tussen-cytologisch-beeld-en-colposcopie-of-medische-gegevens",
+          "to": "aanbeveling-nee",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-beelden-lastig-te-interpreteren-ja",
+          "from": "beelden-lastig-te-interpreteren",
+          "to": "aanbeveling-ja",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-onderscheid-endometrium-endocervicale-pathologie-ja",
+          "from": "onderscheid-endometrium-endocervicale-pathologie",
+          "to": "aanbeveling-ja",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-onduidelijke-aard-afwijking-atrofie-ja",
+          "from": "onduidelijke-aard-afwijking-atrofie",
+          "to": "aanbeveling-ja",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-discrepanties-tussen-cytologisch-beeld-en-colposcopie-of-medische-gegevens-ja",
+          "from": "discrepanties-tussen-cytologisch-beeld-en-colposcopie-of-medische-gegevens",
+          "to": "aanbeveling-ja",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        }
+      ]
+    },
+    "gynaecologische-klachten": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Gynaecologische klachten",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Contactbloedingen",
+          "id": "contactbloedingen",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-contactbloedingen-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-contactbloedingen-ja"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Intermenstrueel bloedverlies",
+          "id": "intermenstrueel-bloedverlies",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-intermenstrueel-bloedverlies-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-intermenstrueel-bloedverlies-ja"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Postmenopauzaal bloedverlies",
+          "id": "postmenopauzaal-bloedverlies",
+          "gridX": 0,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-postmenopauzaal-bloedverlies-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-postmenopauzaal-bloedverlies-ja"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Onverklaarbare abnormale fluor",
+          "id": "onverklaarbare-abnormale-fluor",
+          "gridX": 0,
+          "gridY": 135,
+          "interactive": true,
+          "options": [
+            {
+              "value": "nee",
+              "label": "Nee",
+              "edge": "edge-onverklaarbare-abnormale-fluor-nee"
+            },
+            {
+              "value": "ja",
+              "label": "Ja",
+              "edge": "edge-onverklaarbare-abnormale-fluor-ja"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Nee",
+          "height": 20,
+          "id": "aanbeveling-nee",
+          "gridX": 0,
+          "gridY": 170
+        },
+        {
+          "type": "recommendation",
+          "text": "Ja",
+          "height": 20,
+          "id": "aanbeveling-ja",
+          "gridX": 50,
+          "gridY": 170
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-contactbloedingen",
+          "from": "titel",
+          "to": "contactbloedingen",
+          "arrow": true
+        },
+        {
+          "id": "edge-contactbloedingen-nee",
+          "from": "contactbloedingen",
+          "to": "intermenstrueel-bloedverlies",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-intermenstrueel-bloedverlies-nee",
+          "from": "intermenstrueel-bloedverlies",
+          "to": "postmenopauzaal-bloedverlies",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-postmenopauzaal-bloedverlies-nee",
+          "from": "postmenopauzaal-bloedverlies",
+          "to": "onverklaarbare-abnormale-fluor",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-onverklaarbare-abnormale-fluor-nee",
+          "from": "onverklaarbare-abnormale-fluor",
+          "to": "aanbeveling-nee",
+          "label": "Nee",
+          "value": "nee",
+          "arrow": true
+        },
+        {
+          "id": "edge-contactbloedingen-ja",
+          "from": "contactbloedingen",
+          "to": "aanbeveling-ja",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-intermenstrueel-bloedverlies-ja",
+          "from": "intermenstrueel-bloedverlies",
+          "to": "aanbeveling-ja",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-postmenopauzaal-bloedverlies-ja",
+          "from": "postmenopauzaal-bloedverlies",
+          "to": "aanbeveling-ja",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        },
+        {
+          "id": "edge-onverklaarbare-abnormale-fluor-ja",
+          "from": "onverklaarbare-abnormale-fluor",
+          "to": "aanbeveling-ja",
+          "label": "Ja",
+          "value": "ja",
+          "arrow": true
+        }
+      ]
+    }
+  }
 }

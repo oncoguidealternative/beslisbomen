@@ -1,0 +1,2168 @@
+{
+ "source": {
+  "site": "oncoguide.nl",
+  "project": 29,
+  "name": "Cervixcytologie",
+  "publishID": "2979493c-252a-46ac-b720-389d7c0646c8",
+  "publishDate": "2019-07-31T07:40:42.713Z",
+  "exported": "2026-12-08T08:35:18.451Z"
+ },
+ "dataitems": [
+  {
+   "id": 3014,
+   "name": "PAP-score",
+   "unit": null,
+   "type": 2,
+   "values": [
+    {
+     "id": 5675,
+     "name": "PAP 0",
+     "index": 0
+    },
+    {
+     "id": 5678,
+     "name": "PAP 1",
+     "index": 1
+    },
+    {
+     "id": 5680,
+     "name": "PAP 2",
+     "index": 2
+    },
+    {
+     "id": 5684,
+     "name": "PAP 3a1",
+     "index": 3
+    },
+    {
+     "id": 5685,
+     "name": "PAP 3a2",
+     "index": 4
+    },
+    {
+     "id": 5700,
+     "name": "PAP 4",
+     "index": 6
+    },
+    {
+     "id": 5697,
+     "name": "PAP 5",
+     "index": 7
+    },
+    {
+     "id": 5686,
+     "name": "PAP 3b",
+     "index": 5
+    }
+   ]
+  },
+  {
+   "id": 3016,
+   "name": "Onverklaarbare abnormale fluor",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5522,
+     "name": "Ja",
+     "index": 1
+    },
+    {
+     "id": 5523,
+     "name": "Nee",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 3015,
+   "name": "Cervicale afwijkingen",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5522,
+     "name": "Ja",
+     "index": 1
+    },
+    {
+     "id": 5523,
+     "name": "Nee",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 3017,
+   "name": "Postmenopauzaal bloedverlies",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5522,
+     "name": "Ja",
+     "index": 1
+    },
+    {
+     "id": 5523,
+     "name": "Nee",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 3009,
+   "name": "Indicatie triage hrHPV",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5522,
+     "name": "Ja",
+     "index": 1
+    },
+    {
+     "id": 5523,
+     "name": "Nee",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 3018,
+   "name": "Intermenstrueel bloedverlies",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5522,
+     "name": "Ja",
+     "index": 1
+    },
+    {
+     "id": 5523,
+     "name": "Nee",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 3020,
+   "name": "Gynaecologische klachten",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5522,
+     "name": "Ja",
+     "index": 1
+    },
+    {
+     "id": 5523,
+     "name": "Nee",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 3162,
+   "name": "hrHPV-zelfafnameset (ZAS) gebruikt",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5522,
+     "name": "Ja",
+     "index": 1
+    },
+    {
+     "id": 5523,
+     "name": "Nee",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 3019,
+   "name": "Contactbloedingen",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5522,
+     "name": "Ja",
+     "index": 1
+    },
+    {
+     "id": 5523,
+     "name": "Nee",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 3003,
+   "name": "Discrepanties tussen cytologisch beeld en colposcopie of medische gegevens",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5522,
+     "name": "Ja",
+     "index": 1
+    },
+    {
+     "id": 5523,
+     "name": "Nee",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 3024,
+   "name": "Onduidelijke aard afwijking (atrofie",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5522,
+     "name": "Ja",
+     "index": 1
+    },
+    {
+     "id": 5523,
+     "name": "Nee",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 3023,
+   "name": "Onderscheid endometrium/endocervicale pathologie",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5522,
+     "name": "Ja",
+     "index": 1
+    },
+    {
+     "id": 5523,
+     "name": "Nee",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 3002,
+   "name": "Beelden lastig te interpreteren",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5522,
+     "name": "Ja",
+     "index": 1
+    },
+    {
+     "id": 5523,
+     "name": "Nee",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 3116,
+   "name": "Aanleiding uitstrijkje",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5927,
+     "name": "Indicatieve uitstrijk",
+     "index": 1
+    },
+    {
+     "id": 5926,
+     "name": "Bevolkingsonderzoek",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 3005,
+   "name": "hrHPV-status",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 5669,
+     "name": "Positief",
+     "index": 0
+    },
+    {
+     "id": 5693,
+     "name": "Negatief",
+     "index": 1
+    }
+   ]
+  }
+ ],
+ "trees": [
+  {
+   "id": 208,
+   "name": "Zorgpad richtlijn Cervixcytologie",
+   "type": 21,
+   "dataItemID": null,
+   "rootID": 29391,
+   "isMenuTree": true,
+   "inOverview": true,
+   "information": "",
+   "nodes": [
+    {
+     "id": 29391,
+     "name": "Zorgpad richtlijn Cervixcytologie",
+     "left": 0,
+     "top": 100,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 29392,
+     "name": "Initiële diagnostiek",
+     "left": 0,
+     "top": 230,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 226,
+     "projectId": 29,
+     "ranges": []
+    },
+    {
+     "id": 29393,
+     "name": "Indicatie cytologie volgens BVO",
+     "left": -250,
+     "top": 360,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 255,
+     "projectId": 29,
+     "ranges": []
+    },
+    {
+     "id": 29394,
+     "name": "Beleid na cervixcytologie",
+     "left": 0,
+     "top": 490,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 256,
+     "projectId": 29,
+     "ranges": []
+    },
+    {
+     "id": 29395,
+     "name": "Beleid na hrHPV-bepaling bij klachten",
+     "left": 250,
+     "top": 620,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 258,
+     "projectId": 29,
+     "ranges": []
+    },
+    {
+     "id": 29396,
+     "name": "Follow-up 6 maanden na BVO",
+     "left": -250,
+     "top": 750,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 257,
+     "projectId": 29,
+     "ranges": []
+    },
+    {
+     "id": 29397,
+     "name": "Follow-up 6 maanden na klachten",
+     "left": 250,
+     "top": 750,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 259,
+     "projectId": 29,
+     "ranges": []
+    },
+    {
+     "id": 29398,
+     "name": "Zorgpad richtlijn CIN, AIS, VAIN",
+     "left": 0,
+     "top": 750,
+     "type": 8,
+     "dataItem": null,
+     "referenceId": 207,
+     "projectId": 28,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 29391,
+     "target": 29392,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 29392,
+     "target": 29393,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 29392,
+     "target": 29394,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 29393,
+     "target": 29394,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 29394,
+     "target": 29395,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 29394,
+     "target": 29396,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 29395,
+     "target": 29397,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 29394,
+     "target": 29398,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 226,
+   "name": "Initiële diagnostiek",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 141061,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:<br>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op <a href=\"https://www.oncoline.nl/cervixcytologie\">https://www.oncoline.nl/cervixcytologie</a></p>",
+   "nodes": [
+    {
+     "id": 141058,
+     "name": "Cervicale afwijkingen",
+     "left": 200,
+     "top": 500,
+     "type": 2,
+     "dataItem": 3015,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141059,
+     "name": "Geen indicatie voor cervixcytologie of hrHPV-bepaling\n\n(i) Heroverweeg indicatie uitstrijk",
+     "left": 200,
+     "top": 700,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141060,
+     "name": "Neem cervixcytologie af\n\n(i) Op indicatie hrHPV (na)bepalen",
+     "left": -50,
+     "top": 700,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141061,
+     "name": "Initiële diagnostiek",
+     "left": -50,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141062,
+     "name": "Aanleiding uitstrijkje",
+     "left": -50,
+     "top": 150,
+     "type": 2,
+     "dataItem": 3116,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141063,
+     "name": "Neem cervixcytologie af\n\n(i) hrHPV wordt in eerste instantie bepaald",
+     "left": -300,
+     "top": 700,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141064,
+     "name": "Gynaecologische klachten",
+     "left": 200,
+     "top": 300,
+     "type": 2,
+     "dataItem": 3020,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141065,
+     "name": "hrHPV-zelfafnameset (ZAS) gebruikt",
+     "left": -300,
+     "top": 500,
+     "type": 2,
+     "dataItem": 3162,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141066,
+     "name": "Indicatie cytologie volgens BVO",
+     "left": -550,
+     "top": 850,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 255,
+     "projectId": 29,
+     "ranges": []
+    },
+    {
+     "id": 141067,
+     "name": "Indicatie cytologie volgens BVO",
+     "left": -300,
+     "top": 850,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 255,
+     "projectId": 29,
+     "ranges": []
+    },
+    {
+     "id": 141068,
+     "name": "Beleid na cervixcytologie",
+     "left": -50,
+     "top": 850,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 256,
+     "projectId": 29,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 141064,
+     "target": 141058,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141062,
+     "target": 141064,
+     "name": "Indicatieve uitstrijk",
+     "ranges": [
+      {
+       "max": "5927",
+       "min": "5927",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141058,
+     "target": 141059,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141061,
+     "target": 141062,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 141058,
+     "target": 141060,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141064,
+     "target": 141060,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141062,
+     "target": 141065,
+     "name": "Bevolkingsonderzoek",
+     "ranges": [
+      {
+       "max": "5926",
+       "min": "5926",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141065,
+     "target": 141063,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141065,
+     "target": 141066,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141063,
+     "target": 141067,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 141060,
+     "target": 141068,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 255,
+   "name": "Indicatie cytologie volgens BVO",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 141025,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:<br>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op <a href=\"https://www.oncoline.nl/cervixcytologie\">https://www.oncoline.nl/cervixcytologie</a></p>",
+   "nodes": [
+    {
+     "id": 141025,
+     "name": "Indicatie cytologie volgens BVO",
+     "left": 0,
+     "top": 50,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141026,
+     "name": "hrHPV-status",
+     "left": 0,
+     "top": 200,
+     "type": 2,
+     "dataItem": 3005,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141027,
+     "name": "Volgend uitstrijkje volgens BVO",
+     "left": 250,
+     "top": 550,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141028,
+     "name": "Cervixcytologie wordt nabepaald",
+     "left": 0,
+     "top": 550,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141029,
+     "name": "Neem cervixcytologie af",
+     "left": -250,
+     "top": 550,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141030,
+     "name": "hrHPV-zelfafnameset (ZAS) gebruikt",
+     "left": -250,
+     "top": 350,
+     "type": 2,
+     "dataItem": 3162,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141031,
+     "name": "Beleid na cervixcytologie",
+     "left": -250,
+     "top": 700,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 256,
+     "projectId": 29,
+     "ranges": []
+    },
+    {
+     "id": 141032,
+     "name": "Beleid na cervixcytologie",
+     "left": 0,
+     "top": 700,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 256,
+     "projectId": 29,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 141025,
+     "target": 141026,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 141026,
+     "target": 141027,
+     "name": "Negatief",
+     "ranges": [
+      {
+       "max": "5693",
+       "min": "5693",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141026,
+     "target": 141030,
+     "name": "Positief",
+     "ranges": [
+      {
+       "max": "5669",
+       "min": "5669",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141030,
+     "target": 141029,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141030,
+     "target": 141028,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141029,
+     "target": 141031,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 141028,
+     "target": 141032,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 256,
+   "name": "Beleid na cervixcytologie",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 142835,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:<br>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op <a href=\"https://www.oncoline.nl/cervixcytologie\">https://www.oncoline.nl/cervixcytologie</a></p>",
+   "nodes": [
+    {
+     "id": 142833,
+     "name": "Herhaal uitstrijkje (HA)\n\n(i) Niet binnen 6 weken\n\n(i) Bij 2x een PAP 0 contact met huisarts over vervolgtraject",
+     "left": -1150,
+     "top": 450,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 142834,
+     "name": "Verwijs naar gynaecoloog\n\n(i) Vermeld de KOPAC-B-score in de brief",
+     "left": 350,
+     "top": 450,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 142835,
+     "name": "Beleid na cervixcytologie",
+     "left": -400,
+     "top": -200,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 142836,
+     "name": "Aanleiding uitstrijkje",
+     "left": -400,
+     "top": -50,
+     "type": 2,
+     "dataItem": 3116,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 142837,
+     "name": "Herhaal uitstrijkje (HA)\n\n(i) Niet binnen 6 weken",
+     "left": -400,
+     "top": 450,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 142838,
+     "name": "PAP-score",
+     "left": 100,
+     "top": 100,
+     "type": 2,
+     "dataItem": 3014,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 142839,
+     "name": "Volgend uitstrijkje volgens BVO",
+     "left": -150,
+     "top": 450,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 142840,
+     "name": "Indicatie triage hrHPV",
+     "left": -150,
+     "top": 250,
+     "type": 2,
+     "dataItem": 3009,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 142841,
+     "name": "Voer een hrHPV-test uit\n\n(i) Of bepaal hrHPV na uit eerste uitstrijkje",
+     "left": 100,
+     "top": 450,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 142842,
+     "name": "PAP-score",
+     "left": -900,
+     "top": 250,
+     "type": 2,
+     "dataItem": 3014,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 142843,
+     "name": "Neem cervixcytologie af\n\n(i) Na 6 maanden",
+     "left": -900,
+     "top": 450,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 142844,
+     "name": "Verwijs naar gynaecoloog\n\n(i) Vermeld de KOPAC-B score in de brief",
+     "left": -650,
+     "top": 450,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 142845,
+     "name": "Follow-up 6 maanden na BVO",
+     "left": -900,
+     "top": 600,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 257,
+     "projectId": 29,
+     "ranges": []
+    },
+    {
+     "id": 142846,
+     "name": "Beleid na hrHPV-bepaling bij klachten",
+     "left": 100,
+     "top": 600,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 258,
+     "projectId": 29,
+     "ranges": []
+    },
+    {
+     "id": 142847,
+     "name": "Beleid tijdens colposcopie",
+     "left": -650,
+     "top": 600,
+     "type": 8,
+     "dataItem": null,
+     "referenceId": 236,
+     "projectId": 28,
+     "ranges": []
+    },
+    {
+     "id": 142848,
+     "name": "Beleid tijdens colposcopie",
+     "left": 350,
+     "top": 600,
+     "type": 8,
+     "dataItem": null,
+     "referenceId": 236,
+     "projectId": 28,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 142840,
+     "target": 142841,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 142842,
+     "target": 142843,
+     "name": "PAP 1",
+     "ranges": [
+      {
+       "max": "5678",
+       "min": "5678",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 142842,
+     "target": 142844,
+     "name": ">= PAP2",
+     "ranges": [
+      {
+       "max": "5697",
+       "min": "5680",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 142835,
+     "target": 142836,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 142836,
+     "target": 142838,
+     "name": "Indicatieve uitstrijk",
+     "ranges": [
+      {
+       "max": "5927",
+       "min": "5927",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 142836,
+     "target": 142842,
+     "name": "Bevolkingsonderzoek",
+     "ranges": [
+      {
+       "max": "5926",
+       "min": "5926",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 142838,
+     "target": 142834,
+     "name": ">=PAP 3a2",
+     "ranges": [
+      {
+       "max": "5697",
+       "min": "5685",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 142842,
+     "target": 142833,
+     "name": "PAP 0",
+     "ranges": [
+      {
+       "max": "5675",
+       "min": "5675",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 142838,
+     "target": 142837,
+     "name": "PAP 0",
+     "ranges": [
+      {
+       "max": "5675",
+       "min": "5675",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 142838,
+     "target": 142841,
+     "name": "PAP 2-PAP 3a1",
+     "ranges": [
+      {
+       "max": "5684",
+       "min": "5680",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 142838,
+     "target": 142840,
+     "name": "PAP 1",
+     "ranges": [
+      {
+       "max": "5678",
+       "min": "5678",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 142840,
+     "target": 142839,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 142843,
+     "target": 142845,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 142844,
+     "target": 142847,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 142841,
+     "target": 142846,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 142834,
+     "target": 142848,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 257,
+   "name": "Follow-up 6 maanden na BVO",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 140993,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:<br>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op <a href=\"https://www.oncoline.nl/cervixcytologie\">https://www.oncoline.nl/cervixcytologie</a></p>",
+   "nodes": [
+    {
+     "id": 140993,
+     "name": "Follow-up 6 maanden na BVO",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 140994,
+     "name": "PAP-score",
+     "left": 0,
+     "top": 150,
+     "type": 2,
+     "dataItem": 3014,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 140995,
+     "name": "Herhaal uitstrijkje (HA)\n\n(i) Niet binnen 6 weken",
+     "left": -250,
+     "top": 350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 140996,
+     "name": "Volgend uitstrijkje volgens BVO",
+     "left": 0,
+     "top": 350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 140997,
+     "name": "Verwijs naar gynaecoloog\n\n(i) Vermeld de KOPAC-B-score in de verwijsbrief",
+     "left": 250,
+     "top": 350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 140998,
+     "name": "Beleid tijdens colposcopie",
+     "left": 250,
+     "top": 500,
+     "type": 8,
+     "dataItem": null,
+     "referenceId": 236,
+     "projectId": 28,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 140994,
+     "target": 140995,
+     "name": "PAP 0",
+     "ranges": [
+      {
+       "max": "5675",
+       "min": "5675",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 140993,
+     "target": 140994,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 140994,
+     "target": 140996,
+     "name": "PAP 1",
+     "ranges": [
+      {
+       "max": "5678",
+       "min": "5678",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 140994,
+     "target": 140997,
+     "name": "PAP >=2",
+     "ranges": [
+      {
+       "max": "5697",
+       "min": "5680",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 140997,
+     "target": 140998,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 258,
+   "name": "Beleid na hrHPV-bepaling bij klachten",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 140984,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:<br>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op <a href=\"https://www.oncoline.nl/cervixcytologie\">https://www.oncoline.nl/cervixcytologie</a></p>",
+   "nodes": [
+    {
+     "id": 140977,
+     "name": "Neem cervixcytologie af (na 6 maanden)",
+     "left": 100,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 140978,
+     "name": "hrHPV-status",
+     "left": 100,
+     "top": 300,
+     "type": 2,
+     "dataItem": 3005,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 140979,
+     "name": "Neem cervixcytologie af (na 6 maanden)\n\n(i) Overleg met patiënte indien persisterende klachten, contact HA en dan nieuw cytologisch onderzoek (geen routine FU, afmelden bij screening volgende ronde)",
+     "left": -150,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 140980,
+     "name": "Volgend uitstrijkje volgens BVO\n\n(i) Indien persisterende klachten; verricht aanvullend onderzoek of verwijs naar de gynaecoloog",
+     "left": -400,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 140981,
+     "name": "hrHPV-status",
+     "left": -400,
+     "top": 300,
+     "type": 2,
+     "dataItem": 3005,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 140982,
+     "name": "PAP-score",
+     "left": -150,
+     "top": 150,
+     "type": 2,
+     "dataItem": 3014,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 140983,
+     "name": "Verwijs naar gynaecoloog\n\n(i) Vermeld de KOPAC-B-score in de verwijsbrief",
+     "left": 350,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 140984,
+     "name": "Beleid na hrHPV-bepaling bij klachten",
+     "left": -150,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 140985,
+     "name": "Beleid tijdens colposcopie",
+     "left": 350,
+     "top": 740,
+     "type": 8,
+     "dataItem": null,
+     "referenceId": 236,
+     "projectId": 28,
+     "ranges": []
+    },
+    {
+     "id": 140986,
+     "name": "Follow-up 6 maanden na klachten",
+     "left": -150,
+     "top": 740,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 259,
+     "projectId": 29,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 140984,
+     "target": 140982,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 140978,
+     "target": 140983,
+     "name": "Positief",
+     "ranges": [
+      {
+       "max": "5669",
+       "min": "5669",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 140978,
+     "target": 140977,
+     "name": "Negatief",
+     "ranges": [
+      {
+       "max": "5693",
+       "min": "5693",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 140981,
+     "target": 140979,
+     "name": "Positief",
+     "ranges": [
+      {
+       "max": "5669",
+       "min": "5669",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 140981,
+     "target": 140980,
+     "name": "Negatief",
+     "ranges": [
+      {
+       "max": "5693",
+       "min": "5693",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 140982,
+     "target": 140981,
+     "name": "PAP 1",
+     "ranges": [
+      {
+       "max": "5678",
+       "min": "5678",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 140982,
+     "target": 140978,
+     "name": ">=PAP 2",
+     "ranges": [
+      {
+       "max": "5697",
+       "min": "5680",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 140983,
+     "target": 140985,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 140979,
+     "target": 140986,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 259,
+   "name": "Follow-up 6 maanden na klachten",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 141011,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:<br>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op <a href=\"https://www.oncoline.nl/cervixcytologie\">https://www.oncoline.nl/cervixcytologie</a></p>",
+   "nodes": [
+    {
+     "id": 141011,
+     "name": "Follow-up 6 maanden na klachten",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141012,
+     "name": "PAP-score",
+     "left": 0,
+     "top": 150,
+     "type": 2,
+     "dataItem": 3014,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141013,
+     "name": "Herhaal uitstrijkje (HA)\n\n(i) Niet binnen 6 weken",
+     "left": -250,
+     "top": 350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141014,
+     "name": "Volgend uitstrijkje volgens BVO",
+     "left": 0,
+     "top": 350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141015,
+     "name": "Verwijs naar de gynaecoloog\n\n(i) Vermeld de KOPAC-B-score in de verwijsbrief",
+     "left": 250,
+     "top": 350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141016,
+     "name": "Beleid tijdens colposcopie",
+     "left": 250,
+     "top": 500,
+     "type": 8,
+     "dataItem": null,
+     "referenceId": 236,
+     "projectId": 28,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 141011,
+     "target": 141012,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 141012,
+     "target": 141013,
+     "name": "PAP 0",
+     "ranges": [
+      {
+       "max": "5675",
+       "min": "5675",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141012,
+     "target": 141014,
+     "name": "PAP 1",
+     "ranges": [
+      {
+       "max": "5678",
+       "min": "5678",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141012,
+     "target": 141015,
+     "name": ">=PAP 2",
+     "ranges": [
+      {
+       "max": "5697",
+       "min": "5680",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141015,
+     "target": 141016,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 260,
+   "name": "Indicatie triage hrHPV",
+   "type": 0,
+   "dataItemID": 3009,
+   "rootID": 141040,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:<br>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op <a href=\"https://www.oncoline.nl/cervixcytologie\">https://www.oncoline.nl/cervixcytologie</a></p>",
+   "nodes": [
+    {
+     "id": 141040,
+     "name": "Indicatie triage hrHPV",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141041,
+     "name": "Beelden lastig te interpreteren",
+     "left": 0,
+     "top": 150,
+     "type": 2,
+     "dataItem": 3002,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141042,
+     "name": "Onderscheid endometrium/endocervicale pathologie",
+     "left": 0,
+     "top": 350,
+     "type": 2,
+     "dataItem": 3023,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141043,
+     "name": "Onduidelijke aard afwijking (atrofie)",
+     "left": 0,
+     "top": 550,
+     "type": 2,
+     "dataItem": 3024,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141044,
+     "name": "Discrepanties tussen cytologisch beeld en colposcopie of medische gegevens",
+     "left": 0,
+     "top": 750,
+     "type": 2,
+     "dataItem": 3003,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 141045,
+     "name": "Nee",
+     "left": 0,
+     "top": 950,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 141046,
+     "name": "Ja",
+     "left": 250,
+     "top": 950,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ],
+   "connections": [
+    {
+     "source": 141040,
+     "target": 141041,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 141041,
+     "target": 141042,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141042,
+     "target": 141043,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141043,
+     "target": 141044,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141044,
+     "target": 141045,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141041,
+     "target": 141046,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141042,
+     "target": 141046,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141043,
+     "target": 141046,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 141044,
+     "target": 141046,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 254,
+   "name": "Gynaecologische klachten",
+   "type": 0,
+   "dataItemID": 3020,
+   "rootID": 32080,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:<br>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op <a href=\"https://www.oncoline.nl/cervixcytologie\">https://www.oncoline.nl/cervixcytologie</a></p>",
+   "nodes": [
+    {
+     "id": 32080,
+     "name": "Gynaecologische klachten",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 32081,
+     "name": "Contactbloedingen",
+     "left": 0,
+     "top": 150,
+     "type": 2,
+     "dataItem": 3019,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 32082,
+     "name": "Intermenstrueel bloedverlies",
+     "left": 0,
+     "top": 350,
+     "type": 2,
+     "dataItem": 3018,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 32083,
+     "name": "Postmenopauzaal bloedverlies",
+     "left": 0,
+     "top": 550,
+     "type": 2,
+     "dataItem": 3017,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 32084,
+     "name": "Onverklaarbare abnormale fluor",
+     "left": 0,
+     "top": 750,
+     "type": 2,
+     "dataItem": 3016,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 32085,
+     "name": "Nee",
+     "left": 0,
+     "top": 950,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 32086,
+     "name": "Ja",
+     "left": 250,
+     "top": 950,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ],
+   "connections": [
+    {
+     "source": 32080,
+     "target": 32081,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 32081,
+     "target": 32082,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 32082,
+     "target": 32083,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 32083,
+     "target": 32084,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 32084,
+     "target": 32085,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "5523",
+       "min": "5523",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 32081,
+     "target": 32086,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 32082,
+     "target": 32086,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 32083,
+     "target": 32086,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 32084,
+     "target": 32086,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "5522",
+       "min": "5522",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

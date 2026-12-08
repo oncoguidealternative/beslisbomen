@@ -1,4 +1,9 @@
 {
+  "226": {
+    "tumor": "cervixcytologie",
+    "tree": "initiele-diagnostiek",
+    "naam": "Initiële diagnostiek"
+  },
   "236": {
     "tumor": "cin-ais-vain",
     "tree": "beleid-tijdens-colposcopie",
@@ -43,6 +48,41 @@
     "tumor": "cin-ais-vain",
     "tree": "beleid-histologie-primair-onbehandeld-laaggradig",
     "naam": "Beleid na histologie na primair onbehandelde laaggradige afwijking"
+  },
+  "254": {
+    "tumor": "cervixcytologie",
+    "tree": "gynaecologische-klachten",
+    "naam": "Gynaecologische klachten"
+  },
+  "255": {
+    "tumor": "cervixcytologie",
+    "tree": "indicatie-cytologie-volgens-bvo",
+    "naam": "Indicatie cytologie volgens BVO"
+  },
+  "256": {
+    "tumor": "cervixcytologie",
+    "tree": "beleid-na-cervixcytologie",
+    "naam": "Beleid na cervixcytologie"
+  },
+  "257": {
+    "tumor": "cervixcytologie",
+    "tree": "follow-up-6-maanden-na-bvo",
+    "naam": "Follow-up 6 maanden na BVO"
+  },
+  "258": {
+    "tumor": "cervixcytologie",
+    "tree": "beleid-na-hrhpv-bepaling-bij-klachten",
+    "naam": "Beleid na hrHPV-bepaling bij klachten"
+  },
+  "259": {
+    "tumor": "cervixcytologie",
+    "tree": "follow-up-6-maanden-na-klachten",
+    "naam": "Follow-up 6 maanden na klachten"
+  },
+  "260": {
+    "tumor": "cervixcytologie",
+    "tree": "indicatie-triage-hrhpv",
+    "naam": "Indicatie triage hrHPV"
   },
   "10481": {
     "tumor": "borderline-ovarium",
