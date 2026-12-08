@@ -1,0 +1,31 @@
+{
+  "tumor": "cervixcytologie",
+  "export": "../exports/oncoguide-29.json",
+  "menu": 208,
+  "titel": "Zorgpad richtlijn Cervixcytologie",
+  "bron": {
+    "richtlijn": "Cervixcytologie",
+    "organisatie": "NVOG (Nederlandse Vereniging voor Obstetrie en Gynaecologie)",
+    "url": "https://www.oncoline.nl/cervixcytologie"
+  },
+  "extern": {
+    "207": {
+      "tumor": "cin-ais-vain"
+    }
+  },
+  "behoudOverzicht": false,
+  "vervang": [
+    [
+      "PAP >=2",
+      ">=PAP 2"
+    ],
+    [
+      ">= PAP2",
+      ">=PAP 2"
+    ],
+    [
+      "KOPAC-B score",
+      "KOPAC-B-score"
+    ]
+  ]
+}
