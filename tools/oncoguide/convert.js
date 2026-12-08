@@ -138,9 +138,8 @@ function onderbouwing(html, cfg) {
       return p.replace(/\s*Disclaimer\s*:.*$/i, '').replace(/\s*Richtlijntekst is te vinden op\s*:?.*$/i, '').trim();
     })
     .filter(Boolean);
-  // oncoline.nl bestaat niet meer: een link naar de richtlijnendatabase gaat voor
-  const good = links.filter(function (u) { return /^https:\/\//.test(u); })
-    .sort(function (a, b) { return /oncoline\.nl/.test(a) - /oncoline\.nl/.test(b); });
+  // oncoline.nl bestaat niet meer: zulke links vallen weg, dan geldt de bron van het zorgpad (configuratie)
+  const good = links.filter(function (u) { return /^https:\/\//.test(u) && !/oncoline\.nl/i.test(u); });
   return {text: paras.join('\n\n'), url: good[0] || null};
 }
 

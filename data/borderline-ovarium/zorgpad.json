@@ -1747,9 +1747,6 @@
     },
     "morfologie": {
       "onderbouwing": "Het totale oppervlak van deze microinvasie mag niet groter zijn dan 10 mm² en een individueel veld mag maximaal een diameter hebben van 3 mm. Indien de afmetingen groter zijn is sprake van een ovariumcarcinoom.\n\nDe gebieden met een micropapillair groeipatroon dienen groter te zijn dan 5 mm in doorsnede\n\nMicroinvasie: het invasieve gebied mag niet groter zijn dan 5 mm in doorsnede.\n\nScherp gedefinieerde criteria voor de diagnose maligniteit zijn er niet.\n\nSommige auteurs houden bij cribriforme groei een limiet aan van 5 mm diameter.",
-      "bron": {
-        "url": "https://www.oncoline.nl/borderline-ovariumtumoren"
-      },
       "layout": {
         "unit": 5,
         "blockWidth": 40,
