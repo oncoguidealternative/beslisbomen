@@ -676,7 +676,7 @@ function rangesOverlap(opts) {
 
 /* ---------- controle van het resultaat ---------- */
 
-/* Dezelfde controles als tools/check.js, check-raster.js en mobiel/tools/check-flow.js, maar alleen voor deze
+/* Dezelfde controles als tools/check.js, check-raster.js en tools/check-routes.js, maar alleen voor deze
    tumor, direct na het omzetten. Geeft true als er geen fouten zijn. */
 function checkResult(tumor) {
   const cp = require('child_process');
@@ -697,7 +697,7 @@ function checkResult(tumor) {
   if (rr.length) ok = false;
   lines.push((rr.length ? '✗' : '✓') + ' Raster: ' + rr.length + ' afwijkingen');
   rr.slice(0, 10).forEach(function (l) { lines.push('    ' + l); });
-  const flow = run(['mobiel/tools/check-flow.js', tumor]);
+  const flow = run(['tools/check-routes.js', tumor]);
   const last = flow.out.trim().split('\n').pop() || '';
   if (flow.code) ok = false;
   lines.push(last);

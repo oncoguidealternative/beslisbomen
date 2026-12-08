@@ -65,7 +65,7 @@ node tools/oncoguide/convert.js tools/oncoguide/configs/<tumor-id>.json --measur
 - Het script schrijft `data/<tumor-id>/zorgpad.json`. Staat de tumor nog niet op de homepage, dan wordt hij aan `data/tumoren.json` toegevoegd.
 - `--measure` opent elke beslisboom in een browser en maakt elke aanbeveling precies zo hoog als de tekst nodig heeft. Daarvoor is Playwright nodig (`npm install --no-save playwright`). Zonder `--measure` worden de hoogtes geschat.
 - Verwijzingen naar bomen die niet in het project zitten en niet onder `extern` staan, worden als melding getoond.
-- Na het omzetten controleert het script zichzelf: inhoud (`check.js`), raster (`check-raster.js`) en de vragenlijst (`mobiel/tools/check-flow.js`), alleen voor deze tumor. Bij een fout eindigt het script met foutcode 1. Elke melding die begint met `!` is iets om na te kijken; de meeste zijn fouten of onduidelijkheden in de bron.
+- Na het omzetten controleert het script zichzelf: inhoud (`check.js`), raster (`check-raster.js`) en alle routes (`tools/check-routes.js`), alleen voor deze tumor. Bij een fout eindigt het script met foutcode 1. Elke melding die begint met `!` is iets om na te kijken; de meeste zijn fouten of onduidelijkheden in de bron.
 
 ### 4. Controleren
 

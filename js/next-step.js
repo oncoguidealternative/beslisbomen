@@ -5,7 +5,7 @@
      aanbevelingenoverzicht.
    - Sneltoetsen (niet in een invoerveld of open venster): 1 t/m 9 kiest de optie van de volgende vraag,
      Backspace maakt de laatste keuze ongedaan.
-   De volgende vraag is dezelfde als in de mobiele vragenlijst: de eerste bereikte, onbeantwoorde keuzenode in de
+   De volgende vraag is de eerste bereikte, onbeantwoorde keuzenode in de
    invulvolgorde (GraphState.choiceOrder). Bevat geen medische inhoud.
 
    API:

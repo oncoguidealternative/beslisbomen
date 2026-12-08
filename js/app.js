@@ -354,19 +354,6 @@
       const qs = q.toString();
       const hash = "#/" + currentTreeId + (qs ? "?" + qs : "");
       if (location.hash !== hash) history.replaceState(history.state, "", location.pathname + location.search + hash);
-      updateMobileLink();
-    }
-
-    function updateMobileLink() {
-      const a = document.getElementById("zp-mobile");
-      if (!a) return;
-      let href = "mobiel/#/" + encodeURIComponent(tumorId);
-      if (currentTreeId) {
-        href += "/" + encodeURIComponent(currentTreeId);
-        const q = new URLSearchParams(getSelections(currentTreeId)).toString();
-        if (q) href += "?" + q;
-      }
-      a.href = href;
     }
 
     function shareUrl() {
@@ -487,7 +474,6 @@
       applyUrlSelections(view.treeId, parsed.selections);
       refreshGraph();
       syncUrl();
-      updateMobileLink();
       offerCarry();
       if (view.treeId) {
         if (typeof Help !== "undefined") Help.treeShown();

@@ -1,18 +1,17 @@
-/* Controle van de mobiele vragenlijst tegen de rekenkern, voor alle beslisbomen van alle zorgpaden.
-   Gebruik: node mobiel/tools/check-flow.js [tumor]
+/* Controle van alle routes, voor alle beslisbomen van alle zorgpaden.
+   Gebruik: node tools/check-routes.js [tumor]
 
-   Doorloopt per boom álle antwoordcombinaties zoals een gebruiker ze in de vragenlijst geeft (steeds de
-   volgende vraag, elke optie) en controleert:
-   - de vragenlijst eindigt altijd (geen lus);
+   Doorloopt per boom álle antwoordcombinaties (steeds de volgende vraag, elke optie) en controleert:
+   - een route eindigt altijd (geen lus);
    - elk eindpunt geeft iets: een aanbeveling, een stap of een verwijzing naar een vervolgboom;
    - de bereikte aanbevelingen zijn precies de aanbevelingen die de rekenkern als bereikt aanmerkt;
-   - elke aanbeveling uit het aanbevelingenoverzicht is via de vragenlijst te bereiken.
+   - elke aanbeveling uit het aanbevelingenoverzicht is via een route te bereiken.
    Fouten in de logica laten de controle falen; eindpunten zonder aanbeveling worden als inhoudelijke
-   aandachtspunten gemeld (die zitten in de data, niet in de vragenlijst). */
+   aandachtspunten gemeld (die zitten in de data, niet in de controle). */
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const root = path.join(__dirname, '..', '..');
+const root = path.join(__dirname, '..');
 function load(file, name) {
   return new Function(fs.readFileSync(path.join(root, file), 'utf8') + '\n;return ' + name + ';')();
 }
@@ -20,7 +19,7 @@ const GraphState = load('js/graph-state.js', 'GraphState');
 global.GraphState = GraphState;
 const GraphValidator = load('js/graph-validator.js', 'GraphValidator');
 const LayoutEngine = load('js/layout-engine.js', 'LayoutEngine');
-const Flow = require(path.join(root, 'mobiel', 'flow.js'));
+const Flow = require(path.join(root, 'tools', 'route-flow.js'));
 Flow.use(GraphState);
 
 const only = process.argv[2];
@@ -48,7 +47,7 @@ tumoren.forEach(function (t) {
     let count = 0, empty = 0;
     function walk(sel, depth) {
       if (count > LIMIT) return;
-      if (depth > 60) { errors++; console.log('FOUT  ' + t.id + '/' + treeId + ': vragenlijst eindigt niet'); return; }
+      if (depth > 60) { errors++; console.log('FOUT  ' + t.id + '/' + treeId + ': route eindigt niet'); return; }
       const v = Flow.view(graph, sel);
       if (v.question) {
         v.question.options.forEach(function (o) { walk(Flow.answer(graph, sel, v.question.id, o.value), depth + 1); });
@@ -59,7 +58,7 @@ tumoren.forEach(function (t) {
       const shown = v.outcomes.map(function (n) { return n.id; }).filter(function (id) { return recIds.indexOf(id) >= 0; }).sort();
       if (JSON.stringify(reachedByCore) !== JSON.stringify(shown)) {
         errors++;
-        console.log('FOUT  ' + t.id + '/' + treeId + ': vragenlijst toont ' + shown + ', rekenkern zegt ' + reachedByCore);
+        console.log('FOUT  ' + t.id + '/' + treeId + ': route toont ' + shown + ', rekenkern zegt ' + reachedByCore);
       }
       v.outcomes.forEach(function (n) { seenRecs[n.id] = true; });
       if (!v.outcomes.length && !v.links.length && !v.steps.length) {
@@ -73,7 +72,7 @@ tumoren.forEach(function (t) {
     if (count > LIMIT) notes.push(t.id + '/' + treeId + ': meer dan ' + LIMIT + ' paden, niet volledig doorlopen');
     else if (Flow.view(graph, {}).interactive) {
       recIds.forEach(function (id) {
-        if (!seenRecs[id]) notes.push(t.id + '/' + treeId + ': aanbeveling ' + id + ' is via de vragenlijst niet te bereiken');
+        if (!seenRecs[id]) notes.push(t.id + '/' + treeId + ': aanbeveling ' + id + ' is via geen enkele route te bereiken');
       });
     }
     if (empty > 1) notes.push(t.id + '/' + treeId + ': in totaal ' + empty + ' eindpunten zonder aanbeveling');
@@ -81,5 +80,5 @@ tumoren.forEach(function (t) {
 });
 
 notes.forEach(function (n) { console.log('LET OP ' + n); });
-console.log((errors ? '✗' : '✓') + ' Vragenlijst: ' + trees + ' bomen, ' + paths + ' volledige paden, ' + errors + ' fouten, ' + notes.length + ' aandachtspunten.');
+console.log((errors ? '✗' : '✓') + ' Routes: ' + trees + ' bomen, ' + paths + ' volledige paden, ' + errors + ' fouten, ' + notes.length + ' aandachtspunten.');
 process.exit(errors ? 1 : 0);

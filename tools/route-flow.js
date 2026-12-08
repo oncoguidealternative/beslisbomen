@@ -1,10 +1,11 @@
-/* Vragenlijst-logica van de mobiele weergave.
+/* Route-logica voor de controle van alle routes (tools/check-routes.js).
+   Oorspronkelijk de vragenlijst van de mobiele weergave (die is verwijderd); nu alleen nog voor de controle.
    Zet een beslisboom (graph) plus de gekozen waarden om in: welke vragen zijn beantwoord, wat is de volgende
    vraag, welke aanbevelingen zijn bereikt of nog mogelijk, en naar welke vervolgbomen verwijst het eindpunt.
 
    Bevat geen eigen beslislogica: alles komt uit de gedeelde rekenkern js/graph-state.js (GraphState), dezelfde
    die de beslisbomen op de hoofdsite gebruiken. Daardoor geeft de vragenlijst altijd dezelfde uitkomst.
-   Raakt geen DOM aan (ook te gebruiken in Node, zie mobiel/tools/check-flow.js). */
+   Raakt geen DOM aan. */
 var Flow = (function () {
   'use strict';
 

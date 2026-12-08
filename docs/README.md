@@ -36,7 +36,7 @@ Vakgebied per zorgpad ("vakgebied" in data/tumoren.json, standaard gynaecologie)
 Uitleg in drie stappen bij het eerste bezoek aan een beslisboom (later terug te halen via Uitleg in de kop)
 Gebruiksvoorwaarden: na "Begrepen" verdwijnt de balk onderaan en staan de voorwaarden als link in de kop
 Automatische controle van alle inhoud (tools/check.js, ook op GitHub); ontbrekende inhoud (onderbouwing, bron) staat apart onder "Nog te doen"
-Automatische controle van alle routes: elke combinatie van keuzes eindigt bij een aanbeveling (mobiel/tools/check-flow.js, ook op GitHub)
+Automatische controle van alle routes: elke combinatie van keuzes eindigt bij een aanbeveling (tools/check-routes.js, ook op GitHub)
 Automatische controle of alle tekst in de blokken past (tools/check-tekst.js, ook op GitHub)
 Automatische controle van het raster: maten van blokken en afstanden (tools/check-raster.js, ook op GitHub)
 In voorbereiding
@@ -45,10 +45,8 @@ Varianten en experimenten
 Alles staat in één repository, met één set inhoud (data/) en één rekenkern (js/graph-state.js):
 
 index.html, zorgpad.html   hoofdsite met de beslisbomen
-mobiel/                    experimentele mobiele weergave: zorgpaden als vragenlijst (zie mobiel/README.md)
-lab/                       losse experimenten (zie lab/README.md)
 
-GitHub Pages publiceert elke map op een eigen adres, bijvoorbeeld https://oncoguidealternative.github.io/beslisbomen/mobiel/
+Experimenteren met inhoud gebeurt in de testomgeving: de branch staging op /staging/ (zie docs/testomgeving.md).
 
 Technische uitgangspunten
 De applicatie gebruikt uitsluitend:
@@ -107,6 +105,7 @@ tools/
   check.js                 controle van alle inhoud: node tools/check.js
   check-tekst.js           controle in een echte browser of alle tekst in de blokken past: node tools/check-tekst.js
   check-raster.js          controle of alle blokken en afstanden het standaardraster volgen: node tools/check-raster.js
+  check-routes.js          controle van alle routes: elke combinatie van keuzes eindigt bij een aanbeveling (gebruikt route-flow.js)
   check-witruimte.js       aanbevelingen met te veel witruimte vinden en passend maken: node tools/check-witruimte.js [--fix]
   oncoguide/               een zorgpad overnemen uit Oncoguide (zie docs/oncoguide-import.md)
   testomgeving.js          markeert de kopie op /staging/ als testomgeving (label en noindex)
