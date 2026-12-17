@@ -4949,7 +4949,7 @@
         {
           "type": "recommendation",
           "text": "Stadiëringsoperatie\nzonder lymfkliersampling\n{a:(zie onderbouwing|#onderbouwing}\n{a:voor details)|#onderbouwing}",
-          "height": 23,
+          "height": 20,
           "id": "aanbeveling-stadieringsoperatie",
           "gridX": 135,
           "gridY": 170
@@ -4965,7 +4965,7 @@
         {
           "type": "recommendation",
           "text": "Stadiëringsoperatie met lymfekliersampling\n{a:(zie onderbouwing|#onderbouwing}\n{a:voor details)|#onderbouwing}",
-          "height": 23,
+          "height": 20,
           "id": "aanbeveling-stadieringsoperatie-met-lymfekliersampling",
           "gridX": 90,
           "gridY": 170
