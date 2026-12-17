@@ -724,7 +724,7 @@
         {
           "id": "expectatief-of-chirurgie",
           "type": "recommendation",
-          "text": "Overweeg expectatief beleid\n{i} bij zeer lage kans op maligniteit\nOF\nChirurgie (in algemeen ziekenhuis)\nBespreek de ACCEPT studie\n(zie link)",
+          "text": "Overweeg expectatief beleid\n{i} bij zeer lage kans op maligniteit\nOF\nChirurgie (in algemeen ziekenhuis)\nBespreek de ACCEPT studie\n{a:(zie link)|https://zorgevaluatienederland.nl/evaluations/accept}",
           "icon": "plus-light",
           "to": "chirurgie",
           "gridX": 225,
@@ -764,7 +764,7 @@
         {
           "id": "ga-naar-rl-borderline",
           "type": "recommendation",
-          "text": "Ga naar RL Borderline ovariumtumoren\nBespreek de ACCEPT studie\n(zie link)",
+          "text": "Ga naar RL Borderline ovariumtumoren\nBespreek de ACCEPT studie\n{a:(zie link)|https://zorgevaluatienederland.nl/evaluations/accept}",
           "gridX": 270,
           "gridY": 310,
           "height": 26
@@ -781,7 +781,7 @@
         {
           "id": "ga-naar-rl-niet-epitheliaal",
           "type": "recommendation",
-          "text": "Ga naar RL Niet-epitheliale maligniteiten van het ovarium\nBespreek de ACCEPT studie\n(zie link)",
+          "text": "Ga naar RL Niet-epitheliale maligniteiten van het ovarium\nBespreek de ACCEPT studie\n{a:(zie link)|https://zorgevaluatienederland.nl/evaluations/accept}",
           "gridX": 315,
           "gridY": 310,
           "height": 26
@@ -797,7 +797,7 @@
         {
           "id": "ga-naar-rl-epitheliaal",
           "type": "recommendation",
-          "text": "Ga naar RL Epitheliaal ovariumcarcinoom\nBespreek de ACCEPT studie\n(zie link)",
+          "text": "Ga naar RL Epitheliaal ovariumcarcinoom\nBespreek de ACCEPT studie\n{a:(zie link)|https://zorgevaluatienederland.nl/evaluations/accept}",
           "gridX": 360,
           "gridY": 310,
           "height": 26

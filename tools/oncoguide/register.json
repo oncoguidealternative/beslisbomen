@@ -1,9 +1,4 @@
 {
-  "226": {
-    "tumor": "cervixcytologie",
-    "tree": "initiele-diagnostiek",
-    "naam": "Initiële diagnostiek"
-  },
   "236": {
     "tumor": "cin-ais-vain",
     "tree": "beleid-tijdens-colposcopie",
@@ -48,41 +43,6 @@
     "tumor": "cin-ais-vain",
     "tree": "beleid-histologie-primair-onbehandeld-laaggradig",
     "naam": "Beleid na histologie na primair onbehandelde laaggradige afwijking"
-  },
-  "254": {
-    "tumor": "cervixcytologie",
-    "tree": "gynaecologische-klachten",
-    "naam": "Gynaecologische klachten"
-  },
-  "255": {
-    "tumor": "cervixcytologie",
-    "tree": "indicatie-cytologie-volgens-bvo",
-    "naam": "Indicatie cytologie volgens BVO"
-  },
-  "256": {
-    "tumor": "cervixcytologie",
-    "tree": "beleid-na-cervixcytologie",
-    "naam": "Beleid na cervixcytologie"
-  },
-  "257": {
-    "tumor": "cervixcytologie",
-    "tree": "follow-up-6-maanden-na-bvo",
-    "naam": "Follow-up 6 maanden na BVO"
-  },
-  "258": {
-    "tumor": "cervixcytologie",
-    "tree": "beleid-na-hrhpv-bepaling-bij-klachten",
-    "naam": "Beleid na hrHPV-bepaling bij klachten"
-  },
-  "259": {
-    "tumor": "cervixcytologie",
-    "tree": "follow-up-6-maanden-na-klachten",
-    "naam": "Follow-up 6 maanden na klachten"
-  },
-  "260": {
-    "tumor": "cervixcytologie",
-    "tree": "indicatie-triage-hrhpv",
-    "naam": "Indicatie triage hrHPV"
   },
   "10481": {
     "tumor": "borderline-ovarium",
@@ -324,6 +284,116 @@
     "tree": "beleid-choriocarcinoom",
     "naam": "Beleid choriocarcinoom"
   },
+  "11001": {
+    "tumor": "trofoblast-en",
+    "tree": "treatment-gtn",
+    "naam": "Treatment GTN"
+  },
+  "11004": {
+    "tumor": "trofoblast-en",
+    "tree": "clinical-suspicion-of-gestational-trophoblastic-disease",
+    "naam": "Clinical suspicion of Gestational Trophoblastic Disease"
+  },
+  "11005": {
+    "tumor": "trofoblast-en",
+    "tree": "primary-treatment-suspicion-of-gestational-trophoblastic-disease",
+    "naam": "Primary treatment (suspicion of) Gestational Trophoblastic Disease"
+  },
+  "11006": {
+    "tumor": "trofoblast-en",
+    "tree": "surveillance-after-treatment-of-hydatidiform-mole",
+    "naam": "Surveillance after treatment of hydatidiform mole"
+  },
+  "11007": {
+    "tumor": "trofoblast-en",
+    "tree": "result-of-hcg-follow-up-after-treatment-of-hydratidiform-mole",
+    "naam": "Result of hCG follow up after treatment of hydratidiform mole"
+  },
+  "11008": {
+    "tumor": "trofoblast-en",
+    "tree": "evaluation-of-low-risk-gtn-after-primary-treatment",
+    "naam": "Evaluation of low-risk GTN after primary treatment"
+  },
+  "11009": {
+    "tumor": "trofoblast-en",
+    "tree": "protocol-after-primary-treatment-of-gtn",
+    "naam": "Protocol after primary treatment of GTN"
+  },
+  "11010": {
+    "tumor": "trofoblast-en",
+    "tree": "evaluation-of-use-of-dactinomycin-monotherapy",
+    "naam": "Evaluation of use of Dactinomycin monotherapy"
+  },
+  "11011": {
+    "tumor": "trofoblast-en",
+    "tree": "protocol-after-methotrexate-and-dactinomycin-monotherapy",
+    "naam": "Protocol after methotrexate and dactinomycin monotherapy"
+  },
+  "11012": {
+    "tumor": "trofoblast-en",
+    "tree": "surveillance-after-non-molar-choriocarcinoma",
+    "naam": "Surveillance after non-molar choriocarcinoma"
+  },
+  "11013": {
+    "tumor": "trofoblast-en",
+    "tree": "result-of-hcg-follow-up-after-pstt",
+    "naam": "Result of hCG follow up after PSTT"
+  },
+  "11014": {
+    "tumor": "trofoblast-en",
+    "tree": "treatment-of-pstt",
+    "naam": "Treatment of PSTT"
+  },
+  "11015": {
+    "tumor": "trofoblast-en",
+    "tree": "hcg-follow-up-after-pstt",
+    "naam": "hCG follow up after PSTT"
+  },
+  "11016": {
+    "tumor": "trofoblast-en",
+    "tree": "result-of-hcg-follow-up-after-non-molar-choriocarcinoma",
+    "naam": "Result of hCG follow up after non-molar choriocarcinoma"
+  },
+  "11017": {
+    "tumor": "trofoblast-en",
+    "tree": "protocol-after-surgery-for-gtn",
+    "naam": "Protocol after surgery for GTN"
+  },
+  "11018": {
+    "tumor": "trofoblast-en",
+    "tree": "result-of-hcg-follow-up-after-surgery",
+    "naam": "Result of hCG follow up after surgery"
+  },
+  "11019": {
+    "tumor": "trofoblast-en",
+    "tree": "hcg-follow-up-after-low-risk-gtn",
+    "naam": "hCG follow up after low-risk GTN"
+  },
+  "11021": {
+    "tumor": "trofoblast-en",
+    "tree": "evaluation-after-ema-co-multiagent-chemotherapy",
+    "naam": "Evaluation after EMA-CO multiagent chemotherapy"
+  },
+  "11022": {
+    "tumor": "trofoblast-en",
+    "tree": "hcg-follow-up-after-high-risk-gtn",
+    "naam": "hCG follow up after high-risk GTN"
+  },
+  "11023": {
+    "tumor": "trofoblast-en",
+    "tree": "result-of-hcg-follow-up-after-gtn",
+    "naam": "Result of hCG follow up after GTN"
+  },
+  "11024": {
+    "tumor": "trofoblast-en",
+    "tree": "protocol-after-ema-co-multiagent-chemotherapy",
+    "naam": "Protocol after EMA/CO multiagent chemotherapy"
+  },
+  "11067": {
+    "tumor": "endometrium",
+    "tree": "klinisch-stadium",
+    "naam": "Klinisch stadium"
+  },
   "11078": {
     "tumor": "vergroot-ovarium",
     "tree": "initieel-beleid",
@@ -333,6 +403,41 @@
     "tumor": "vergroot-ovarium",
     "tree": "klinisch-vergroot-ovarium",
     "naam": "Klinisch (verdenking op) vergroot ovarium"
+  },
+  "11085": {
+    "tumor": "endometrium",
+    "tree": "ct",
+    "naam": "cT"
+  },
+  "11086": {
+    "tumor": "endometrium",
+    "tree": "cn",
+    "naam": "cN"
+  },
+  "11088": {
+    "tumor": "endometrium",
+    "tree": "graad",
+    "naam": "Graad"
+  },
+  "11094": {
+    "tumor": "endometrium",
+    "tree": "pt",
+    "naam": "pT"
+  },
+  "11095": {
+    "tumor": "endometrium",
+    "tree": "pn",
+    "naam": "pN"
+  },
+  "11097": {
+    "tumor": "endometrium",
+    "tree": "figo",
+    "naam": "FIGO"
+  },
+  "11098": {
+    "tumor": "endometrium",
+    "tree": "graad-2",
+    "naam": "Graad"
   },
   "11137": {
     "tumor": "cin-ais-vain",
@@ -458,5 +563,85 @@
     "tumor": "epitheliaal-ovarium",
     "tree": "aanvullende-diagnostiek",
     "naam": "Aanvullende diagnostiek epitheliaal ovariumcarcinoom"
+  },
+  "11236": {
+    "tumor": "endometrium",
+    "tree": "adjuvant-endometrioid",
+    "naam": "Adjuvante behandeling endometrioid 2022"
+  },
+  "11237": {
+    "tumor": "endometrium",
+    "tree": "primair",
+    "naam": "Primaire behandeling 2022"
+  },
+  "11239": {
+    "tumor": "endometrium",
+    "tree": "adjuvant-serous",
+    "naam": "Adjuvante behandeling sereus/clear cell 2022"
+  },
+  "11240": {
+    "tumor": "endometrium",
+    "tree": "kinder-primair",
+    "naam": "Kinderwens en primaire behandeling 2022"
+  },
+  "11241": {
+    "tumor": "endometrium",
+    "tree": "kinder-vervolg",
+    "naam": "Kinderwens en vervolg behandeling 2022"
+  },
+  "11242": {
+    "tumor": "endometrium",
+    "tree": "kinder-followup",
+    "naam": "Kinderwens en follow up tijdens conceptiefase 2022"
+  },
+  "11243": {
+    "tumor": "endometrium",
+    "tree": "kinder-vervolg-followup",
+    "naam": "Kinderwens vervolg follow up tijdens conceptiefase 2022"
+  },
+  "11244": {
+    "tumor": "endometrium",
+    "tree": "beleid-hormoon",
+    "naam": "Beleid na hormoontherapie"
+  },
+  "11246": {
+    "tumor": "endometrium",
+    "tree": "recidiefbehandeling",
+    "naam": "Recidief behandeling 2022"
+  },
+  "11247": {
+    "tumor": "endometrium",
+    "tree": "kinder-conceptie",
+    "naam": "Kinderwens en conceptiefase 2022"
+  },
+  "11256": {
+    "tumor": "endometrium",
+    "tree": "stagering",
+    "naam": "Stageringsdiagnostiek 2022"
+  },
+  "11257": {
+    "tumor": "endometrium",
+    "tree": "initieel",
+    "naam": "Initiële diagnostiek 2022"
+  },
+  "11258": {
+    "tumor": "endometrium",
+    "tree": "aanvullend",
+    "naam": "Aanvullende diagnostiek 2022"
+  },
+  "11259": {
+    "tumor": "endometrium",
+    "tree": "evaluatie-stadiering",
+    "naam": "Evaluatie stadiering 2022"
+  },
+  "11260": {
+    "tumor": "endometrium",
+    "tree": "recidiefdiag",
+    "naam": "Recidief diagnostiek 2022"
+  },
+  "11262": {
+    "tumor": "endometrium",
+    "tree": "followup",
+    "naam": "Follow up 2022"
   }
 }

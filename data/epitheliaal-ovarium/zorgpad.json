@@ -19,13 +19,13 @@
       {
         "id": "zorgpad-epitheliaal-ovarium",
         "type": "title",
-        "gridX": 22,
+        "gridX": 55,
         "gridY": 0,
         "label": "Zorgpad epitheliaal ovariumcarcinoom"
       },
       {
         "id": "klinisch-vergroot-ovarium",
-        "gridX": 22,
+        "gridX": 55,
         "gridY": 30,
         "label": "Klinisch (verdenking op) vergroot ovarium",
         "tumor": "vergroot-ovarium",
@@ -34,7 +34,7 @@
       },
       {
         "id": "initieel-beleid-vergroot-ovarium",
-        "gridX": 22,
+        "gridX": 55,
         "gridY": 60,
         "label": "Initieel beleid (verdenking op) vergroot ovarium",
         "tumor": "vergroot-ovarium",
@@ -44,27 +44,27 @@
       {
         "id": "diagnose-epitheliaal-ovarium",
         "type": "recommendation",
-        "gridX": 22,
+        "gridX": 55,
         "gridY": 90,
         "label": "Diagnose epitheliaal ovariumcarcinoom"
       },
       {
         "id": "aanvullende-diagnostiek",
-        "gridX": 22,
+        "gridX": 55,
         "gridY": 120,
         "label": "Aanvullende diagnostiek epitheliaal ovariumcarcinoom",
         "drill": true
       },
       {
         "id": "vervolg-aanvullende-diagnostiek",
-        "gridX": 22,
+        "gridX": 55,
         "gridY": 150,
         "label": "Vervolg aanvullende diagnostiek",
         "drill": true
       },
       {
         "id": "primaire-behandeling",
-        "gridX": 22,
+        "gridX": 55,
         "gridY": 180,
         "label": "Primaire behandeling",
         "drill": true
@@ -72,56 +72,56 @@
       {
         "id": "vervolg-exploratieve-chirurgie",
         "gridX": 0,
-        "gridY": 210,
+        "gridY": 220,
         "label": "Vervolg exploratieve chirurgie laag stadium epitheliaal ovariumcarcinoom",
         "drill": true
       },
       {
         "id": "beleid-na-primaire-operatie",
-        "gridX": 22,
-        "gridY": 240,
+        "gridX": 55,
+        "gridY": 260,
         "label": "Beleid na primaire operatie",
         "drill": true
       },
       {
         "id": "beleid-na-stadiering",
         "gridX": 0,
-        "gridY": 270,
+        "gridY": 300,
         "label": "Beleid na stadiering",
         "drill": true
       },
       {
         "id": "beleid-na-chemotherapie",
-        "gridX": 45,
-        "gridY": 270,
+        "gridX": 110,
+        "gridY": 300,
         "label": "Beleid na chemotherapie",
         "drill": true
       },
       {
         "id": "follow-up",
-        "gridX": 22,
-        "gridY": 300,
+        "gridX": 55,
+        "gridY": 340,
         "label": "Follow up",
         "drill": true
       },
       {
         "id": "aanvullend-onderzoek-follow-up",
-        "gridX": 22,
-        "gridY": 330,
+        "gridX": 55,
+        "gridY": 370,
         "label": "Aanvullend onderzoek follow up",
         "drill": true
       },
       {
         "id": "behandeling-recidief",
-        "gridX": 22,
-        "gridY": 360,
+        "gridX": 55,
+        "gridY": 400,
         "label": "Behandeling recidief",
         "drill": true
       },
       {
         "id": "beleid-na-behandeling-recidief",
-        "gridX": 22,
-        "gridY": 390,
+        "gridX": 55,
+        "gridY": 430,
         "label": "Beleid na behandeling recidief",
         "drill": true
       }
@@ -133,11 +133,11 @@
         "to": "klinisch-vergroot-ovarium",
         "points": [
           [
-            210,
+            375,
             100
           ],
           [
-            210,
+            375,
             150
           ]
         ],
@@ -149,11 +149,11 @@
         "to": "initieel-beleid-vergroot-ovarium",
         "points": [
           [
-            210,
+            375,
             250
           ],
           [
-            210,
+            375,
             300
           ]
         ],
@@ -165,11 +165,11 @@
         "to": "diagnose-epitheliaal-ovarium",
         "points": [
           [
-            210,
+            375,
             400
           ],
           [
-            210,
+            375,
             450
           ]
         ],
@@ -181,11 +181,11 @@
         "to": "aanvullende-diagnostiek",
         "points": [
           [
-            210,
+            375,
             550
           ],
           [
-            210,
+            375,
             600
           ]
         ],
@@ -197,12 +197,28 @@
         "to": "vervolg-aanvullende-diagnostiek",
         "points": [
           [
-            210,
+            375,
             700
           ],
           [
-            210,
+            375,
             750
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-vervolg-aanvullende-diagnostiek-primaire-behandeling",
+        "from": "vervolg-aanvullende-diagnostiek",
+        "to": "primaire-behandeling",
+        "points": [
+          [
+            375,
+            850
+          ],
+          [
+            375,
+            900
           ]
         ],
         "arrow": true
@@ -213,20 +229,20 @@
         "to": "vervolg-exploratieve-chirurgie",
         "points": [
           [
-            210,
+            375,
             1000
           ],
           [
-            210,
-            1025
-          ],
-          [
-            100,
-            1025
+            375,
+            1050
           ],
           [
             100,
             1050
+          ],
+          [
+            100,
+            1100
           ]
         ],
         "arrow": true
@@ -237,12 +253,12 @@
         "to": "beleid-na-primaire-operatie",
         "points": [
           [
-            210,
+            375,
             1000
           ],
           [
-            210,
-            1200
+            375,
+            1300
           ]
         ],
         "arrow": true
@@ -253,20 +269,20 @@
         "to": "beleid-na-chemotherapie",
         "points": [
           [
-            210,
+            375,
             1000
           ],
           [
-            210,
-            1175
+            375,
+            1050
           ],
           [
-            325,
-            1175
+            650,
+            1050
           ],
           [
-            325,
-            1350
+            650,
+            1500
           ]
         ],
         "arrow": true
@@ -278,11 +294,11 @@
         "points": [
           [
             100,
-            1150
+            1200
           ],
           [
             100,
-            1350
+            1500
           ]
         ],
         "arrow": true
@@ -294,19 +310,19 @@
         "points": [
           [
             100,
-            1150
+            1200
           ],
           [
             100,
-            1175
+            1250
           ],
           [
-            210,
-            1175
+            375,
+            1250
           ],
           [
-            210,
-            1200
+            375,
+            1300
           ]
         ],
         "arrow": true
@@ -317,20 +333,20 @@
         "to": "beleid-na-stadiering",
         "points": [
           [
-            210,
-            1300
+            375,
+            1400
           ],
           [
-            210,
-            1325
-          ],
-          [
-            100,
-            1325
+            375,
+            1450
           ],
           [
             100,
-            1350
+            1450
+          ],
+          [
+            100,
+            1500
           ]
         ],
         "arrow": true
@@ -341,20 +357,20 @@
         "to": "beleid-na-chemotherapie",
         "points": [
           [
-            210,
-            1300
+            375,
+            1400
           ],
           [
-            210,
-            1325
+            375,
+            1450
           ],
           [
-            325,
-            1325
+            650,
+            1450
           ],
           [
-            325,
-            1350
+            650,
+            1500
           ]
         ],
         "arrow": true
@@ -366,19 +382,19 @@
         "points": [
           [
             100,
-            1450
+            1600
           ],
           [
             100,
-            1475
+            1650
           ],
           [
-            210,
-            1475
+            375,
+            1650
           ],
           [
-            210,
-            1500
+            375,
+            1700
           ]
         ],
         "arrow": true
@@ -389,12 +405,12 @@
         "to": "follow-up",
         "points": [
           [
-            210,
-            1300
+            375,
+            1400
           ],
           [
-            210,
-            1500
+            375,
+            1700
           ]
         ],
         "arrow": true
@@ -405,20 +421,20 @@
         "to": "follow-up",
         "points": [
           [
-            325,
-            1450
+            650,
+            1600
           ],
           [
-            325,
-            1475
+            650,
+            1650
           ],
           [
-            210,
-            1475
+            375,
+            1650
           ],
           [
-            210,
-            1500
+            375,
+            1700
           ]
         ],
         "arrow": true
@@ -429,12 +445,12 @@
         "to": "aanvullend-onderzoek-follow-up",
         "points": [
           [
-            210,
-            1600
+            375,
+            1800
           ],
           [
-            210,
-            1650
+            375,
+            1850
           ]
         ],
         "arrow": true
@@ -445,12 +461,12 @@
         "to": "behandeling-recidief",
         "points": [
           [
-            210,
-            1750
+            375,
+            1950
           ],
           [
-            210,
-            1800
+            375,
+            2000
           ]
         ],
         "arrow": true
@@ -461,12 +477,12 @@
         "to": "beleid-na-behandeling-recidief",
         "points": [
           [
-            210,
-            1900
+            375,
+            2100
           ],
           [
-            210,
-            1950
+            375,
+            2150
           ]
         ],
         "arrow": true
@@ -4932,7 +4948,7 @@
         },
         {
           "type": "recommendation",
-          "text": "Stadiëringsoperatie\nzonder lymfkliersampling\n{i} zie onderbouwing voor details stadiëringsoperatie",
+          "text": "Stadiëringsoperatie\nzonder lymfkliersampling\n{a:(zie onderbouwing|#onderbouwing}\n{a:voor details)|#onderbouwing}",
           "height": 23,
           "id": "aanbeveling-stadieringsoperatie",
           "gridX": 135,
@@ -4948,7 +4964,7 @@
         },
         {
           "type": "recommendation",
-          "text": "Stadiëringsoperatie met lymfekliersampling\n{i} zie onderbouwing voor details stadiëringsoperatie",
+          "text": "Stadiëringsoperatie met lymfekliersampling\n{a:(zie onderbouwing|#onderbouwing}\n{a:voor details)|#onderbouwing}",
           "height": 23,
           "id": "aanbeveling-stadieringsoperatie-met-lymfekliersampling",
           "gridX": 90,
@@ -4956,7 +4972,7 @@
         },
         {
           "type": "recommendation",
-          "text": "Stadiëringsoperatie\nzonder lymfkliersampling\nStreef naar behoud uterus en niet-aangedane adnex\n{i} zie onderbouwing voor details stadiëringsoperatie",
+          "text": "Stadiëringsoperatie\nzonder lymfkliersampling\nStreef naar behoud uterus en niet-aangedane adnex\n{a:(zie onderbouwing|#onderbouwing}\n{a:voor details)|#onderbouwing}",
           "height": 29,
           "id": "aanbeveling-stadieringsoperatie-2",
           "gridX": 45,
@@ -4964,7 +4980,7 @@
         },
         {
           "type": "recommendation",
-          "text": "Stadiëringsoperatie\nmet lymfkliersampling\nStreef naar behoud uterus en niet-aangedane adnex\n{i} zie onderbouwing voor details stadiëringsoperatie",
+          "text": "Stadiëringsoperatie\nmet lymfkliersampling\nStreef naar behoud uterus en niet-aangedane adnex\n{a:(zie onderbouwing|#onderbouwing}\n{a:voor details)|#onderbouwing}",
           "height": 29,
           "id": "aanbeveling-stadieringsoperatie-3",
           "gridX": 0,

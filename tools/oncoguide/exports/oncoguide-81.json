@@ -1,0 +1,8637 @@
+{
+ "source": {
+  "site": "oncoguide.nl",
+  "project": 81,
+  "name": "Endometriumcarcinoom",
+  "publishID": "f5994fa3-9ec3-4f1a-8981-851acfa61b3c",
+  "publishDate": "2024-08-21T08:15:01.387Z",
+  "exported": "2026-12-17T09:22:50.458Z"
+ },
+ "dataitems": [
+  {
+   "id": 9070,
+   "name": "cN",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68064,
+     "name": "cN2",
+     "index": 3
+    },
+    {
+     "id": 68072,
+     "name": "cN1",
+     "index": 2
+    },
+    {
+     "id": 68176,
+     "name": "cNX",
+     "index": 0
+    },
+    {
+     "id": 68177,
+     "name": "cN0",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9312,
+   "name": "Beleid",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68576,
+     "name": "Hyperthermie",
+     "index": 0
+    },
+    {
+     "id": 67788,
+     "name": "Adjuvante behandeling",
+     "index": 1
+    },
+    {
+     "id": 67787,
+     "name": "Beeldvormende onderzoek",
+     "index": 2
+    },
+    {
+     "id": 67786,
+     "name": "Bepaal vervolg chirurgie",
+     "index": 3
+    },
+    {
+     "id": 67801,
+     "name": "Brachytherapie",
+     "index": 4
+    },
+    {
+     "id": 67821,
+     "name": "Vriescoupetechniek ",
+     "index": 18
+    },
+    {
+     "id": 67861,
+     "name": "Verwijzen (naar oncologisch centrum)",
+     "index": 17
+    },
+    {
+     "id": 67808,
+     "name": "Sentinel node procedure",
+     "index": 16
+    },
+    {
+     "id": 67809,
+     "name": "Response beoordeling",
+     "index": 15
+    },
+    {
+     "id": 67811,
+     "name": "Radiotherapie",
+     "index": 14
+    },
+    {
+     "id": 67812,
+     "name": "Palliatieve behandeling",
+     "index": 13
+    },
+    {
+     "id": 67813,
+     "name": "Informeer",
+     "index": 12
+    },
+    {
+     "id": 67814,
+     "name": "Individualiseer behandeling",
+     "index": 11
+    },
+    {
+     "id": 67815,
+     "name": "Hypertherme intraperitoneale chemotherapie",
+     "index": 10
+    },
+    {
+     "id": 67817,
+     "name": "Gynaecologisch onderzoek",
+     "index": 9
+    },
+    {
+     "id": 67818,
+     "name": "Follow-up",
+     "index": 8
+    },
+    {
+     "id": 67819,
+     "name": "Expectatief beleid",
+     "index": 7
+    },
+    {
+     "id": 67804,
+     "name": "Chemoradiotherapie",
+     "index": 6
+    },
+    {
+     "id": 67803,
+     "name": "Chemotherapie",
+     "index": 5
+    }
+   ]
+  },
+  {
+   "id": 9060,
+   "name": "Locatie lymfkliermetastasen",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67060,
+     "name": "Bekken",
+     "index": 0
+    },
+    {
+     "id": 67058,
+     "name": "Para-aortaal",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9027,
+   "name": "Klinisch stadium",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 66939,
+     "name": "IVA ",
+     "index": 6
+    },
+    {
+     "id": 66954,
+     "name": "IVB ",
+     "index": 5
+    },
+    {
+     "id": 66953,
+     "name": "IV ",
+     "index": 4
+    },
+    {
+     "id": 66952,
+     "name": "III",
+     "index": 3
+    },
+    {
+     "id": 66951,
+     "name": "II",
+     "index": 2
+    },
+    {
+     "id": 68169,
+     "name": "Geen stadiering mogelijk",
+     "index": 0
+    },
+    {
+     "id": 66950,
+     "name": "I ",
+     "index": 1
+    },
+    {
+     "id": 66956,
+     "name": "IIIB ",
+     "index": 7
+    },
+    {
+     "id": 66928,
+     "name": "IIIC1",
+     "index": 9
+    },
+    {
+     "id": 66937,
+     "name": "IIIA",
+     "index": 8
+    },
+    {
+     "id": 66922,
+     "name": "IIIC2 ",
+     "index": 10
+    },
+    {
+     "id": 66923,
+     "name": "I A ",
+     "index": 11
+    },
+    {
+     "id": 66924,
+     "name": "I B ",
+     "index": 12
+    }
+   ]
+  },
+  {
+   "id": 9076,
+   "name": "Kernpolymofie1_2-postoperatief",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68057,
+     "name": "Passend bij graad 1",
+     "index": 0
+    },
+    {
+     "id": 68170,
+     "name": "Passend bij graad 2",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9072,
+   "name": "Kernpolymorfie-postoperatief",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68171,
+     "name": "Passend bij graad 3",
+     "index": 0
+    },
+    {
+     "id": 68058,
+     "name": "Passend bij graad 2",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9077,
+   "name": "Kernpolymofie1_2",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68194,
+     "name": "Passend bij graad 2",
+     "index": 0
+    },
+    {
+     "id": 68173,
+     "name": "Passend bij graad 1",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9019,
+   "name": "Kernpolymorfie",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68195,
+     "name": "Passend bij graad 3",
+     "index": 0
+    },
+    {
+     "id": 68213,
+     "name": "Passend bij graad 2",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9061,
+   "name": "Ingroei_postoperatief",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67943,
+     "name": "Cervicale stroma",
+     "index": 7
+    },
+    {
+     "id": 67013,
+     "name": "Myometrium ",
+     "index": 8
+    },
+    {
+     "id": 67927,
+     "name": "Serosa van de corpus uteri",
+     "index": 6
+    },
+    {
+     "id": 67979,
+     "name": "Adnexa",
+     "index": 5
+    },
+    {
+     "id": 67984,
+     "name": "Darm",
+     "index": 1
+    },
+    {
+     "id": 67987,
+     "name": "Beperkt tot endometrium",
+     "index": 0
+    },
+    {
+     "id": 68210,
+     "name": "Vagina",
+     "index": 4
+    },
+    {
+     "id": 68096,
+     "name": "Blaas",
+     "index": 2
+    },
+    {
+     "id": 68101,
+     "name": "Parametrium",
+     "index": 3
+    }
+   ]
+  },
+  {
+   "id": 9059,
+   "name": "Locatie lymfkliermetastasen postoperatief ",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67059,
+     "name": "Bekken",
+     "index": 1
+    },
+    {
+     "id": 67057,
+     "name": "Para-aortaal",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9040,
+   "name": "Locatie regionaal recidief",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 66883,
+     "name": "Ingroei blaas",
+     "index": 3
+    },
+    {
+     "id": 66884,
+     "name": "Bekkenwand",
+     "index": 2
+    },
+    {
+     "id": 67924,
+     "name": "Laag in vagina",
+     "index": 1
+    },
+    {
+     "id": 68098,
+     "name": "Ingroei rectum",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9048,
+   "name": "pN",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68035,
+     "name": "pNX",
+     "index": 0
+    },
+    {
+     "id": 68053,
+     "name": "pN0",
+     "index": 1
+    },
+    {
+     "id": 68013,
+     "name": "pN2",
+     "index": 3
+    },
+    {
+     "id": 68034,
+     "name": "pN1",
+     "index": 2
+    }
+   ]
+  },
+  {
+   "id": 9353,
+   "name": "PA uitslag",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68234,
+     "name": "Positief",
+     "index": 0
+    },
+    {
+     "id": 68237,
+     "name": "Negatief",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9045,
+   "name": "Mogelijke behandeling",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68056,
+     "name": "Niet-radicaal",
+     "index": 1
+    },
+    {
+     "id": 68167,
+     "name": "Radicaal",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9036,
+   "name": "LVSI",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68142,
+     "name": "Nee",
+     "index": 1
+    },
+    {
+     "id": 68127,
+     "name": "Ja",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9078,
+   "name": "Locatie tumor",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67019,
+     "name": "Vagina",
+     "index": 1
+    },
+    {
+     "id": 67018,
+     "name": "Parametrium ",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9062,
+   "name": "Ingroei",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68102,
+     "name": "Parametrium",
+     "index": 3
+    },
+    {
+     "id": 68097,
+     "name": "Blaas",
+     "index": 2
+    },
+    {
+     "id": 68211,
+     "name": "Vagina",
+     "index": 4
+    },
+    {
+     "id": 67988,
+     "name": "Beperkt tot endometrium",
+     "index": 0
+    },
+    {
+     "id": 67953,
+     "name": "Cervicale stroma",
+     "index": 7
+    },
+    {
+     "id": 67976,
+     "name": "Serosa van de corpus uteri",
+     "index": 6
+    },
+    {
+     "id": 67980,
+     "name": "Adnexa",
+     "index": 5
+    },
+    {
+     "id": 67992,
+     "name": "Darm",
+     "index": 1
+    },
+    {
+     "id": 67012,
+     "name": "Myometrium ",
+     "index": 8
+    }
+   ]
+  },
+  {
+   "id": 9352,
+   "name": "Hormonen",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68240,
+     "name": "Medroxyprogesteron",
+     "index": 0
+    },
+    {
+     "id": 68322,
+     "name": "Tamoxifen ",
+     "index": 1
+    },
+    {
+     "id": 68323,
+     "name": "Megestrol acetate ",
+     "index": 2
+    },
+    {
+     "id": 68242,
+     "name": "Hormoonhoudend IUD",
+     "index": 3
+    }
+   ]
+  },
+  {
+   "id": 9023,
+   "name": "Histologie",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67990,
+     "name": "Endometrioid adenocarcinoom",
+     "index": 2
+    },
+    {
+     "id": 67975,
+     "name": "Sereus adenocarcinoom",
+     "index": 1
+    },
+    {
+     "id": 67974,
+     "name": "Clearcell adenocarcinoom",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9033,
+   "name": "Graad (chirurgie)",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67958,
+     "name": "Graad 3",
+     "index": 3
+    },
+    {
+     "id": 67963,
+     "name": "Graad 2",
+     "index": 2
+    },
+    {
+     "id": 67961,
+     "name": "Graad 1",
+     "index": 1
+    },
+    {
+     "id": 68217,
+     "name": "GX",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9066,
+   "name": "Aantal regionale lymfklieren met metastasen (cN)",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67078,
+     "name": ">=1",
+     "index": 2
+    },
+    {
+     "id": 66983,
+     "name": "Niet beoordeelbaar",
+     "index": 0
+    },
+    {
+     "id": 67075,
+     "name": "0",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9026,
+   "name": "Graad (biopt)",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67956,
+     "name": "Graad 2",
+     "index": 3
+    },
+    {
+     "id": 67959,
+     "name": "Graad 3",
+     "index": 2
+    },
+    {
+     "id": 67962,
+     "name": "Graad 1",
+     "index": 1
+    },
+    {
+     "id": 68218,
+     "name": "Graad onbekend",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9054,
+   "name": "Aantal regionale lymfklieren met metastasen (pN)",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68077,
+     "name": ">=1",
+     "index": 2
+    },
+    {
+     "id": 68130,
+     "name": "Niet beoordeelbaar",
+     "index": 0
+    },
+    {
+     "id": 67916,
+     "name": "0",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9055,
+   "name": "FIGO",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67008,
+     "name": "IIIC1",
+     "index": 9
+    },
+    {
+     "id": 67007,
+     "name": "IIIA",
+     "index": 8
+    },
+    {
+     "id": 67020,
+     "name": "IIIB ",
+     "index": 7
+    },
+    {
+     "id": 67006,
+     "name": "IVA ",
+     "index": 6
+    },
+    {
+     "id": 67004,
+     "name": "IVB ",
+     "index": 5
+    },
+    {
+     "id": 67003,
+     "name": "IV ",
+     "index": 4
+    },
+    {
+     "id": 67002,
+     "name": "III",
+     "index": 3
+    },
+    {
+     "id": 67001,
+     "name": "II",
+     "index": 2
+    },
+    {
+     "id": 68220,
+     "name": "Geen stadiering mogelijk",
+     "index": 0
+    },
+    {
+     "id": 67000,
+     "name": "I ",
+     "index": 1
+    },
+    {
+     "id": 67010,
+     "name": "I A ",
+     "index": 11
+    },
+    {
+     "id": 67011,
+     "name": "I B ",
+     "index": 12
+    },
+    {
+     "id": 67009,
+     "name": "IIIC2 ",
+     "index": 10
+    }
+   ]
+  },
+  {
+   "id": 9032,
+   "name": "Beeldvorming",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 66914,
+     "name": "Botscan",
+     "index": 9
+    },
+    {
+     "id": 66911,
+     "name": "Rectoscopie ",
+     "index": 5
+    },
+    {
+     "id": 68073,
+     "name": "Transvaginale echo",
+     "index": 4
+    },
+    {
+     "id": 67082,
+     "name": "CT",
+     "index": 2
+    },
+    {
+     "id": 68074,
+     "name": "Cystoscopie",
+     "index": 1
+    },
+    {
+     "id": 68233,
+     "name": "Hysteroscopie ",
+     "index": 0
+    },
+    {
+     "id": 66918,
+     "name": "X-thorax",
+     "index": 6
+    },
+    {
+     "id": 66913,
+     "name": "CT-thorax",
+     "index": 8
+    },
+    {
+     "id": 66912,
+     "name": "CT-abdomen",
+     "index": 7
+    },
+    {
+     "id": 67083,
+     "name": "MRI",
+     "index": 3
+    }
+   ]
+  },
+  {
+   "id": 9028,
+   "name": "Eerdere behandeling",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 66948,
+     "name": "Radiotherapie",
+     "index": 1
+    },
+    {
+     "id": 66837,
+     "name": "Anders",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9029,
+   "name": "Diagnostiek",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68221,
+     "name": "Klachten",
+     "index": 14
+    },
+    {
+     "id": 67782,
+     "name": "Voorlichting",
+     "index": 12
+    },
+    {
+     "id": 66891,
+     "name": "CA-125",
+     "index": 9
+    },
+    {
+     "id": 66946,
+     "name": "Lichamelijk onderzoek ",
+     "index": 7
+    },
+    {
+     "id": 66942,
+     "name": "Anamnese ",
+     "index": 3
+    },
+    {
+     "id": 68222,
+     "name": "Vaginatopcytologie",
+     "index": 10
+    },
+    {
+     "id": 66940,
+     "name": "Endometriumsampling",
+     "index": 0
+    },
+    {
+     "id": 67783,
+     "name": "Biopt (van uterus)",
+     "index": 13
+    },
+    {
+     "id": 67762,
+     "name": "Controle",
+     "index": 11
+    },
+    {
+     "id": 66947,
+     "name": "Laboratoriumonderzoek ",
+     "index": 8
+    },
+    {
+     "id": 67784,
+     "name": "Leverfunctie",
+     "index": 15
+    },
+    {
+     "id": 66945,
+     "name": "Vaginaal toucher",
+     "index": 6
+    },
+    {
+     "id": 67785,
+     "name": "Nierfunctie",
+     "index": 16
+    },
+    {
+     "id": 67805,
+     "name": "Bloedbeeld ",
+     "index": 17
+    },
+    {
+     "id": 66944,
+     "name": "Rectaal toucher",
+     "index": 5
+    },
+    {
+     "id": 66941,
+     "name": "Endocervicale curettage ",
+     "index": 2
+    },
+    {
+     "id": 67966,
+     "name": "endometriumsampling met pipelle",
+     "index": 1
+    },
+    {
+     "id": 66943,
+     "name": "Gynaecologisch onderzoek",
+     "index": 4
+    }
+   ]
+  },
+  {
+   "id": 9031,
+   "name": "Beleid",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 66889,
+     "name": "Hormonale therapie zonder operatie",
+     "index": 14
+    },
+    {
+     "id": 66903,
+     "name": "Adjuvante therapie ",
+     "index": 12
+    },
+    {
+     "id": 67971,
+     "name": "Systemische chemotherapie",
+     "index": 11
+    },
+    {
+     "id": 66917,
+     "name": "Systemische therapie ",
+     "index": 10
+    },
+    {
+     "id": 68583,
+     "name": "multidisciplinair overleg",
+     "index": 2
+    },
+    {
+     "id": 67257,
+     "name": "Standaard behandeling",
+     "index": 5
+    },
+    {
+     "id": 66957,
+     "name": "Start conceptie",
+     "index": 6
+    },
+    {
+     "id": 68580,
+     "name": "Geen chirurgie ",
+     "index": 0
+    },
+    {
+     "id": 68577,
+     "name": "Geen adjuvante therapie",
+     "index": 1
+    },
+    {
+     "id": 68321,
+     "name": "Follow up",
+     "index": 3
+    },
+    {
+     "id": 66909,
+     "name": "Lokaal beleid passend bij status uterus",
+     "index": 7
+    },
+    {
+     "id": 66915,
+     "name": "Verwijs naar oncologisch centrum",
+     "index": 8
+    },
+    {
+     "id": 66916,
+     "name": "Individualiseer behandeling",
+     "index": 9
+    },
+    {
+     "id": 66910,
+     "name": "Chemotherapie ",
+     "index": 13
+    },
+    {
+     "id": 68212,
+     "name": "Behandeling recidief",
+     "index": 4
+    }
+   ]
+  },
+  {
+   "id": 9030,
+   "name": "Chirurgie",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 66899,
+     "name": "Hysterectomie ",
+     "index": 7
+    },
+    {
+     "id": 68204,
+     "name": "Complete stadering incl radicale uterusextiraptie",
+     "index": 10
+    },
+    {
+     "id": 68330,
+     "name": "Radicale hysterectomie + vaginamanchet",
+     "index": 13
+    },
+    {
+     "id": 66921,
+     "name": "Chirurgie",
+     "index": 16
+    },
+    {
+     "id": 66920,
+     "name": "Debulking ",
+     "index": 15
+    },
+    {
+     "id": 68202,
+     "name": "Restadieren",
+     "index": 11
+    },
+    {
+     "id": 67968,
+     "name": "Exenteratie",
+     "index": 14
+    },
+    {
+     "id": 66897,
+     "name": "Lymfadenectomie",
+     "index": 6
+    },
+    {
+     "id": 66896,
+     "name": "Bilaterale salpingo-oöphorectomie",
+     "index": 5
+    },
+    {
+     "id": 66895,
+     "name": "Totale laparoscopische hysterectomie",
+     "index": 4
+    },
+    {
+     "id": 66894,
+     "name": "Totale abdominale hysterectomie",
+     "index": 3
+    },
+    {
+     "id": 68582,
+     "name": "Overige chirurgie",
+     "index": 1
+    },
+    {
+     "id": 68581,
+     "name": "Lokale resectie",
+     "index": 0
+    },
+    {
+     "id": 68197,
+     "name": "Complete stadiering",
+     "index": 9
+    },
+    {
+     "id": 68198,
+     "name": "Resectie lymfkliermetastasen",
+     "index": 8
+    },
+    {
+     "id": 68331,
+     "name": "Stadieringsoperatie",
+     "index": 2
+    },
+    {
+     "id": 66901,
+     "name": "Radicale hysterectomie ",
+     "index": 12
+    }
+   ]
+  },
+  {
+   "id": 9063,
+   "name": "cT",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68232,
+     "name": "cT4",
+     "index": 8
+    },
+    {
+     "id": 68226,
+     "name": "cT3b",
+     "index": 7
+    },
+    {
+     "id": 68230,
+     "name": "cT2",
+     "index": 5
+    },
+    {
+     "id": 68228,
+     "name": "cT3a",
+     "index": 6
+    },
+    {
+     "id": 68060,
+     "name": "cT0",
+     "index": 1
+    },
+    {
+     "id": 68062,
+     "name": "cTX",
+     "index": 0
+    },
+    {
+     "id": 68215,
+     "name": "cT1b",
+     "index": 4
+    },
+    {
+     "id": 68196,
+     "name": "cT1",
+     "index": 2
+    },
+    {
+     "id": 68214,
+     "name": "cT1a",
+     "index": 3
+    }
+   ]
+  },
+  {
+   "id": 9064,
+   "name": "cM",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68199,
+     "name": "pM1",
+     "index": 2
+    },
+    {
+     "id": 68200,
+     "name": "cM1",
+     "index": 1
+    },
+    {
+     "id": 68201,
+     "name": "cM0",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9391,
+   "name": "Uitslag cytologie",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67915,
+     "name": "Negatief",
+     "index": 1
+    },
+    {
+     "id": 67913,
+     "name": "Positief",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9350,
+   "name": "Tijd na start behandeling",
+   "unit": "mnd",
+   "type": 4,
+   "values": []
+  },
+  {
+   "id": 9056,
+   "name": "Percentage ingroei postoperatief",
+   "unit": "%",
+   "type": 4,
+   "values": []
+  },
+  {
+   "id": 9024,
+   "name": "Grootte recidief",
+   "unit": "cm",
+   "type": 4,
+   "values": []
+  },
+  {
+   "id": 9020,
+   "name": "Jaren sinds afloop primaire behandeling",
+   "unit": "jaar",
+   "type": 4,
+   "values": []
+  },
+  {
+   "id": 9351,
+   "name": "Kinderwens",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67370,
+     "name": "Aanwezig",
+     "index": 0
+    },
+    {
+     "id": 67379,
+     "name": "Afwezig",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9034,
+   "name": "Leeftijd",
+   "unit": "Jaar",
+   "type": 4,
+   "values": []
+  },
+  {
+   "id": 9051,
+   "name": "Mate van solide groei",
+   "unit": "%",
+   "type": 4,
+   "values": []
+  },
+  {
+   "id": 9073,
+   "name": "Mate van solide groei-postoperatief",
+   "unit": "%",
+   "type": 4,
+   "values": []
+  },
+  {
+   "id": 9057,
+   "name": "Percentage ingroei",
+   "unit": "%",
+   "type": 4,
+   "values": []
+  },
+  {
+   "id": 9046,
+   "name": "pT",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67050,
+     "name": "pT3b",
+     "index": 6
+    },
+    {
+     "id": 67051,
+     "name": "pT3a",
+     "index": 5
+    },
+    {
+     "id": 67049,
+     "name": "pT4",
+     "index": 7
+    },
+    {
+     "id": 67052,
+     "name": "pT2",
+     "index": 4
+    },
+    {
+     "id": 67053,
+     "name": "pT1b",
+     "index": 3
+    },
+    {
+     "id": 67054,
+     "name": "pT1a",
+     "index": 2
+    },
+    {
+     "id": 67055,
+     "name": "pT0",
+     "index": 1
+    },
+    {
+     "id": 67056,
+     "name": "pxT",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9079,
+   "name": "Radicale behandeling mogelijk",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68140,
+     "name": "Nee",
+     "index": 1
+    },
+    {
+     "id": 68125,
+     "name": "Ja",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9041,
+   "name": "Status progesteron receptor",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 66935,
+     "name": "Positief ",
+     "index": 0
+    },
+    {
+     "id": 66885,
+     "name": "Negatief",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9044,
+   "name": "Radiotherapie",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68011,
+     "name": "Radiotherapie metastase",
+     "index": 7
+    },
+    {
+     "id": 68110,
+     "name": "Brachyboost",
+     "index": 2
+    },
+    {
+     "id": 66949,
+     "name": "Radiotherapie",
+     "index": 5
+    },
+    {
+     "id": 66932,
+     "name": "Uitwendige radiotherapie ",
+     "index": 3
+    },
+    {
+     "id": 66933,
+     "name": "Inwendige radiotherapie",
+     "index": 4
+    },
+    {
+     "id": 67920,
+     "name": "Vaginale brachytherapie",
+     "index": 6
+    },
+    {
+     "id": 68579,
+     "name": "Adjuvante uitwendige radiotherapie",
+     "index": 1
+    },
+    {
+     "id": 68578,
+     "name": "Adjuvante vaginale brachytherapie",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9354,
+   "name": "Zwanger",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 65909,
+     "name": "Nee",
+     "index": 1
+    },
+    {
+     "id": 65896,
+     "name": "Ja",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "id": 9018,
+   "name": "Verdenking uitbreiding ",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 66836,
+     "name": "Rectum",
+     "index": 1
+    },
+    {
+     "id": 67949,
+     "name": "Geen",
+     "index": 0
+    },
+    {
+     "id": 66847,
+     "name": "Blaas",
+     "index": 2
+    }
+   ]
+  },
+  {
+   "id": 9053,
+   "name": "Uitslag stadiering",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 68159,
+     "name": "Incompleet",
+     "index": 0
+    },
+    {
+     "id": 68161,
+     "name": "Compleet",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9037,
+   "name": "Uitslag endometrium sampling",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 66834,
+     "name": "Maligne ",
+     "index": 0
+    },
+    {
+     "id": 66835,
+     "name": "Benigne ",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9038,
+   "name": "Uitslag echo",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 66832,
+     "name": "Normaal",
+     "index": 0
+    },
+    {
+     "id": 66833,
+     "name": "Afwijkend",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "id": 9035,
+   "name": "Type recidief",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 66926,
+     "name": "Lokaal",
+     "index": 1
+    },
+    {
+     "id": 67951,
+     "name": "Afstands",
+     "index": 0
+    },
+    {
+     "id": 66929,
+     "name": "Regionaal",
+     "index": 2
+    }
+   ]
+  },
+  {
+   "id": 9075,
+   "name": "Tumorgedrag postoperatief",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67917,
+     "name": "Geen bewijs voor maligniteit",
+     "index": 1
+    },
+    {
+     "id": 67933,
+     "name": "Maligne",
+     "index": 0
+    },
+    {
+     "id": 67935,
+     "name": "Niet beoordeelbaar",
+     "index": 2
+    }
+   ]
+  },
+  {
+   "id": 9074,
+   "name": "Tumorgedrag",
+   "unit": null,
+   "type": 8,
+   "values": [
+    {
+     "id": 67918,
+     "name": "Geen bewijs voor maligniteit",
+     "index": 0
+    },
+    {
+     "id": 67932,
+     "name": "Maligne ",
+     "index": 1
+    },
+    {
+     "id": 67934,
+     "name": "Niet beoordeelbaar",
+     "index": 2
+    }
+   ]
+  }
+ ],
+ "trees": [
+  {
+   "id": 11245,
+   "name": "Zorgpad endometriumcarcinoom 2022",
+   "type": 2,
+   "dataItemID": null,
+   "rootID": 353911,
+   "isMenuTree": false,
+   "inOverview": true,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: &nbsp;<a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 353910,
+     "name": "Kinderwens en primaire behandeling 2022",
+     "left": 530,
+     "top": 300,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11240,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353911,
+     "name": "Zorgpad endometriumcarcinoom 2022",
+     "left": 0,
+     "top": -150,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 353912,
+     "name": "Kinderwens en vervolg behandeling 2022",
+     "left": 530,
+     "top": 450,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11241,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353913,
+     "name": "Primaire behandeling 2022",
+     "left": 0,
+     "top": 450,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11237,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353914,
+     "name": "Adjuvante behandeling sereus/clear cell 2022",
+     "left": -250,
+     "top": 750,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11239,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353915,
+     "name": "Adjuvante behandeling endometrioid 2022",
+     "left": 0,
+     "top": 600,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11236,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353916,
+     "name": "Adjuvante behandeling sereus/clear cell 2022",
+     "left": 250,
+     "top": 750,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11239,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353917,
+     "name": "Kinderwens en conceptiefase 2022",
+     "left": 530,
+     "top": 600,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11247,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353918,
+     "name": "Kinderwens en follow up tijdens conceptiefase 2022",
+     "left": 530,
+     "top": 750,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11242,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353919,
+     "name": "Kinderwens vervolg follow up tijdens conceptiefase 2022",
+     "left": 530,
+     "top": 900,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11243,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353920,
+     "name": "Stageringsdiagnostiek 2022",
+     "left": 0,
+     "top": 300,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11256,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353921,
+     "name": "Evaluatie stadiering 2022",
+     "left": -250,
+     "top": 600,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11259,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353922,
+     "name": "Follow up 2022",
+     "left": 0,
+     "top": 900,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11262,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353923,
+     "name": "Recidief diagnostiek 2022",
+     "left": 0,
+     "top": 1050,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11260,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353924,
+     "name": "Recidief behandeling 2022",
+     "left": 0,
+     "top": 1200,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11246,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353925,
+     "name": "Aanvullende diagnostiek 2022",
+     "left": 0,
+     "top": 150,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11258,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353926,
+     "name": "Initiële diagnostiek 2022",
+     "left": 0,
+     "top": 0,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11257,
+     "projectId": 81,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 353910,
+     "target": 353912,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353921,
+     "target": 353914,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353915,
+     "target": 353922,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353914,
+     "target": 353922,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353916,
+     "target": 353922,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353918,
+     "target": 353919,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353920,
+     "target": 353913,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353922,
+     "target": 353923,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353911,
+     "target": 353926,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353926,
+     "target": 353925,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353925,
+     "target": 353920,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353917,
+     "target": 353918,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353913,
+     "target": 353916,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353925,
+     "target": 353910,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353913,
+     "target": 353921,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353913,
+     "target": 353915,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353912,
+     "target": 353917,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353923,
+     "target": 353924,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 11240,
+   "name": "Kinderwens en primaire behandeling 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 372378,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 372376,
+     "name": "Medroxyprogesteron <br>200 mg/dag 3mnd &nbsp;<br><br>(na 3mnd)<br>GEVOLGD DOOR<br><br>Hysteroscopie<br><br>EN<br><br>Endometriumsampling na kuur I &nbsp;<br><br>Includeer in internationale registratiestudie<br>info: m.d.vangent<br>@amsterdamumc.nl<br><br>",
+     "left": 0,
+     "top": 325,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372377,
+     "name": "Kinderwens en vervolg behandeling 2022",
+     "left": 0,
+     "top": 700,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11241,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372378,
+     "name": "Kinderwens en primaire behandeling 2022",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372379,
+     "name": "Klinisch stadium",
+     "left": 0,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9027,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372380,
+     "name": "Standaard behandeling&nbsp;<br>",
+     "left": 225,
+     "top": 325,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 372379,
+     "target": 372380,
+     "name": "hoogstadium",
+     "ranges": [
+      {
+       "max": "66922",
+       "min": "66922",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66928",
+       "min": "66928",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66939",
+       "min": "66939",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66954",
+       "min": "66954",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66953",
+       "min": "66953",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66951",
+       "min": "66951",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66952",
+       "min": "66952",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66923",
+       "min": "66923",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66924",
+       "min": "66924",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66956",
+       "min": "66956",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66937",
+       "min": "66937",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372378,
+     "target": 372379,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372379,
+     "target": 372376,
+     "name": "laagstadium",
+     "ranges": [
+      {
+       "max": "66950",
+       "min": "66950",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372376,
+     "target": 372377,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 11241,
+   "name": "Kinderwens en vervolg behandeling 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 372408,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 372403,
+     "name": "Kinderwens en vervolg behandeling 2022",
+     "left": 0,
+     "top": 1050,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11241,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372404,
+     "name": "Medroxyprogesteron<br>200 mg/dag (elke 3 mnd)<br><br>GEVOLGD DOOR<br><br>Hysteroscopie<br><br>EN<br><br>Endometriumsampling",
+     "left": -225,
+     "top": 675,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372405,
+     "name": "Kinderwens en vervolg behandeling 2022",
+     "left": -225,
+     "top": 1050,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11241,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372406,
+     "name": "PA uitslag",
+     "left": 0,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9353,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372407,
+     "name": "Medroxyprogesteron<br>200 mg/dag 3 mnd (consolidatiekuur)<br><br>EN<br><br>Endometriumsampling",
+     "left": 450,
+     "top": 675,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372408,
+     "name": "Kinderwens en vervolg behandeling 2022",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372409,
+     "name": "Standaard behandeling&nbsp;<br>",
+     "left": 225,
+     "top": 675,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372410,
+     "name": "Graad",
+     "left": 0,
+     "top": 325,
+     "type": 2,
+     "dataItem": 9026,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372411,
+     "name": "Medroxyprogesteron<br>200 mg/dag &nbsp;<br><br>OF<br><br>Overweeg hormoonhoudend IUD &nbsp;<br>(i) bij onvoldoende respons of bijwerkingen progestativa &nbsp;(elke 3 mnd)<br><br>GEVOLGD DOOR<br><br>Hysteroscopie<br><br>EN<br><br>Endometriumsampling",
+     "left": 0,
+     "top": 675,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372412,
+     "name": "Tijd na start behandeling",
+     "left": 0,
+     "top": 500,
+     "type": 2,
+     "dataItem": 9350,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372413,
+     "name": "Kinderwens en conceptiefase 2022",
+     "left": 450,
+     "top": 1050,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11247,
+     "projectId": 81,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 372408,
+     "target": 372406,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372412,
+     "target": 372411,
+     "name": "6-12 mnd",
+     "ranges": [
+      {
+       "max": "12",
+       "min": "6",
+       "minInclusive": false,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 372412,
+     "target": 372404,
+     "name": "&lt;=6 mnd",
+     "ranges": [
+      {
+       "max": "6",
+       "min": "-Infinity",
+       "minInclusive": false,
+       "maxInclusive": true
+      }
+     ]
+    },
+    {
+     "source": 372412,
+     "target": 372409,
+     "name": "&gt;=12 mnd",
+     "ranges": [
+      {
+       "max": "Infinity",
+       "min": "12",
+       "minInclusive": true,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 372410,
+     "target": 372412,
+     "name": "1",
+     "ranges": [
+      {
+       "max": "67962",
+       "min": "67962",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372410,
+     "target": 372409,
+     "name": "&gt;1",
+     "ranges": [
+      {
+       "max": "67959",
+       "min": "67959",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67956",
+       "min": "67956",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372406,
+     "target": 372410,
+     "name": "Maligniteit",
+     "ranges": [
+      {
+       "max": "68237",
+       "min": "68237",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372406,
+     "target": 372407,
+     "name": "Geen maligniteit",
+     "ranges": [
+      {
+       "max": "68234",
+       "min": "68234",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372404,
+     "target": 372405,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372411,
+     "target": 372403,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372407,
+     "target": 372413,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 11247,
+   "name": "Kinderwens en conceptiefase 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 372369,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 372365,
+     "name": "PA uitslag",
+     "left": 0,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9353,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372366,
+     "name": "Standaard behandeling <br><br>OF <br><br>Behandeling recidief",
+     "left": 225,
+     "top": 325,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372367,
+     "name": "Start conceptie&nbsp;<br>",
+     "left": 0,
+     "top": 325,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372368,
+     "name": "Kinderwens en follow up tijdens conceptiefase 2022",
+     "left": 0,
+     "top": 475,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11242,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372369,
+     "name": "Kinderwens en conceptiefase 2022",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 372367,
+     "target": 372368,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372369,
+     "target": 372365,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372365,
+     "target": 372367,
+     "name": "Geen maligniteit",
+     "ranges": [
+      {
+       "max": "68234",
+       "min": "68234",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372365,
+     "target": 372366,
+     "name": "Maligniteit",
+     "ranges": [
+      {
+       "max": "68237",
+       "min": "68237",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11242,
+   "name": "Kinderwens en follow up tijdens conceptiefase 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 372372,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 372370,
+     "name": "Zwanger",
+     "left": 0,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9354,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372371,
+     "name": "Follow up &gt; 6mnd post partum:<br><br>Echo<br><br>EN<br><br>Pipelle<br><br>EN<br><br>Hysteroscopie",
+     "left": 0,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372372,
+     "name": "Kinderwens en follow up tijdens conceptiefase 2022",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372373,
+     "name": "Kinderwens",
+     "left": 225,
+     "top": 325,
+     "type": 2,
+     "dataItem": 9351,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372374,
+     "name": "Elke 3 mnd:<br><br>Echo<br><br>EN<br><br>Pipelle<br><br>EN<br><br>Hysteroscopie",
+     "left": 225,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372375,
+     "name": "Standaard behandeling&nbsp;<br>",
+     "left": 450,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 372373,
+     "target": 372375,
+     "name": "Afwezig",
+     "ranges": [
+      {
+       "max": "67379",
+       "min": "67379",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372373,
+     "target": 372374,
+     "name": "Aanwezig",
+     "ranges": [
+      {
+       "max": "67370",
+       "min": "67370",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372370,
+     "target": 372371,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "65896",
+       "min": "65896",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372372,
+     "target": 372370,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372370,
+     "target": 372373,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "65909",
+       "min": "65909",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11088,
+   "name": "Graad",
+   "type": 0,
+   "dataItemID": 9026,
+   "rootID": 337175,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 337172,
+     "name": "Kernpolymorfie",
+     "left": -250,
+     "top": 325,
+     "type": 2,
+     "dataItem": 9019,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337173,
+     "name": "Graad 3",
+     "left": 25,
+     "top": 675,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67959",
+       "min": "67959",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337174,
+     "name": "Mate van solide groei",
+     "left": -250,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9051,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337175,
+     "name": "Graad",
+     "left": -250,
+     "top": -175,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337176,
+     "name": "Graad 1",
+     "left": -525,
+     "top": 675,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67962",
+       "min": "67962",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337177,
+     "name": "Kernpolymofie",
+     "left": -525,
+     "top": 500,
+     "type": 2,
+     "dataItem": 9077,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337178,
+     "name": "Graad 2",
+     "left": -250,
+     "top": 675,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67956",
+       "min": "67956",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337179,
+     "name": "Histologie",
+     "left": -250,
+     "top": -25,
+     "type": 2,
+     "dataItem": 9023,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 337179,
+     "target": 337173,
+     "name": "Clearcell adenocarcinoom,\nSereus adenocarcinoom",
+     "ranges": [
+      {
+       "max": "67974",
+       "min": "67974",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67975",
+       "min": "67975",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337175,
+     "target": 337179,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 337177,
+     "target": 337176,
+     "name": "Passend bij graad 1",
+     "ranges": [
+      {
+       "max": "68173",
+       "min": "68173",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337177,
+     "target": 337178,
+     "name": "Passend bij graad 2",
+     "ranges": [
+      {
+       "max": "68194",
+       "min": "68194",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337174,
+     "target": 337177,
+     "name": "&lt;=5 %",
+     "ranges": [
+      {
+       "max": "5",
+       "min": "-Infinity",
+       "minInclusive": false,
+       "maxInclusive": true
+      }
+     ]
+    },
+    {
+     "source": 337172,
+     "target": 337178,
+     "name": "Passend bij graad 2",
+     "ranges": [
+      {
+       "max": "68213",
+       "min": "68213",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337179,
+     "target": 337174,
+     "name": "Endometrioid adenocarcinoom",
+     "ranges": [
+      {
+       "max": "67990",
+       "min": "67990",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337174,
+     "target": 337173,
+     "name": "&gt;=50 %",
+     "ranges": [
+      {
+       "max": "Infinity",
+       "min": "50",
+       "minInclusive": true,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 337174,
+     "target": 337172,
+     "name": "5-50 %",
+     "ranges": [
+      {
+       "max": "50",
+       "min": "5",
+       "minInclusive": false,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 337172,
+     "target": 337173,
+     "name": "Passend bij graad 3",
+     "ranges": [
+      {
+       "max": "68195",
+       "min": "68195",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11067,
+   "name": "Klinisch stadium",
+   "type": 0,
+   "dataItemID": 9027,
+   "rootID": 338076,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 338071,
+     "name": "I ",
+     "left": -1175,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "66950",
+       "min": "66950",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338072,
+     "name": "cN",
+     "left": -500,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9070,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 338073,
+     "name": "cT",
+     "left": -500,
+     "top": 325,
+     "type": 2,
+     "dataItem": 9063,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 338074,
+     "name": "II",
+     "left": -500,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "66951",
+       "min": "66951",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338075,
+     "name": "I B ",
+     "left": -725,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "66924",
+       "min": "66924",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338076,
+     "name": "Klinisch stadium",
+     "left": -500,
+     "top": -175,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 338077,
+     "name": "cT",
+     "left": 1300,
+     "top": 325,
+     "type": 2,
+     "dataItem": 9063,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 338078,
+     "name": "Geen stadiering mogelijk",
+     "left": 1075,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68169",
+       "min": "68169",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338079,
+     "name": "I A ",
+     "left": -950,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "66923",
+       "min": "66923",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338080,
+     "name": "IIIC1",
+     "left": 625,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "66928",
+       "min": "66928",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338081,
+     "name": "IIIB ",
+     "left": -50,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "66956",
+       "min": "66956",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338082,
+     "name": "cM",
+     "left": -500,
+     "top": -25,
+     "type": 2,
+     "dataItem": 9064,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 338083,
+     "name": "IVB ",
+     "left": 1750,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "66954",
+       "min": "66954",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338084,
+     "name": "IIIA",
+     "left": -275,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "66937",
+       "min": "66937",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338085,
+     "name": "Geen stadiering mogelijk",
+     "left": 400,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68169",
+       "min": "68169",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338086,
+     "name": "IIIC2 ",
+     "left": 1300,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "66922",
+       "min": "66922",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338087,
+     "name": "IVA ",
+     "left": 850,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "66939",
+       "min": "66939",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338088,
+     "name": "IVA ",
+     "left": 1525,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "66939",
+       "min": "66939",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338089,
+     "name": "IVA ",
+     "left": 175,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "66939",
+       "min": "66939",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338090,
+     "name": "Geen stadiering mogelijk",
+     "left": -1400,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68169",
+       "min": "68169",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 338091,
+     "name": "cT",
+     "left": 625,
+     "top": 325,
+     "type": 2,
+     "dataItem": 9063,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 338072,
+     "target": 338077,
+     "name": "cN2",
+     "ranges": [
+      {
+       "max": "68064",
+       "min": "68064",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338072,
+     "target": 338091,
+     "name": "cN1",
+     "ranges": [
+      {
+       "max": "68072",
+       "min": "68072",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338072,
+     "target": 338073,
+     "name": "cN0",
+     "ranges": [
+      {
+       "max": "68177",
+       "min": "68177",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338073,
+     "target": 338074,
+     "name": "cT2",
+     "ranges": [
+      {
+       "max": "68230",
+       "min": "68230",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338073,
+     "target": 338075,
+     "name": "cT1b",
+     "ranges": [
+      {
+       "max": "68215",
+       "min": "68215",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338073,
+     "target": 338071,
+     "name": "cT1",
+     "ranges": [
+      {
+       "max": "68196",
+       "min": "68196",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338073,
+     "target": 338089,
+     "name": "cT4",
+     "ranges": [
+      {
+       "max": "68232",
+       "min": "68232",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338077,
+     "target": 338088,
+     "name": "cT4",
+     "ranges": [
+      {
+       "max": "68232",
+       "min": "68232",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338091,
+     "target": 338087,
+     "name": "cT4",
+     "ranges": [
+      {
+       "max": "68232",
+       "min": "68232",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338091,
+     "target": 338080,
+     "name": "cT1, cT2, cT3",
+     "ranges": [
+      {
+       "max": "68226",
+       "min": "68226",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68228",
+       "min": "68228",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68230",
+       "min": "68230",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68215",
+       "min": "68215",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68214",
+       "min": "68214",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68196",
+       "min": "68196",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338076,
+     "target": 338082,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 338091,
+     "target": 338085,
+     "name": "cTX, cT0",
+     "ranges": [
+      {
+       "max": "68060",
+       "min": "68060",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68062",
+       "min": "68062",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338073,
+     "target": 338084,
+     "name": "cT3a",
+     "ranges": [
+      {
+       "max": "68228",
+       "min": "68228",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338082,
+     "target": 338083,
+     "name": "1",
+     "ranges": [
+      {
+       "max": "68199",
+       "min": "68199",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68200",
+       "min": "68200",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338082,
+     "target": 338072,
+     "name": "0",
+     "ranges": [
+      {
+       "max": "68201",
+       "min": "68201",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338072,
+     "target": 338090,
+     "name": "cNX",
+     "ranges": [
+      {
+       "max": "68176",
+       "min": "68176",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338073,
+     "target": 338081,
+     "name": "cT3b",
+     "ranges": [
+      {
+       "max": "68226",
+       "min": "68226",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338073,
+     "target": 338079,
+     "name": "cT1a",
+     "ranges": [
+      {
+       "max": "68214",
+       "min": "68214",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338077,
+     "target": 338078,
+     "name": "cTX, cT0",
+     "ranges": [
+      {
+       "max": "68060",
+       "min": "68060",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68062",
+       "min": "68062",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338077,
+     "target": 338086,
+     "name": "cT1, cT2, cT3",
+     "ranges": [
+      {
+       "max": "68196",
+       "min": "68196",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68214",
+       "min": "68214",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68215",
+       "min": "68215",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68226",
+       "min": "68226",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68228",
+       "min": "68228",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68230",
+       "min": "68230",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 338073,
+     "target": 338090,
+     "name": "cTX, cT0",
+     "ranges": [
+      {
+       "max": "68062",
+       "min": "68062",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68060",
+       "min": "68060",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11086,
+   "name": "cN",
+   "type": 0,
+   "dataItemID": 9070,
+   "rootID": 337858,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 337857,
+     "name": "cN1",
+     "left": 175,
+     "top": 425,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68072",
+       "min": "68072",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337858,
+     "name": "cN",
+     "left": -50,
+     "top": -75,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337859,
+     "name": "Locatie lymfkliermetastasen",
+     "left": 175,
+     "top": 250,
+     "type": 2,
+     "dataItem": 9060,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337860,
+     "name": "cN0",
+     "left": -50,
+     "top": 425,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68177",
+       "min": "68177",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337861,
+     "name": "cNX",
+     "left": -275,
+     "top": 425,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68176",
+       "min": "68176",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337862,
+     "name": "Aantal regionale lymfklieren met metastasen&nbsp;",
+     "left": -50,
+     "top": 75,
+     "type": 2,
+     "dataItem": 9066,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337863,
+     "name": "cN2",
+     "left": 400,
+     "top": 425,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68064",
+       "min": "68064",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ],
+   "connections": [
+    {
+     "source": 337859,
+     "target": 337863,
+     "name": "Para-aortaal",
+     "ranges": [
+      {
+       "max": "67058",
+       "min": "67058",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337862,
+     "target": 337861,
+     "name": "Niet beoordeelbaar",
+     "ranges": [
+      {
+       "max": "66983",
+       "min": "66983",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337862,
+     "target": 337860,
+     "name": "0",
+     "ranges": [
+      {
+       "max": "67075",
+       "min": "67075",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337862,
+     "target": 337859,
+     "name": "&gt;=1",
+     "ranges": [
+      {
+       "max": "67078",
+       "min": "67078",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337858,
+     "target": 337862,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 337859,
+     "target": 337857,
+     "name": "Bekken",
+     "ranges": [
+      {
+       "max": "67060",
+       "min": "67060",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11085,
+   "name": "cT",
+   "type": 0,
+   "dataItemID": 9063,
+   "rootID": 337839,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 337837,
+     "name": "cT1",
+     "left": -400,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68196",
+       "min": "68196",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337838,
+     "name": "cTX",
+     "left": -850,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68062",
+       "min": "68062",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337839,
+     "name": "cT",
+     "left": -850,
+     "top": -150,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337840,
+     "name": "cT3b",
+     "left": 725,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68226",
+       "min": "68226",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337841,
+     "name": "cT3a",
+     "left": 500,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68228",
+       "min": "68228",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337842,
+     "name": "cT1a",
+     "left": -175,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68214",
+       "min": "68214",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337843,
+     "name": "cT4",
+     "left": 950,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68232",
+       "min": "68232",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337844,
+     "name": "cT2",
+     "left": 275,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68230",
+       "min": "68230",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337845,
+     "name": "Ingroei",
+     "left": 50,
+     "top": 175,
+     "type": 2,
+     "dataItem": 9062,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337846,
+     "name": "cT1b",
+     "left": 50,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68215",
+       "min": "68215",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337847,
+     "name": "Percentage ingroei",
+     "left": 50,
+     "top": 375,
+     "type": 2,
+     "dataItem": 9057,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337848,
+     "name": "cT0",
+     "left": -625,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68060",
+       "min": "68060",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337849,
+     "name": "Tumorgedrag",
+     "left": -850,
+     "top": -5,
+     "type": 2,
+     "dataItem": 9074,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 337845,
+     "target": 337847,
+     "name": "Myometrium ",
+     "ranges": [
+      {
+       "max": "67012",
+       "min": "67012",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337849,
+     "target": 337845,
+     "name": "Maligne ",
+     "ranges": [
+      {
+       "max": "67932",
+       "min": "67932",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337845,
+     "target": 337844,
+     "name": "Cervicale stroma",
+     "ranges": [
+      {
+       "max": "67953",
+       "min": "67953",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337845,
+     "target": 337843,
+     "name": "Darm, Blaas",
+     "ranges": [
+      {
+       "max": "68097",
+       "min": "68097",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67992",
+       "min": "67992",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337847,
+     "target": 337842,
+     "name": "&lt;50 %",
+     "ranges": [
+      {
+       "max": "50",
+       "min": "-Infinity",
+       "minInclusive": false,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 337845,
+     "target": 337841,
+     "name": "Serosa van de corpus uteri en adnexa",
+     "ranges": [
+      {
+       "max": "67976",
+       "min": "67976",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67980",
+       "min": "67980",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337845,
+     "target": 337840,
+     "name": "Parametrium, Vagina",
+     "ranges": [
+      {
+       "max": "68211",
+       "min": "68211",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68102",
+       "min": "68102",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337839,
+     "target": 337849,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 337849,
+     "target": 337838,
+     "name": "Niet beoordeelbaar",
+     "ranges": [
+      {
+       "max": "67934",
+       "min": "67934",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337845,
+     "target": 337837,
+     "name": "Beperkt tot endometrium",
+     "ranges": [
+      {
+       "max": "67988",
+       "min": "67988",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337849,
+     "target": 337848,
+     "name": "Geen bewijs voor maligniteit",
+     "ranges": [
+      {
+       "max": "67918",
+       "min": "67918",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337847,
+     "target": 337846,
+     "name": "&gt;=50 %",
+     "ranges": [
+      {
+       "max": "Infinity",
+       "min": "50",
+       "minInclusive": true,
+       "maxInclusive": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11237,
+   "name": "Primaire behandeling 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 372490,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>* Deze aanbevelingen zijn opgesteld door de expertgroep RL Endometriumcarcinoom op basis van eerdere modules en buitenlandse richtlijnen</p><p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 372472,
+     "name": "Adjuvante behandeling endometrioid 2022",
+     "left": 600,
+     "top": 1100,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11236,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372473,
+     "name": "Beleid na hormoontherapie",
+     "left": 1125,
+     "top": 1225,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11244,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372474,
+     "name": "Beleid na hormoontherapie",
+     "left": 2225,
+     "top": 875,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11244,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372475,
+     "name": "Adjuvante behandeling sereus/clear cell 2022",
+     "left": 1775,
+     "top": 875,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11239,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372476,
+     "name": "Locatie tumor",
+     "left": 870,
+     "top": 250,
+     "type": 2,
+     "dataItem": 9078,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372477,
+     "name": "Radicale behandeling mogelijk",
+     "left": 870,
+     "top": 425,
+     "type": 2,
+     "dataItem": 9079,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372478,
+     "name": "Kinderwens",
+     "left": 200,
+     "top": 225,
+     "type": 2,
+     "dataItem": 9351,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372479,
+     "name": "Adjuvante behandeling endometrioid 2022",
+     "left": 1050,
+     "top": 1110,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11236,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372480,
+     "name": "Adjuvante behandeling endometrioid 2022",
+     "left": 825,
+     "top": 1100,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11236,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372481,
+     "name": "Klinisch stadium",
+     "left": 1885,
+     "top": 70,
+     "type": 2,
+     "dataItem": 9027,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372482,
+     "name": "Verwijs naar oncologisch centrum*<br><br>EN<br><br>Debulking*<br><br>OF<br><br>Overweeg laag gedoseerd medroxyprogesteron (200mg/dag) <br>(i) zeker bij PR+ tumoren<br><br>OF<br><br>Overweeg megestrol-acetaat (160mg/dag) <br>(i) zeker bij PR+ tumoren<br><br>* zie onderbouwing",
+     "left": 2000,
+     "top": 425,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372483,
+     "name": "Overweeg laag gedoseerd medroxyprogesteron (200 mg/dag)<br>(i) zeker bij PR+ tumoren<br><br>OF<br><br>Overweeg megestrol-acetaat (160 mg/dag)<br>(i) zeker bij PR+ tumoren",
+     "left": 2225,
+     "top": 425,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372484,
+     "name": "Verwijs naar oncologisch centrum<br><br>EN<br><br>Hysterectomie<br>(i) streef naar R0, indien nodig (gemodificeerde) radicale hysterectomie",
+     "left": 1775,
+     "top": 425,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372485,
+     "name": "Histologie",
+     "left": 1425,
+     "top": -70,
+     "type": 2,
+     "dataItem": 9023,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372486,
+     "name": "Verwijs naar oncologisch centrum<br><br>EN<br><br>Complete stadiering",
+     "left": 1550,
+     "top": 425,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372487,
+     "name": "Evaluatie stadiering 2022",
+     "left": 1550,
+     "top": 875,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11259,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372488,
+     "name": "Verwijs naar oncologisch centrum<br><br>&nbsp;EN<br><br>Totale abdominale hysterectomie*<br>EN<br>BSO*<br>EN<br>Overweeg resectie lymfkliermetastasen*<br><br>OF<br><br>Overweeg laag gedoseerd medroxyprogesteron (200mg/dag)<br>(i) zeker bij PR+ tumoren<br><br>OF<br><br>Overweeg megestrol-acetaat (160mg/dag)<br>(i) zeker bij PR+ tumoren<br><br>* zie onderbouwing",
+     "left": 1100,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372489,
+     "name": "Klinisch stadium",
+     "left": 870,
+     "top": 75,
+     "type": 2,
+     "dataItem": 9027,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372490,
+     "name": "Primaire behandeling 2022",
+     "left": 1425,
+     "top": -225,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372491,
+     "name": "Overweeg laag gedoseerd medroxyprogesteron (200 mg/dag)<br>(i) zeker bij PR+ tumoren<br><br>OF<br><br>Overweeg megestrol-acetaat (160 mg/dag)<br>(i) zeker bij PR+ tumoren",
+     "left": 1325,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372492,
+     "name": "Beleid na hormoontherapie",
+     "left": 1325,
+     "top": 875,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11244,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372493,
+     "name": "Graad",
+     "left": -25,
+     "top": 370,
+     "type": 2,
+     "dataItem": 9026,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372494,
+     "name": "Totale abdominale hysterectomie*<br>OF<br>Totale laparoscopische hysterectomie*<br><br>EN<br><br>BSO*<br><br>* zie onderbouwing",
+     "left": 200,
+     "top": 900,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372495,
+     "name": "Leeftijd",
+     "left": -25,
+     "top": 550,
+     "type": 2,
+     "dataItem": 9034,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372496,
+     "name": "Adjuvante behandeling endometrioid 2022",
+     "left": 200,
+     "top": 1125,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11236,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372497,
+     "name": "Beleid na hormoontherapie",
+     "left": 655,
+     "top": 1225,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11244,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372498,
+     "name": "MRI<br><br>EN<br><br>Hysteroscopie<br>(i) indien nog niet verricht",
+     "left": -25,
+     "top": 900,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372499,
+     "name": "Verwijs naar oncologisch centrum *<br><br>EN<br><br>Totale abdominale hysterectomie *<br>EN<br>BSO*<br><br>OF<br><br>Overweeg laag gedoseerd medroxyprogesteron (200mg/dag)<br>(i) zeker bij PR+ tumoren &nbsp;<br><br>OF<br><br>Overweeg megestrol-acetaat (160mg/dag)<br>(i) zeker bij PR+ tumoren<br><br>* zie onderbouwing",
+     "left": 650,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372500,
+     "name": "Status progesteron receptor",
+     "left": -25,
+     "top": 725,
+     "type": 2,
+     "dataItem": 9041,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372501,
+     "name": "Adjuvante behandeling sereus/clear cell 2022",
+     "left": 1950,
+     "top": 1000,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11239,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372502,
+     "name": "Beleid na hormoontherapie",
+     "left": 2075,
+     "top": 1125,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11244,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372503,
+     "name": "Verwijs naar oncologisch centrum<br><br>EN<br><br>Hysterectomie<br>(i) streef naar R0, indien nodig (gemodificeerde) radicale hysterectomie",
+     "left": 425,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372504,
+     "name": "Adjuvante behandeling endometrioid 2022",
+     "left": 425,
+     "top": 850,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11236,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372505,
+     "name": "Kinderwens en primaire behandeling 2022",
+     "left": -25,
+     "top": 1125,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11240,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372506,
+     "name": "Primair uitwendige radiotherapie*&nbsp;&nbsp;<br><br>EN<br><br>Inwendige radiotherapie cf cervixcarcinoom evt gevolgd door hysterectomie*&nbsp;<br><br>OF<br><br>Overweeg laag gedoseerd medroxyprogesteron (200mg/dag)<br>(i) zeker bij PR+ tumoren<br><br>OF<br><br>Overweeg megestrol-acetaat (160 mg/dag)<br>(i) zeker bij PR+ tumoren<br><br>* zie onderbouwing",
+     "left": 875,
+     "top": 600,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372507,
+     "name": "Beleid na hormoontherapie",
+     "left": 875,
+     "top": 1225,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11244,
+     "projectId": 81,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 372481,
+     "target": 372486,
+     "name": "I ",
+     "ranges": [
+      {
+       "max": "66950",
+       "min": "66950",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372481,
+     "target": 372484,
+     "name": "II",
+     "ranges": [
+      {
+       "max": "66951",
+       "min": "66951",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372485,
+     "target": 372481,
+     "name": "Clearcell adenocarcinoom, Sereus adenocarcinoom",
+     "ranges": [
+      {
+       "max": "67975",
+       "min": "67975",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67974",
+       "min": "67974",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372482,
+     "target": 372501,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372482,
+     "target": 372502,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372483,
+     "target": 372474,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372484,
+     "target": 372475,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372490,
+     "target": 372485,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372489,
+     "target": 372499,
+     "name": "IIIA",
+     "ranges": [
+      {
+       "max": "66937",
+       "min": "66937",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372485,
+     "target": 372489,
+     "name": "Endometrioid adenocarcinoom",
+     "ranges": [
+      {
+       "max": "67990",
+       "min": "67990",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372506,
+     "target": 372480,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372477,
+     "target": 372506,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "68140",
+       "min": "68140",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372476,
+     "target": 372477,
+     "name": "Vagina",
+     "ranges": [
+      {
+       "max": "67019",
+       "min": "67019",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372477,
+     "target": 372499,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "68125",
+       "min": "68125",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372489,
+     "target": 372476,
+     "name": "IIIB ",
+     "ranges": [
+      {
+       "max": "66956",
+       "min": "66956",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372476,
+     "target": 372499,
+     "name": "Parametrium ",
+     "ranges": [
+      {
+       "max": "67018",
+       "min": "67018",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372499,
+     "target": 372472,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372506,
+     "target": 372507,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372491,
+     "target": 372492,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372493,
+     "target": 372494,
+     "name": "2,3",
+     "ranges": [
+      {
+       "max": "67959",
+       "min": "67959",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67956",
+       "min": "67956",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372488,
+     "target": 372473,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372481,
+     "target": 372482,
+     "name": "III",
+     "ranges": [
+      {
+       "max": "66952",
+       "min": "66952",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372481,
+     "target": 372483,
+     "name": "IV",
+     "ranges": [
+      {
+       "max": "66939",
+       "min": "66939",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66954",
+       "min": "66954",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66953",
+       "min": "66953",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372489,
+     "target": 372491,
+     "name": "IV",
+     "ranges": [
+      {
+       "max": "66939",
+       "min": "66939",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66953",
+       "min": "66953",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66954",
+       "min": "66954",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372493,
+     "target": 372495,
+     "name": "1",
+     "ranges": [
+      {
+       "max": "67962",
+       "min": "67962",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372478,
+     "target": 372493,
+     "name": "Aanwezig",
+     "ranges": [
+      {
+       "max": "67370",
+       "min": "67370",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372494,
+     "target": 372496,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372495,
+     "target": 372494,
+     "name": "&gt;40 Jaar",
+     "ranges": [
+      {
+       "max": "Infinity",
+       "min": "40",
+       "minInclusive": false,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 372500,
+     "target": 372494,
+     "name": "Negatief",
+     "ranges": [
+      {
+       "max": "66885",
+       "min": "66885",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372478,
+     "target": 372494,
+     "name": "Afwezig",
+     "ranges": [
+      {
+       "max": "67379",
+       "min": "67379",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372495,
+     "target": 372500,
+     "name": "&lt;=40 Jaar",
+     "ranges": [
+      {
+       "max": "40",
+       "min": "-Infinity",
+       "minInclusive": false,
+       "maxInclusive": true
+      }
+     ]
+    },
+    {
+     "source": 372498,
+     "target": 372505,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372500,
+     "target": 372498,
+     "name": "Positief ",
+     "ranges": [
+      {
+       "max": "66935",
+       "min": "66935",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372503,
+     "target": 372504,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372489,
+     "target": 372503,
+     "name": "II",
+     "ranges": [
+      {
+       "max": "66951",
+       "min": "66951",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372489,
+     "target": 372488,
+     "name": "IIIC",
+     "ranges": [
+      {
+       "max": "66922",
+       "min": "66922",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66928",
+       "min": "66928",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372489,
+     "target": 372478,
+     "name": "I ",
+     "ranges": [
+      {
+       "max": "66950",
+       "min": "66950",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66923",
+       "min": "66923",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66924",
+       "min": "66924",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372488,
+     "target": 372479,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372499,
+     "target": 372497,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372486,
+     "target": 372487,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 11236,
+   "name": "Adjuvante behandeling endometrioid 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 372560,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 372548,
+     "name": "Graad",
+     "left": 1325,
+     "top": 825,
+     "type": 2,
+     "dataItem": 9033,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372549,
+     "name": "Leeftijd",
+     "left": 875,
+     "top": 1175,
+     "type": 2,
+     "dataItem": 9034,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372550,
+     "name": "Follow up 2022",
+     "left": 650,
+     "top": 1525,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11262,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372551,
+     "name": "(/) Geen adjuvante therapie<br>",
+     "left": 650,
+     "top": 1350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372552,
+     "name": "Follow up 2022",
+     "left": 1325,
+     "top": 1525,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11262,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372553,
+     "name": "(/) Geen adjuvante therapie<br>",
+     "left": 1325,
+     "top": 1350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372554,
+     "name": "LVSI",
+     "left": 425,
+     "top": 1000,
+     "type": 2,
+     "dataItem": 9036,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372555,
+     "name": "Follow up 2022",
+     "left": 200,
+     "top": 1525,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11262,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372556,
+     "name": "(/) Geen adjuvante therapie<br>",
+     "left": 200,
+     "top": 1350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372557,
+     "name": "Follow up 2022",
+     "left": 1550,
+     "top": 1525,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11262,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372558,
+     "name": "Overweeg vaginale brachytherapie<br>",
+     "left": 1550,
+     "top": 1350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372559,
+     "name": "Graad",
+     "left": 875,
+     "top": 825,
+     "type": 2,
+     "dataItem": 9033,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372560,
+     "name": "Adjuvante behandeling endometrioid 2022",
+     "left": 1325,
+     "top": 475,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372561,
+     "name": "Individualiseer behandeling&nbsp;<br>",
+     "left": 2225,
+     "top": 1350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372562,
+     "name": "Follow up 2022",
+     "left": 2000,
+     "top": 1525,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11262,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372563,
+     "name": "Uitwendige radiotherapie<br><br>EN<br><br>Overweeg chemotherapie",
+     "left": 2000,
+     "top": 1350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372564,
+     "name": "FIGO",
+     "left": 1325,
+     "top": 650,
+     "type": 2,
+     "dataItem": 9055,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372565,
+     "name": "Follow up 2022",
+     "left": 1770,
+     "top": 1525,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11262,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372566,
+     "name": "Overweeg uitwendige radiotherapie<br>",
+     "left": 1775,
+     "top": 1350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372567,
+     "name": "Leeftijd",
+     "left": 1325,
+     "top": 1175,
+     "type": 2,
+     "dataItem": 9034,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372568,
+     "name": "LVSI",
+     "left": 1325,
+     "top": 1000,
+     "type": 2,
+     "dataItem": 9036,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372569,
+     "name": "Overweeg uitwendige radiotherapie<br>",
+     "left": 1100,
+     "top": 1350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372570,
+     "name": "Follow up 2022",
+     "left": 1100,
+     "top": 1525,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11262,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372571,
+     "name": "LVSI",
+     "left": 875,
+     "top": 1000,
+     "type": 2,
+     "dataItem": 9036,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372572,
+     "name": "Radiotherapie",
+     "left": 425,
+     "top": 1350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372573,
+     "name": "Follow up 2022",
+     "left": 425,
+     "top": 1525,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11262,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372574,
+     "name": "Overweeg vaginale brachytherapie<br>",
+     "left": 875,
+     "top": 1350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372575,
+     "name": "Follow up 2022",
+     "left": 875,
+     "top": 1525,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11262,
+     "projectId": 81,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 372571,
+     "target": 372549,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "68142",
+       "min": "68142",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372554,
+     "target": 372572,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "68127",
+       "min": "68127",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372553,
+     "target": 372552,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372572,
+     "target": 372573,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372548,
+     "target": 372568,
+     "name": "1,2",
+     "ranges": [
+      {
+       "max": "67961",
+       "min": "67961",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67963",
+       "min": "67963",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372568,
+     "target": 372566,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "68127",
+       "min": "68127",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372568,
+     "target": 372567,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "68142",
+       "min": "68142",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372567,
+     "target": 372558,
+     "name": "&gt;=60 Jaar",
+     "ranges": [
+      {
+       "max": "Infinity",
+       "min": "60",
+       "minInclusive": true,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 372567,
+     "target": 372553,
+     "name": "&lt;60 Jaar",
+     "ranges": [
+      {
+       "max": "60",
+       "min": "-Infinity",
+       "minInclusive": false,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 372554,
+     "target": 372556,
+     "name": "Nee",
+     "ranges": [
+      {
+       "max": "68142",
+       "min": "68142",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372556,
+     "target": 372555,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372558,
+     "target": 372557,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372559,
+     "target": 372571,
+     "name": "3",
+     "ranges": [
+      {
+       "max": "67958",
+       "min": "67958",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372548,
+     "target": 372563,
+     "name": "3",
+     "ranges": [
+      {
+       "max": "67958",
+       "min": "67958",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372563,
+     "target": 372562,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372564,
+     "target": 372548,
+     "name": "I B ",
+     "ranges": [
+      {
+       "max": "67011",
+       "min": "67011",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372564,
+     "target": 372559,
+     "name": "I A ",
+     "ranges": [
+      {
+       "max": "67010",
+       "min": "67010",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372560,
+     "target": 372564,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372564,
+     "target": 372561,
+     "name": "IV ",
+     "ranges": [
+      {
+       "max": "67004",
+       "min": "67004",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67006",
+       "min": "67006",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67003",
+       "min": "67003",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372564,
+     "target": 372563,
+     "name": "II, III",
+     "ranges": [
+      {
+       "max": "67008",
+       "min": "67008",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67007",
+       "min": "67007",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67002",
+       "min": "67002",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67001",
+       "min": "67001",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67009",
+       "min": "67009",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67020",
+       "min": "67020",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372566,
+     "target": 372565,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372559,
+     "target": 372554,
+     "name": "1,2",
+     "ranges": [
+      {
+       "max": "67963",
+       "min": "67963",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67961",
+       "min": "67961",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372571,
+     "target": 372569,
+     "name": "Ja",
+     "ranges": [
+      {
+       "max": "68127",
+       "min": "68127",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372551,
+     "target": 372550,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372549,
+     "target": 372551,
+     "name": "&lt;60 Jaar",
+     "ranges": [
+      {
+       "max": "60",
+       "min": "0",
+       "minInclusive": false,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 372549,
+     "target": 372574,
+     "name": "&gt;=60 Jaar",
+     "ranges": [
+      {
+       "max": "Infinity",
+       "min": "60",
+       "minInclusive": true,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 372574,
+     "target": 372575,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372569,
+     "target": 372570,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 11262,
+   "name": "Follow up 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 353693,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 353686,
+     "name": "Recidief diagnostiek 2022",
+     "left": 450,
+     "top": 750,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11260,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353687,
+     "name": "Recidief diagnostiek 2022",
+     "left": 225,
+     "top": 750,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11260,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353688,
+     "name": "Recidief diagnostiek 2022",
+     "left": 0,
+     "top": 750,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11260,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353689,
+     "name": "Jaren sinds afloop primaire behandeling",
+     "left": 225,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9020,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 353690,
+     "name": "Lichamelijk onderzoek<br><br>EN<br><br>Gynaecologisch onderzoek<br>(i) incl recto- vaginaal toucher<br><br>EN<br><br>Voorlichting<br><br>EN<br><br>Controle na 4-6 maanden<br>_________________<br><br>(/) Routinematig afnemen vaginatopcytologie is niet geïndiceerd<br>",
+     "left": 225,
+     "top": 325,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 353691,
+     "name": "Lichamelijk onderzoek<br><br>EN<br><br>Gynaecologisch onderzoek<br>(i) incl recto- vaginaal toucher<br><br>EN<br><br>Voorlichting<br><br>EN<br><br>Controle elke 12 maanden<br>_________________<br><br>(/) Routinematig afnemen vaginatopcytologie is niet geïndiceerd<br>",
+     "left": 450,
+     "top": 325,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 353692,
+     "name": "Lichamelijk onderzoek<br><br>EN<br><br>Gynaecologisch onderzoek<br>(i) incl recto- vaginaal toucher<br><br>EN<br><br>Voorlichting<br><br>EN<br><br>Controle na 3-4 maanden<br>_________________<br><br>(/) Routinematig afnemen vaginatopcytologie is niet geïndiceerd<br>",
+     "left": 0,
+     "top": 325,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 353693,
+     "name": "Follow up 2022",
+     "left": 225,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 353691,
+     "target": 353686,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353690,
+     "target": 353687,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353692,
+     "target": 353688,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353693,
+     "target": 353689,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353689,
+     "target": 353692,
+     "name": "&lt;=2 ",
+     "ranges": [
+      {
+       "max": "2",
+       "min": "-Infinity",
+       "minInclusive": false,
+       "maxInclusive": true
+      }
+     ]
+    },
+    {
+     "source": 353689,
+     "target": 353691,
+     "name": "3-5 ",
+     "ranges": [
+      {
+       "max": "5",
+       "min": "3",
+       "minInclusive": false,
+       "maxInclusive": true
+      }
+     ]
+    },
+    {
+     "source": 353689,
+     "target": 353690,
+     "name": "2-3 ",
+     "ranges": [
+      {
+       "max": "3",
+       "min": "2",
+       "minInclusive": false,
+       "maxInclusive": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11260,
+   "name": "Recidief diagnostiek 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 353882,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 353882,
+     "name": "Recidief diagnostiek 2022",
+     "left": 225,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 353883,
+     "name": "Biopt<br><br>EN<br><br>CT thorax/abdomen<br><br>EN<br><br>Bloedbeeld,<br>(i) lever- en nierfunctie<br><br>EN<br><br>CA 125<br><br>EN<br><br>Indien nodig<br>cystoscopie/rectoscopie/<br>botscan",
+     "left": 225,
+     "top": 350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 353884,
+     "name": "Type recidief",
+     "left": 225,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9035,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 353885,
+     "name": "CT thorax/abdomen<br><br>EN<br><br>Bloedbeeld,<br>(i) lever- en nierfunctie<br><br>EN<br><br>CA 125<br><br>EN<br><br>Indien nodig cystoscopie/rectoscopie/ botscan",
+     "left": 450,
+     "top": 350,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 353886,
+     "name": "Recidief behandeling 2022",
+     "left": 450,
+     "top": 750,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11246,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353887,
+     "name": "Recidief behandeling 2022",
+     "left": 225,
+     "top": 750,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11246,
+     "projectId": 81,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 353883,
+     "target": 353887,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353885,
+     "target": 353886,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353882,
+     "target": 353884,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353884,
+     "target": 353883,
+     "name": "Lokaal",
+     "ranges": [
+      {
+       "max": "66926",
+       "min": "66926",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 353884,
+     "target": 353885,
+     "name": "Regionaal, \nAfstands",
+     "ranges": [
+      {
+       "max": "67951",
+       "min": "67951",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66929",
+       "min": "66929",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11246,
+   "name": "Recidief behandeling 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 372638,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 372622,
+     "name": "Radiotherapie<br><br>OF<br><br>Overweeg debulking<br><br>GEVOLGD DOOR<br>Radiotherapie",
+     "left": -250,
+     "top": 975,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372623,
+     "name": "Hormonale therapie&nbsp;<br>",
+     "left": 200,
+     "top": 975,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372624,
+     "name": "Overweeg systemische chemotherapie<br>",
+     "left": 425,
+     "top": 975,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372625,
+     "name": "Locatie regionaal recidief",
+     "left": 650,
+     "top": 625,
+     "type": 2,
+     "dataItem": 9040,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372626,
+     "name": "Radiotherapie",
+     "left": -475,
+     "top": 975,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372627,
+     "name": "Chirurgie in oncologisch centrum<br>",
+     "left": 650,
+     "top": 975,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372628,
+     "name": "Radiotherapie",
+     "left": 875,
+     "top": 975,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372629,
+     "name": "Eerdere behandeling",
+     "left": 650,
+     "top": 800,
+     "type": 2,
+     "dataItem": 9028,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372630,
+     "name": "Verwijs naar oncologisch centrum<br><br>EN<br><br>Overweeg exenteratie<br>(i) recidief op vaginatop",
+     "left": -25,
+     "top": 975,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372631,
+     "name": "Mogelijke behandeling",
+     "left": 200,
+     "top": 625,
+     "type": 2,
+     "dataItem": 9045,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372632,
+     "name": "Beleid na hormoontherapie",
+     "left": 1550,
+     "top": 1250,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11244,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372633,
+     "name": "Radiotherapie",
+     "left": 1325,
+     "top": 975,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372634,
+     "name": "Hormonale therapie&nbsp;<br>",
+     "left": 1100,
+     "top": 975,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372635,
+     "name": "Eerdere behandeling",
+     "left": 1100,
+     "top": 805,
+     "type": 2,
+     "dataItem": 9028,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372636,
+     "name": "Eerdere behandeling",
+     "left": 200,
+     "top": 450,
+     "type": 2,
+     "dataItem": 9028,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372637,
+     "name": "Overweeg laag gedoseerd medroxyprogesteron (200mg/dag)<br>(i) zeker bij PR+ tumoren<br><br>OF<br><br>Overweeg megestrol-acetaat (160 mg/dag)<br>(i) zeker bij PR+ tumoren<br><br>",
+     "left": 1550,
+     "top": 975,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372638,
+     "name": "Recidief behandeling 2022",
+     "left": 650,
+     "top": 200,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372639,
+     "name": "Grootte recidief",
+     "left": -250,
+     "top": 800,
+     "type": 2,
+     "dataItem": 9024,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372640,
+     "name": "Status progesteron receptor",
+     "left": 200,
+     "top": 800,
+     "type": 2,
+     "dataItem": 9041,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372641,
+     "name": "Type recidief",
+     "left": 650,
+     "top": 350,
+     "type": 2,
+     "dataItem": 9035,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 372636,
+     "target": 372639,
+     "name": "Anders",
+     "ranges": [
+      {
+       "max": "66837",
+       "min": "66837",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372631,
+     "target": 372640,
+     "name": "Niet-radicaal",
+     "ranges": [
+      {
+       "max": "68056",
+       "min": "68056",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372639,
+     "target": 372622,
+     "name": "&gt;2 cm",
+     "ranges": [
+      {
+       "max": "Infinity",
+       "min": "2",
+       "minInclusive": false,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 372639,
+     "target": 372626,
+     "name": "&lt;=2 cm",
+     "ranges": [
+      {
+       "max": "2",
+       "min": "-Infinity",
+       "minInclusive": false,
+       "maxInclusive": true
+      }
+     ]
+    },
+    {
+     "source": 372629,
+     "target": 372627,
+     "name": "Radiotherapie",
+     "ranges": [
+      {
+       "max": "66948",
+       "min": "66948",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372629,
+     "target": 372628,
+     "name": "Anders",
+     "ranges": [
+      {
+       "max": "66837",
+       "min": "66837",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372631,
+     "target": 372630,
+     "name": "Radicaal",
+     "ranges": [
+      {
+       "max": "68167",
+       "min": "68167",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372635,
+     "target": 372633,
+     "name": "Anders",
+     "ranges": [
+      {
+       "max": "66837",
+       "min": "66837",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372640,
+     "target": 372623,
+     "name": "Positief ",
+     "ranges": [
+      {
+       "max": "66935",
+       "min": "66935",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372635,
+     "target": 372634,
+     "name": "Radiotherapie",
+     "ranges": [
+      {
+       "max": "66948",
+       "min": "66948",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372637,
+     "target": 372632,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372625,
+     "target": 372629,
+     "name": "Laag in vagina",
+     "ranges": [
+      {
+       "max": "67924",
+       "min": "67924",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372625,
+     "target": 372635,
+     "name": "Bekkenwand, Ingroei blaas of rectum",
+     "ranges": [
+      {
+       "max": "66884",
+       "min": "66884",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66883",
+       "min": "66883",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68098",
+       "min": "68098",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372641,
+     "target": 372636,
+     "name": "Lokaal",
+     "ranges": [
+      {
+       "max": "66926",
+       "min": "66926",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372641,
+     "target": 372637,
+     "name": "Afstands",
+     "ranges": [
+      {
+       "max": "67951",
+       "min": "67951",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372638,
+     "target": 372641,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372641,
+     "target": 372625,
+     "name": "Regionaal",
+     "ranges": [
+      {
+       "max": "66929",
+       "min": "66929",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372636,
+     "target": 372631,
+     "name": "Radiotherapie",
+     "ranges": [
+      {
+       "max": "66948",
+       "min": "66948",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372640,
+     "target": 372624,
+     "name": "Negatief",
+     "ranges": [
+      {
+       "max": "66885",
+       "min": "66885",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11244,
+   "name": "Beleid na hormoontherapie",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 342816,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: &nbsp;<a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 342816,
+     "name": "Beleid na hormoontherapie",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 342817,
+     "name": "Overweeg tamoxifen<br>(i) met name na eerdere respons op progestativa<br>",
+     "left": 0,
+     "top": 175,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 342816,
+     "target": 342817,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 11098,
+   "name": "Graad",
+   "type": 0,
+   "dataItemID": 9033,
+   "rootID": 337195,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 337188,
+     "name": "Histologie",
+     "left": 0,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9023,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337189,
+     "name": "Graad 3",
+     "left": 275,
+     "top": 825,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67958",
+       "min": "67958",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337190,
+     "name": "Kernpolymorfie-postoperatief",
+     "left": 0,
+     "top": 500,
+     "type": 2,
+     "dataItem": 9072,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337191,
+     "name": "Mate van solide groei-postoperatief",
+     "left": 0,
+     "top": 325,
+     "type": 2,
+     "dataItem": 9073,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337192,
+     "name": "Graad 1",
+     "left": -275,
+     "top": 825,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67961",
+       "min": "67961",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337193,
+     "name": "Graad 2",
+     "left": 0,
+     "top": 825,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67963",
+       "min": "67963",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337194,
+     "name": "Kernpolymofie-postoperatief",
+     "left": -275,
+     "top": 650,
+     "type": 2,
+     "dataItem": 9076,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337195,
+     "name": "Graad",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 337190,
+     "target": 337189,
+     "name": "Passend bij graad 3",
+     "ranges": [
+      {
+       "max": "68171",
+       "min": "68171",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337190,
+     "target": 337193,
+     "name": "Passend bij graad 2",
+     "ranges": [
+      {
+       "max": "68058",
+       "min": "68058",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337191,
+     "target": 337190,
+     "name": "5-50 %",
+     "ranges": [
+      {
+       "max": "50",
+       "min": "5",
+       "minInclusive": false,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 337191,
+     "target": 337194,
+     "name": "&lt;=5 %",
+     "ranges": [
+      {
+       "max": "5",
+       "min": "-Infinity",
+       "minInclusive": false,
+       "maxInclusive": true
+      }
+     ]
+    },
+    {
+     "source": 337194,
+     "target": 337192,
+     "name": "Passend bij graad 1",
+     "ranges": [
+      {
+       "max": "68057",
+       "min": "68057",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337194,
+     "target": 337193,
+     "name": "Passend bij graad 2",
+     "ranges": [
+      {
+       "max": "68170",
+       "min": "68170",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337188,
+     "target": 337189,
+     "name": "Clearcell adenocarcinoom,\nSereus adenocarcinoom",
+     "ranges": [
+      {
+       "max": "67974",
+       "min": "67974",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67975",
+       "min": "67975",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337191,
+     "target": 337189,
+     "name": "&gt;=50 %",
+     "ranges": [
+      {
+       "max": "Infinity",
+       "min": "50",
+       "minInclusive": true,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 337195,
+     "target": 337188,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 337188,
+     "target": 337191,
+     "name": "Endometrioid adenocarcinoom",
+     "ranges": [
+      {
+       "max": "67990",
+       "min": "67990",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11097,
+   "name": "FIGO",
+   "type": 0,
+   "dataItemID": 9055,
+   "rootID": 337957,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 337942,
+     "name": "pT",
+     "left": 1200,
+     "top": 475,
+     "type": 2,
+     "dataItem": 9046,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337943,
+     "name": "IIIC1",
+     "left": 525,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67008",
+       "min": "67008",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337944,
+     "name": "Geen stadiering mogelijk",
+     "left": 300,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68220",
+       "min": "68220",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337945,
+     "name": "IIIB ",
+     "left": -150,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67020",
+       "min": "67020",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337946,
+     "name": "IVA ",
+     "left": 1425,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67006",
+       "min": "67006",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337947,
+     "name": "I B ",
+     "left": -825,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67011",
+       "min": "67011",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337948,
+     "name": "II",
+     "left": -600,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67001",
+       "min": "67001",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337949,
+     "name": "IVB ",
+     "left": 1650,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67004",
+       "min": "67004",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337950,
+     "name": "IIIC2 ",
+     "left": 1200,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67009",
+       "min": "67009",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337951,
+     "name": "Geen stadiering mogelijk",
+     "left": -1275,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68220",
+       "min": "68220",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337952,
+     "name": "pT",
+     "left": 525,
+     "top": 475,
+     "type": 2,
+     "dataItem": 9046,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337953,
+     "name": "Geen stadiering mogelijk",
+     "left": 975,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68220",
+       "min": "68220",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337954,
+     "name": "pT",
+     "left": -370,
+     "top": 460,
+     "type": 2,
+     "dataItem": 9046,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337955,
+     "name": "I A ",
+     "left": -1050,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67010",
+       "min": "67010",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337956,
+     "name": "IVA ",
+     "left": 75,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67006",
+       "min": "67006",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337957,
+     "name": "FIGO",
+     "left": 525,
+     "top": -25,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337958,
+     "name": "cM",
+     "left": 525,
+     "top": 125,
+     "type": 2,
+     "dataItem": 9064,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337959,
+     "name": "pN",
+     "left": 525,
+     "top": 300,
+     "type": 2,
+     "dataItem": 9048,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337960,
+     "name": "IIIA",
+     "left": -375,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67007",
+       "min": "67007",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337961,
+     "name": "IVA ",
+     "left": 750,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67006",
+       "min": "67006",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ],
+   "connections": [
+    {
+     "source": 337959,
+     "target": 337952,
+     "name": "pN1",
+     "ranges": [
+      {
+       "max": "68034",
+       "min": "68034",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337954,
+     "target": 337956,
+     "name": "pT4",
+     "ranges": [
+      {
+       "max": "67049",
+       "min": "67049",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337957,
+     "target": 337958,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 337959,
+     "target": 337954,
+     "name": "pN0",
+     "ranges": [
+      {
+       "max": "68053",
+       "min": "68053",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337958,
+     "target": 337959,
+     "name": "0",
+     "ranges": [
+      {
+       "max": "68201",
+       "min": "68201",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337959,
+     "target": 337942,
+     "name": "pN2",
+     "ranges": [
+      {
+       "max": "68013",
+       "min": "68013",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337942,
+     "target": 337953,
+     "name": "pxT, pT0",
+     "ranges": [
+      {
+       "max": "67056",
+       "min": "67056",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67055",
+       "min": "67055",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337942,
+     "target": 337950,
+     "name": "pT1- pT3",
+     "ranges": [
+      {
+       "max": "67050",
+       "min": "67050",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67051",
+       "min": "67051",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67054",
+       "min": "67054",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67052",
+       "min": "67052",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67053",
+       "min": "67053",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337958,
+     "target": 337949,
+     "name": "1",
+     "ranges": [
+      {
+       "max": "68200",
+       "min": "68200",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68199",
+       "min": "68199",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337954,
+     "target": 337948,
+     "name": "pT2",
+     "ranges": [
+      {
+       "max": "67052",
+       "min": "67052",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337954,
+     "target": 337947,
+     "name": "pT1b",
+     "ranges": [
+      {
+       "max": "67053",
+       "min": "67053",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337942,
+     "target": 337946,
+     "name": "pT4",
+     "ranges": [
+      {
+       "max": "67049",
+       "min": "67049",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337954,
+     "target": 337945,
+     "name": "pT3b",
+     "ranges": [
+      {
+       "max": "67050",
+       "min": "67050",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337952,
+     "target": 337944,
+     "name": "pxT, pT0",
+     "ranges": [
+      {
+       "max": "67056",
+       "min": "67056",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67055",
+       "min": "67055",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337952,
+     "target": 337943,
+     "name": "pT1- pT3",
+     "ranges": [
+      {
+       "max": "67051",
+       "min": "67051",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67052",
+       "min": "67052",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67050",
+       "min": "67050",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67054",
+       "min": "67054",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67053",
+       "min": "67053",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337954,
+     "target": 337960,
+     "name": "pT3a",
+     "ranges": [
+      {
+       "max": "67051",
+       "min": "67051",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337954,
+     "target": 337951,
+     "name": "pxT, pT0",
+     "ranges": [
+      {
+       "max": "67056",
+       "min": "67056",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67055",
+       "min": "67055",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337952,
+     "target": 337961,
+     "name": "pT4",
+     "ranges": [
+      {
+       "max": "67049",
+       "min": "67049",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337954,
+     "target": 337955,
+     "name": "pT1a",
+     "ranges": [
+      {
+       "max": "67054",
+       "min": "67054",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337959,
+     "target": 337951,
+     "name": "pNX",
+     "ranges": [
+      {
+       "max": "68035",
+       "min": "68035",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11094,
+   "name": "pT",
+   "type": 0,
+   "dataItemID": 9046,
+   "rootID": 337799,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 337798,
+     "name": "pT2",
+     "left": 225,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67052",
+       "min": "67052",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337799,
+     "name": "pT",
+     "left": -450,
+     "top": -150,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337800,
+     "name": "pT1b",
+     "left": 0,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67053",
+       "min": "67053",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337801,
+     "name": "pT0",
+     "left": -450,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67055",
+       "min": "67055",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337802,
+     "name": "pxT",
+     "left": -675,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67056",
+       "min": "67056",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337803,
+     "name": "pT4",
+     "left": 900,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67049",
+       "min": "67049",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337804,
+     "name": "pT3a",
+     "left": 450,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67051",
+       "min": "67051",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337805,
+     "name": "pT1a",
+     "left": -225,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67054",
+       "min": "67054",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337806,
+     "name": "Percentage ingroei&nbsp;",
+     "left": 0,
+     "top": 325,
+     "type": 2,
+     "dataItem": 9056,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337807,
+     "name": "Tumorgedrag postoperatief",
+     "left": -450,
+     "top": 0,
+     "type": 2,
+     "dataItem": 9075,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337808,
+     "name": "pT3b",
+     "left": 675,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "67050",
+       "min": "67050",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337809,
+     "name": "Ingroei",
+     "left": 0,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9061,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 337809,
+     "target": 337806,
+     "name": "Myometrium ",
+     "ranges": [
+      {
+       "max": "67013",
+       "min": "67013",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337806,
+     "target": 337805,
+     "name": "&lt;50 %",
+     "ranges": [
+      {
+       "max": "50",
+       "min": "-Infinity",
+       "minInclusive": false,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 337809,
+     "target": 337805,
+     "name": "Beperkt tot \nendometrium",
+     "ranges": [
+      {
+       "max": "67987",
+       "min": "67987",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337809,
+     "target": 337803,
+     "name": "Darm, Blaas",
+     "ranges": [
+      {
+       "max": "68096",
+       "min": "68096",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67984",
+       "min": "67984",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337809,
+     "target": 337804,
+     "name": "Serosa van de corpus uteri of adnexa",
+     "ranges": [
+      {
+       "max": "67927",
+       "min": "67927",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67979",
+       "min": "67979",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337807,
+     "target": 337802,
+     "name": "Niet beoordeelbaar",
+     "ranges": [
+      {
+       "max": "67935",
+       "min": "67935",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337807,
+     "target": 337801,
+     "name": "Geen bewijs voor maligniteit",
+     "ranges": [
+      {
+       "max": "67917",
+       "min": "67917",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337806,
+     "target": 337800,
+     "name": "&gt;=50 %",
+     "ranges": [
+      {
+       "max": "Infinity",
+       "min": "50",
+       "minInclusive": true,
+       "maxInclusive": false
+      }
+     ]
+    },
+    {
+     "source": 337799,
+     "target": 337807,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 337809,
+     "target": 337798,
+     "name": "Cervicale stroma",
+     "ranges": [
+      {
+       "max": "67943",
+       "min": "67943",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337807,
+     "target": 337809,
+     "name": "Maligne",
+     "ranges": [
+      {
+       "max": "67933",
+       "min": "67933",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337809,
+     "target": 337808,
+     "name": "Parametrium, Vagina",
+     "ranges": [
+      {
+       "max": "68101",
+       "min": "68101",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "68210",
+       "min": "68210",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11095,
+   "name": "pN",
+   "type": 0,
+   "dataItemID": 9048,
+   "rootID": 337821,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 337817,
+     "name": "Aantal regionale lymfklieren met metastasen&nbsp;",
+     "left": 0,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9054,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337818,
+     "name": "pN0",
+     "left": 0,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68053",
+       "min": "68053",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337819,
+     "name": "pN1",
+     "left": 225,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68034",
+       "min": "68034",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337820,
+     "name": "pN2",
+     "left": 450,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68013",
+       "min": "68013",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "id": 337821,
+     "name": "pN",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337822,
+     "name": "Locatie lymfkliermetastasen postoperatief ",
+     "left": 225,
+     "top": 300,
+     "type": 2,
+     "dataItem": 9059,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 337823,
+     "name": "pNX",
+     "left": -225,
+     "top": 500,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": [
+      {
+       "max": "68035",
+       "min": "68035",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ],
+   "connections": [
+    {
+     "source": 337817,
+     "target": 337823,
+     "name": "Niet beoordeelbaar",
+     "ranges": [
+      {
+       "max": "68130",
+       "min": "68130",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337817,
+     "target": 337818,
+     "name": "0",
+     "ranges": [
+      {
+       "max": "67916",
+       "min": "67916",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337817,
+     "target": 337822,
+     "name": "&gt;=1",
+     "ranges": [
+      {
+       "max": "68077",
+       "min": "68077",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337821,
+     "target": 337817,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 337822,
+     "target": 337820,
+     "name": "Para-aortaal",
+     "ranges": [
+      {
+       "max": "67057",
+       "min": "67057",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 337822,
+     "target": 337819,
+     "name": "Bekken",
+     "ranges": [
+      {
+       "max": "67059",
+       "min": "67059",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11239,
+   "name": "Adjuvante behandeling sereus/clear cell 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 372579,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 372579,
+     "name": "Adjuvante behandeling sereus/clear cell 2022",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372580,
+     "name": "Uitwendige radiotherapie<br><br>EN<br><br>Overweeg chemotherapie",
+     "left": 0,
+     "top": 150,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372581,
+     "name": "Follow up 2022",
+     "left": 0,
+     "top": 300,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11262,
+     "projectId": 81,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 372579,
+     "target": 372580,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372580,
+     "target": 372581,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 11259,
+   "name": "Evaluatie stadiering 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 372517,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: &nbsp;<a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 372514,
+     "name": "Restadiëren<br><br>(i) indien restadiëring niet kan worden verricht, of niet wenselijk wordt geacht, kan worden overwogen om, gezien de aanzienlijke kans op (micro) metastasen, patiënten aanvullend te behandelen als een FIGO III tumor",
+     "left": 450,
+     "top": 325,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372515,
+     "name": "Adjuvante behandeling sereus/clear cell 2022",
+     "left": 450,
+     "top": 550,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11239,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372516,
+     "name": "Uitslag stadiering",
+     "left": 225,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9053,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372517,
+     "name": "Evaluatie stadiering 2022",
+     "left": 225,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372518,
+     "name": "Adjuvante therapie&nbsp;<br>",
+     "left": 225,
+     "top": 325,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372519,
+     "name": "Adjuvante behandeling sereus/clear cell 2022",
+     "left": 230,
+     "top": 550,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11239,
+     "projectId": 81,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 372518,
+     "target": 372519,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372516,
+     "target": 372518,
+     "name": "Compleet",
+     "ranges": [
+      {
+       "max": "68161",
+       "min": "68161",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372516,
+     "target": 372514,
+     "name": "Incompleet",
+     "ranges": [
+      {
+       "max": "68159",
+       "min": "68159",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372517,
+     "target": 372516,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372514,
+     "target": 372515,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 11243,
+   "name": "Kinderwens vervolg follow up tijdens conceptiefase 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 372203,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 372202,
+     "name": "Kinderwens vervolg follow up tijdens conceptiefase 2022",
+     "left": 0,
+     "top": 470,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11243,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372203,
+     "name": "Kinderwens vervolg follow up tijdens conceptiefase 2022",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372204,
+     "name": "Uitslag cytologie",
+     "left": 0,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9391,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372205,
+     "name": "Follow up<br>",
+     "left": 0,
+     "top": 325,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372206,
+     "name": "Standaard behandeling <br><br>OF <br><br>Behandeling recidief",
+     "left": 225,
+     "top": 325,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 372204,
+     "target": 372205,
+     "name": "Negatief",
+     "ranges": [
+      {
+       "max": "67915",
+       "min": "67915",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372204,
+     "target": 372206,
+     "name": "Positief",
+     "ranges": [
+      {
+       "max": "67913",
+       "min": "67913",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372203,
+     "target": 372204,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372205,
+     "target": 372202,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 11256,
+   "name": "Stageringsdiagnostiek 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 372434,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: <a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 372425,
+     "name": "CA-125<br><br>EN<br><br>Cytoscopie<br>en/of Rectoscopie<br><br>EN<br><br>CT/MRI<br>",
+     "left": 700,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372426,
+     "name": "Primaire behandeling 2022",
+     "left": 700,
+     "top": 875,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11237,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372427,
+     "name": "Verdenking uitbreiding ",
+     "left": 475,
+     "top": 475,
+     "type": 2,
+     "dataItem": 9018,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372428,
+     "name": "X-thorax <br>",
+     "left": 475,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372429,
+     "name": "Primaire behandeling 2022",
+     "left": 475,
+     "top": 875,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11237,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 372430,
+     "name": "Graad",
+     "left": 475,
+     "top": 300,
+     "type": 2,
+     "dataItem": 9026,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372431,
+     "name": "Uitslag endometrium sampling",
+     "left": 250,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9037,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372432,
+     "name": "CA-125<br><br>EN <br><br>CT-abdomen&nbsp;",
+     "left": 925,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372433,
+     "name": "Individualiseer behandeling volgens desbetreffende richtlijn&nbsp;<br>",
+     "left": 250,
+     "top": 650,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372434,
+     "name": "Stageringsdiagnostiek 2022",
+     "left": 250,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 372435,
+     "name": "Primaire behandeling 2022",
+     "left": 925,
+     "top": 875,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11237,
+     "projectId": 81,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 372427,
+     "target": 372428,
+     "name": "Geen",
+     "ranges": [
+      {
+       "max": "67949",
+       "min": "67949",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372430,
+     "target": 372427,
+     "name": "1,2",
+     "ranges": [
+      {
+       "max": "67962",
+       "min": "67962",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "67956",
+       "min": "67956",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372427,
+     "target": 372425,
+     "name": "Blaas en/of \nRectum",
+     "ranges": [
+      {
+       "max": "66836",
+       "min": "66836",
+       "minInclusive": null,
+       "maxInclusive": null
+      },
+      {
+       "max": "66847",
+       "min": "66847",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372425,
+     "target": 372426,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372428,
+     "target": 372429,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372431,
+     "target": 372430,
+     "name": "Maligne ",
+     "ranges": [
+      {
+       "max": "66834",
+       "min": "66834",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372430,
+     "target": 372432,
+     "name": "3",
+     "ranges": [
+      {
+       "max": "67959",
+       "min": "67959",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372431,
+     "target": 372433,
+     "name": "Benigne ",
+     "ranges": [
+      {
+       "max": "66835",
+       "min": "66835",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 372434,
+     "target": 372431,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 372432,
+     "target": 372435,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 11258,
+   "name": "Aanvullende diagnostiek 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 353602,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: &nbsp;<a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 353599,
+     "name": "Stageringsdiagnostiek 2022",
+     "left": 225,
+     "top": 500,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11256,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353600,
+     "name": "Uitslag echo",
+     "left": 0,
+     "top": 150,
+     "type": 2,
+     "dataItem": 9038,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 353601,
+     "name": "Wordt niet beschreven in de richtlijn<br>",
+     "left": 0,
+     "top": 325,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 353602,
+     "name": "Aanvullende diagnostiek 2022",
+     "left": 0,
+     "top": 0,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 353603,
+     "name": "Endometriumsampling<br><br>EN<br><br>Endocervicale curettage<br>(i) indien baarmoeder afwijkend is<br>",
+     "left": 225,
+     "top": 325,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 353603,
+     "target": 353599,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353600,
+     "target": 353603,
+     "name": "Afwijkend",
+     "ranges": [
+      {
+       "max": "66833",
+       "min": "66833",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 353600,
+     "target": 353601,
+     "name": "Normaal",
+     "ranges": [
+      {
+       "max": "66832",
+       "min": "66832",
+       "minInclusive": null,
+       "maxInclusive": null
+      }
+     ]
+    },
+    {
+     "source": 353602,
+     "target": 353600,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  },
+  {
+   "id": 11257,
+   "name": "Initiële diagnostiek 2022",
+   "type": 0,
+   "dataItemID": null,
+   "rootID": 353699,
+   "isMenuTree": false,
+   "inOverview": false,
+   "information": "<p>Disclaimer:</p><p>Zie gebruiksvoorwaarden. Richtlijntekst is te vinden op de richtlijnendatabase: &nbsp;<a href=\"https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html\">Richtlijn Endometriumcarcinoom</a></p>",
+   "nodes": [
+    {
+     "id": 353697,
+     "name": "Aanvullende diagnostiek 2022",
+     "left": 0,
+     "top": 400,
+     "type": 5,
+     "dataItem": null,
+     "referenceId": 11258,
+     "projectId": 81,
+     "ranges": []
+    },
+    {
+     "id": 353698,
+     "name": "Anamnese<br><br>EN<br><br>Gynaecologisch onderzoek<br>(i) incl rectaal toucher<br><br>EN<br><br>Transvaginale echo<br>",
+     "left": 0,
+     "top": 150,
+     "type": 1,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    },
+    {
+     "id": 353699,
+     "name": "Initiële diagnostiek 2022",
+     "left": 5,
+     "top": -25,
+     "type": 3,
+     "dataItem": null,
+     "referenceId": null,
+     "projectId": null,
+     "ranges": []
+    }
+   ],
+   "connections": [
+    {
+     "source": 353699,
+     "target": 353698,
+     "name": "",
+     "ranges": []
+    },
+    {
+     "source": 353698,
+     "target": 353697,
+     "name": "",
+     "ranges": []
+    }
+   ]
+  }
+ ]
+}

@@ -31,6 +31,10 @@
     [
       "menopausaal",
       "menopauzaal"
+    ],
+    [
+      "{i} zie onderbouwing voor details stadiëringsoperatie",
+      "{a:(zie onderbouwing|#onderbouwing}\n{a:voor details)|#onderbouwing}"
     ]
   ]
 }

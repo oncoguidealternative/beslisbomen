@@ -111,7 +111,21 @@ const Renderer = (function () {
       if (m.index > last) t.appendChild(document.createTextNode(str.slice(last, m.index)));
       var sp = el('tspan', {'class': 'lnk'});
       sp.textContent = m[1];
-      if (m[2]) {
+      if (m[2] === '#onderbouwing') {
+        // {a:tekst|#onderbouwing}: opent de onderbouwing van deze beslisboom (zoals een klik op de titel).
+        var ob = el('a', {href: '#', 'class': 'lnk-onderbouwing', role: 'button', 'aria-haspopup': 'dialog'});
+        ob.appendChild(sp);
+        var openOb = function (ev) {
+          ev.preventDefault();
+          ev.stopPropagation();
+          if (onInfo) onInfo({element: ob});
+        };
+        ob.addEventListener('click', openOb);
+        ob.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') openOb(ev);
+        });
+        t.appendChild(ob);
+      } else if (m[2]) {
         var a = el('a', {href: m[2], target: '_blank', rel: 'noopener'});
         a.appendChild(sp);
         t.appendChild(a);

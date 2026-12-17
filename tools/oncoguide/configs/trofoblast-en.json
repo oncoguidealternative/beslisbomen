@@ -1,0 +1,14 @@
+{
+  "tumor": "trofoblast-en",
+  "export": "../exports/oncoguide-56.json",
+  "menu": 11020,
+  "titel": "Clinical pathway gestational trophoblastic disease",
+  "bron": {
+    "richtlijn": "Trofoblastziekten",
+    "organisatie": "NVOG (Nederlandse Vereniging voor Obstetrie en Gynaecologie)",
+    "url": "https://richtlijnendatabase.nl/richtlijn/trofoblastziekten/diagnostiek_bij_trofoblastziekten.html",
+    "opmerking": "Engelstalige versie van het zorgpad trofoblastziekten (Oncoguide: Clinical pathway)."
+  },
+  "behoudOverzicht": true,
+  "vervang": []
+}

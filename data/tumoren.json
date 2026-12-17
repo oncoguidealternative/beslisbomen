@@ -15,13 +15,6 @@
       "vakgebied": "gynaecologie"
     },
     {
-      "id": "cervixcytologie",
-      "titel": "Cervixcytologie",
-      "afbeelding": "images/Gynaecologie_vierkant.png",
-      "status": "available",
-      "vakgebied": "gynaecologie"
-    },
-    {
       "id": "cin-ais-vain",
       "titel": "CIN, AIS, VAIN",
       "afbeelding": "images/Gynaecologie_vierkant.png",
@@ -52,6 +45,13 @@
     {
       "id": "trofoblast",
       "titel": "Trofoblastziekten",
+      "afbeelding": "images/Gynaecologie_vierkant.png",
+      "status": "available",
+      "vakgebied": "gynaecologie"
+    },
+    {
+      "id": "trofoblast-en",
+      "titel": "Trofoblastziekten (English)",
       "afbeelding": "images/Gynaecologie_vierkant.png",
       "status": "available",
       "vakgebied": "gynaecologie"

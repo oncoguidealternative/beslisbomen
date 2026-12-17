@@ -1,0 +1,3040 @@
+{
+  "id": "trofoblast-en",
+  "titel": "Clinical pathway gestational trophoblastic disease",
+  "bron": {
+    "richtlijn": "Trofoblastziekten",
+    "organisatie": "NVOG (Nederlandse Vereniging voor Obstetrie en Gynaecologie)",
+    "url": "https://richtlijnendatabase.nl/richtlijn/trofoblastziekten/diagnostiek_bij_trofoblastziekten.html",
+    "opmerking": "Engelstalige versie van het zorgpad trofoblastziekten (Oncoguide: Clinical pathway)."
+  },
+  "overview": {
+    "layout": {
+      "unit": 5,
+      "blockWidth": 40,
+      "blockHeight": 20,
+      "margin": 10
+    },
+    "nodes": [
+      {
+        "type": "title",
+        "label": "Clinical pathway gestational trophoblastic disease",
+        "id": "start",
+        "gridX": 88,
+        "gridY": 0
+      },
+      {
+        "label": "Clinical suspicion of Gestational Trophoblastic Disease",
+        "drill": true,
+        "id": "clinical-suspicion-of-gestational-trophoblastic-disease",
+        "gridX": 88,
+        "gridY": 30
+      },
+      {
+        "label": "Primary treatment (suspicion of) Gestational Trophoblastic Disease",
+        "drill": true,
+        "id": "primary-treatment-suspicion-of-gestational-trophoblastic-disease",
+        "gridX": 88,
+        "gridY": 60
+      },
+      {
+        "label": "Surveillance after treatment of hydatidiform mole",
+        "drill": true,
+        "id": "surveillance-after-treatment-of-hydatidiform-mole",
+        "gridX": 88,
+        "gridY": 90
+      },
+      {
+        "label": "Treatment of PSTT",
+        "drill": true,
+        "id": "treatment-of-pstt",
+        "gridX": 178,
+        "gridY": 90
+      },
+      {
+        "label": "Surveillance after non-molar choriocarcinoma",
+        "drill": true,
+        "id": "surveillance-after-non-molar-choriocarcinoma",
+        "gridX": 32,
+        "gridY": 120
+      },
+      {
+        "label": "Result of hCG follow up after treatment of hydratidiform mole",
+        "drill": true,
+        "id": "result-of-hcg-follow-up-after-treatment-of-hydratidiform-mole",
+        "gridX": 88,
+        "gridY": 120
+      },
+      {
+        "label": "hCG follow up after PSTT",
+        "drill": true,
+        "id": "hcg-follow-up-after-pstt",
+        "gridX": 178,
+        "gridY": 120
+      },
+      {
+        "label": "Result of hCG follow up after non-molar choriocarcinoma",
+        "drill": true,
+        "id": "result-of-hcg-follow-up-after-non-molar-choriocarcinoma",
+        "gridX": 32,
+        "gridY": 150
+      },
+      {
+        "label": "Treatment GTN",
+        "drill": true,
+        "id": "treatment-gtn",
+        "gridX": 88,
+        "gridY": 150
+      },
+      {
+        "label": "Result of hCG follow up after PSTT",
+        "drill": true,
+        "id": "result-of-hcg-follow-up-after-pstt",
+        "gridX": 178,
+        "gridY": 150
+      },
+      {
+        "label": "Evaluation of low-risk GTN after primary treatment",
+        "drill": true,
+        "id": "evaluation-of-low-risk-gtn-after-primary-treatment",
+        "gridX": 88,
+        "gridY": 180
+      },
+      {
+        "label": "Protocol after primary treatment of GTN",
+        "drill": true,
+        "id": "protocol-after-primary-treatment-of-gtn",
+        "gridX": 88,
+        "gridY": 210
+      },
+      {
+        "label": "Protocol after surgery for GTN",
+        "drill": true,
+        "id": "protocol-after-surgery-for-gtn",
+        "gridX": 32,
+        "gridY": 240
+      },
+      {
+        "label": "Result of hCG follow up after surgery",
+        "drill": true,
+        "id": "result-of-hcg-follow-up-after-surgery",
+        "gridX": 32,
+        "gridY": 270
+      },
+      {
+        "label": "Evaluation of use of Dactinomycin monotherapy",
+        "drill": true,
+        "id": "evaluation-of-use-of-dactinomycin-monotherapy",
+        "gridX": 88,
+        "gridY": 270
+      },
+      {
+        "label": "Protocol after methotrexate and dactinomycin monotherapy",
+        "drill": true,
+        "id": "protocol-after-methotrexate-and-dactinomycin-monotherapy",
+        "gridX": 88,
+        "gridY": 300
+      },
+      {
+        "label": "Evaluation after EMA-CO multiagent chemotherapy",
+        "drill": true,
+        "id": "evaluation-after-ema-co-multiagent-chemotherapy",
+        "gridX": 132,
+        "gridY": 330
+      },
+      {
+        "label": "hCG follow up after low-risk GTN",
+        "drill": true,
+        "id": "hcg-follow-up-after-low-risk-gtn",
+        "gridX": 0,
+        "gridY": 360
+      },
+      {
+        "label": "Result of hCG follow up after GTN",
+        "drill": true,
+        "id": "result-of-hcg-follow-up-after-gtn",
+        "gridX": 0,
+        "gridY": 390
+      },
+      {
+        "label": "hCG follow up after high-risk GTN",
+        "drill": true,
+        "id": "hcg-follow-up-after-high-risk-gtn",
+        "gridX": 132,
+        "gridY": 360
+      },
+      {
+        "label": "Result of hCG follow up after GTN",
+        "to": "result-of-hcg-follow-up-after-gtn",
+        "icon": "down",
+        "id": "result-of-hcg-follow-up-after-gtn-2",
+        "gridX": 132,
+        "gridY": 390
+      },
+      {
+        "label": "Protocol after EMA/CO multiagent chemotherapy",
+        "drill": true,
+        "id": "protocol-after-ema-co-multiagent-chemotherapy",
+        "gridX": 178,
+        "gridY": 360
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge-start-clinical-suspicion-of-gestational-trophoblastic-disease",
+        "from": "start",
+        "to": "clinical-suspicion-of-gestational-trophoblastic-disease",
+        "points": [
+          [
+            540,
+            100
+          ],
+          [
+            540,
+            150
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-clinical-suspicion-of-gestational-trophoblastic-disease-primary-treatment-suspicion-of-gestational-trophoblastic-disease",
+        "from": "clinical-suspicion-of-gestational-trophoblastic-disease",
+        "to": "primary-treatment-suspicion-of-gestational-trophoblastic-disease",
+        "points": [
+          [
+            540,
+            250
+          ],
+          [
+            540,
+            300
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-primary-treatment-suspicion-of-gestational-trophoblastic-disease-surveillance-after-treatment-of-hydatidiform-mole",
+        "from": "primary-treatment-suspicion-of-gestational-trophoblastic-disease",
+        "to": "surveillance-after-treatment-of-hydatidiform-mole",
+        "points": [
+          [
+            540,
+            400
+          ],
+          [
+            540,
+            450
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-primary-treatment-suspicion-of-gestational-trophoblastic-disease-surveillance-after-non-molar-choriocarcinoma",
+        "from": "primary-treatment-suspicion-of-gestational-trophoblastic-disease",
+        "to": "surveillance-after-non-molar-choriocarcinoma",
+        "points": [
+          [
+            540,
+            400
+          ],
+          [
+            540,
+            425
+          ],
+          [
+            260,
+            425
+          ],
+          [
+            260,
+            600
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-primary-treatment-suspicion-of-gestational-trophoblastic-disease-treatment-of-pstt",
+        "from": "primary-treatment-suspicion-of-gestational-trophoblastic-disease",
+        "to": "treatment-of-pstt",
+        "points": [
+          [
+            540,
+            400
+          ],
+          [
+            540,
+            425
+          ],
+          [
+            990,
+            425
+          ],
+          [
+            990,
+            450
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-surveillance-after-treatment-of-hydatidiform-mole-result-of-hcg-follow-up-after-treatment-of-hydratidiform-mole",
+        "from": "surveillance-after-treatment-of-hydatidiform-mole",
+        "to": "result-of-hcg-follow-up-after-treatment-of-hydratidiform-mole",
+        "points": [
+          [
+            540,
+            550
+          ],
+          [
+            540,
+            600
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-surveillance-after-non-molar-choriocarcinoma-result-of-hcg-follow-up-after-non-molar-choriocarcinoma",
+        "from": "surveillance-after-non-molar-choriocarcinoma",
+        "to": "result-of-hcg-follow-up-after-non-molar-choriocarcinoma",
+        "points": [
+          [
+            260,
+            700
+          ],
+          [
+            260,
+            750
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-treatment-of-pstt-hcg-follow-up-after-pstt",
+        "from": "treatment-of-pstt",
+        "to": "hcg-follow-up-after-pstt",
+        "points": [
+          [
+            990,
+            550
+          ],
+          [
+            990,
+            600
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-hcg-follow-up-after-pstt-result-of-hcg-follow-up-after-pstt",
+        "from": "hcg-follow-up-after-pstt",
+        "to": "result-of-hcg-follow-up-after-pstt",
+        "points": [
+          [
+            990,
+            700
+          ],
+          [
+            990,
+            750
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-result-of-hcg-follow-up-after-treatment-of-hydratidiform-mole-treatment-gtn",
+        "from": "result-of-hcg-follow-up-after-treatment-of-hydratidiform-mole",
+        "to": "treatment-gtn",
+        "points": [
+          [
+            540,
+            700
+          ],
+          [
+            540,
+            750
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-result-of-hcg-follow-up-after-non-molar-choriocarcinoma-treatment-gtn",
+        "from": "result-of-hcg-follow-up-after-non-molar-choriocarcinoma",
+        "to": "treatment-gtn",
+        "points": [
+          [
+            360,
+            800
+          ],
+          [
+            440,
+            800
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-treatment-gtn-evaluation-of-low-risk-gtn-after-primary-treatment",
+        "from": "treatment-gtn",
+        "to": "evaluation-of-low-risk-gtn-after-primary-treatment",
+        "points": [
+          [
+            540,
+            850
+          ],
+          [
+            540,
+            900
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-treatment-gtn-evaluation-after-ema-co-multiagent-chemotherapy",
+        "from": "treatment-gtn",
+        "to": "evaluation-after-ema-co-multiagent-chemotherapy",
+        "points": [
+          [
+            640,
+            800
+          ],
+          [
+            760,
+            800
+          ],
+          [
+            760,
+            1650
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-evaluation-of-low-risk-gtn-after-primary-treatment-protocol-after-primary-treatment-of-gtn",
+        "from": "evaluation-of-low-risk-gtn-after-primary-treatment",
+        "to": "protocol-after-primary-treatment-of-gtn",
+        "points": [
+          [
+            540,
+            1000
+          ],
+          [
+            540,
+            1050
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-evaluation-of-low-risk-gtn-after-primary-treatment-hcg-follow-up-after-low-risk-gtn",
+        "from": "evaluation-of-low-risk-gtn-after-primary-treatment",
+        "to": "hcg-follow-up-after-low-risk-gtn",
+        "points": [
+          [
+            440,
+            950
+          ],
+          [
+            100,
+            950
+          ],
+          [
+            100,
+            1800
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-protocol-after-primary-treatment-of-gtn-protocol-after-surgery-for-gtn",
+        "from": "protocol-after-primary-treatment-of-gtn",
+        "to": "protocol-after-surgery-for-gtn",
+        "points": [
+          [
+            540,
+            1150
+          ],
+          [
+            540,
+            1175
+          ],
+          [
+            260,
+            1175
+          ],
+          [
+            260,
+            1200
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-protocol-after-surgery-for-gtn-result-of-hcg-follow-up-after-surgery",
+        "from": "protocol-after-surgery-for-gtn",
+        "to": "result-of-hcg-follow-up-after-surgery",
+        "points": [
+          [
+            260,
+            1300
+          ],
+          [
+            260,
+            1350
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-protocol-after-primary-treatment-of-gtn-evaluation-of-use-of-dactinomycin-monotherapy",
+        "from": "protocol-after-primary-treatment-of-gtn",
+        "to": "evaluation-of-use-of-dactinomycin-monotherapy",
+        "points": [
+          [
+            540,
+            1150
+          ],
+          [
+            540,
+            1350
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-protocol-after-primary-treatment-of-gtn-evaluation-after-ema-co-multiagent-chemotherapy",
+        "from": "protocol-after-primary-treatment-of-gtn",
+        "to": "evaluation-after-ema-co-multiagent-chemotherapy",
+        "points": [
+          [
+            640,
+            1100
+          ],
+          [
+            760,
+            1100
+          ]
+        ]
+      },
+      {
+        "id": "edge-evaluation-of-use-of-dactinomycin-monotherapy-protocol-after-methotrexate-and-dactinomycin-monotherapy",
+        "from": "evaluation-of-use-of-dactinomycin-monotherapy",
+        "to": "protocol-after-methotrexate-and-dactinomycin-monotherapy",
+        "points": [
+          [
+            540,
+            1450
+          ],
+          [
+            540,
+            1500
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-protocol-after-methotrexate-and-dactinomycin-monotherapy-evaluation-after-ema-co-multiagent-chemotherapy",
+        "from": "protocol-after-methotrexate-and-dactinomycin-monotherapy",
+        "to": "evaluation-after-ema-co-multiagent-chemotherapy",
+        "points": [
+          [
+            540,
+            1600
+          ],
+          [
+            540,
+            1625
+          ],
+          [
+            760,
+            1625
+          ],
+          [
+            760,
+            1650
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-evaluation-after-ema-co-multiagent-chemotherapy-hcg-follow-up-after-high-risk-gtn",
+        "from": "evaluation-after-ema-co-multiagent-chemotherapy",
+        "to": "hcg-follow-up-after-high-risk-gtn",
+        "points": [
+          [
+            760,
+            1750
+          ],
+          [
+            760,
+            1800
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-evaluation-after-ema-co-multiagent-chemotherapy-protocol-after-ema-co-multiagent-chemotherapy",
+        "from": "evaluation-after-ema-co-multiagent-chemotherapy",
+        "to": "protocol-after-ema-co-multiagent-chemotherapy",
+        "points": [
+          [
+            760,
+            1750
+          ],
+          [
+            760,
+            1775
+          ],
+          [
+            990,
+            1775
+          ],
+          [
+            990,
+            1800
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-evaluation-of-use-of-dactinomycin-monotherapy-hcg-follow-up-after-low-risk-gtn",
+        "from": "evaluation-of-use-of-dactinomycin-monotherapy",
+        "to": "hcg-follow-up-after-low-risk-gtn",
+        "points": [
+          [
+            540,
+            1450
+          ],
+          [
+            540,
+            1475
+          ],
+          [
+            100,
+            1475
+          ],
+          [
+            100,
+            1800
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-hcg-follow-up-after-low-risk-gtn-result-of-hcg-follow-up-after-gtn",
+        "from": "hcg-follow-up-after-low-risk-gtn",
+        "to": "result-of-hcg-follow-up-after-gtn",
+        "points": [
+          [
+            100,
+            1900
+          ],
+          [
+            100,
+            1950
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-hcg-follow-up-after-high-risk-gtn-result-of-hcg-follow-up-after-gtn-2",
+        "from": "hcg-follow-up-after-high-risk-gtn",
+        "to": "result-of-hcg-follow-up-after-gtn-2",
+        "points": [
+          [
+            760,
+            1900
+          ],
+          [
+            760,
+            1950
+          ]
+        ],
+        "arrow": true
+      }
+    ]
+  },
+  "trees": {
+    "result-of-hcg-follow-up-after-surgery": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "recommendation",
+          "text": "Consider surgery depending on localisation and amount of metastases\nOR\nEMA/CO\nOR\nEMA/EP\nOR\nTE/TP",
+          "height": 36,
+          "id": "aanbeveling-consider-surgery-depending-on-localisation",
+          "gridX": 45,
+          "gridY": 100
+        },
+        {
+          "type": "dataItem",
+          "label": "hCG trend",
+          "id": "hcg-trend",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "increase",
+              "label": "Increase",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "plateau",
+              "label": "Plateau",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "decrease",
+              "label": "Decrease",
+              "edge": "edge-hcg-trend-decrease"
+            }
+          ]
+        },
+        {
+          "type": "title",
+          "label": "Result of hCG follow up after surgery",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Normalisation of hCG",
+          "id": "normalisation-of-hcg",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "yes",
+              "label": "Yes",
+              "edge": "edge-normalisation-of-hcg-yes"
+            },
+            {
+              "value": "no",
+              "label": "No",
+              "edge": "edge-normalisation-of-hcg-no"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "hCG follow up\n{i} monthly, for 18 months",
+          "height": 20,
+          "id": "aanbeveling-hcg-follow-up",
+          "gridX": 0,
+          "gridY": 100
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-hcg-trend-decrease",
+          "from": "hcg-trend",
+          "to": "normalisation-of-hcg",
+          "label": "Decrease",
+          "value": "decrease",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-hcg-trend",
+          "from": "titel",
+          "to": "hcg-trend",
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-yes",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-hcg-follow-up",
+          "label": "Yes",
+          "value": "yes",
+          "arrow": true
+        },
+        {
+          "id": "edge-hcg-trend-plateau",
+          "from": "hcg-trend",
+          "to": "aanbeveling-consider-surgery-depending-on-localisation",
+          "label": "Plateau, Increase",
+          "value": [
+            "plateau",
+            "increase"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-no",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-consider-surgery-depending-on-localisation",
+          "label": "No",
+          "value": "no",
+          "arrow": true
+        }
+      ]
+    },
+    "treatment-of-pstt": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Treatment of PSTT",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "FIGO stage",
+          "id": "figo-stage",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "4",
+              "label": "4",
+              "edge": "edge-figo-stage-2"
+            },
+            {
+              "value": "3",
+              "label": "3",
+              "edge": "edge-figo-stage-2"
+            },
+            {
+              "value": "2",
+              "label": "2",
+              "edge": "edge-figo-stage-2"
+            },
+            {
+              "value": "1",
+              "label": "1",
+              "edge": "edge-figo-stage-1"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Hysterectomy after consultation with oncologic centre",
+          "height": 20,
+          "id": "aanbeveling-hysterectomy-after-consultation-with",
+          "gridX": 0,
+          "gridY": 65
+        },
+        {
+          "type": "recommendation",
+          "text": "Referral to oncologic centre",
+          "height": 20,
+          "id": "aanbeveling-referral-to-oncologic-centre",
+          "gridX": 45,
+          "gridY": 65
+        },
+        {
+          "type": "reference",
+          "label": "hCG follow up after PSTT",
+          "to": "hcg-follow-up-after-pstt",
+          "id": "verwijzing-hcg-follow-up-after-pstt",
+          "gridX": 0,
+          "gridY": 95
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-figo-stage",
+          "from": "titel",
+          "to": "figo-stage",
+          "arrow": true
+        },
+        {
+          "id": "edge-figo-stage-2",
+          "from": "figo-stage",
+          "to": "aanbeveling-referral-to-oncologic-centre",
+          "label": "2,3,4",
+          "value": [
+            "4",
+            "3",
+            "2"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-figo-stage-1",
+          "from": "figo-stage",
+          "to": "aanbeveling-hysterectomy-after-consultation-with",
+          "label": "1",
+          "value": "1",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-hysterectomy-after-consultation-with-verwijzing-hcg-follow-up-after-pstt",
+          "from": "aanbeveling-hysterectomy-after-consultation-with",
+          "to": "verwijzing-hcg-follow-up-after-pstt",
+          "arrow": true
+        }
+      ]
+    },
+    "hcg-follow-up-after-pstt": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "hCG follow up after PSTT",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Discuss in MDT\nAND\nMeasurement of hCG\n{i} weekly",
+          "height": 23,
+          "id": "aanbeveling-discuss-in-mdt",
+          "gridX": 0,
+          "gridY": 30
+        },
+        {
+          "type": "reference",
+          "label": "Result of hCG follow up after PSTT",
+          "to": "result-of-hcg-follow-up-after-pstt",
+          "id": "verwijzing-result-of-hcg-follow-up-after-pstt",
+          "gridX": 0,
+          "gridY": 63
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-aanbeveling-discuss-in-mdt",
+          "from": "titel",
+          "to": "aanbeveling-discuss-in-mdt",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-discuss-in-mdt-verwijzing-result-of-hcg-follow-up-after-pstt",
+          "from": "aanbeveling-discuss-in-mdt",
+          "to": "verwijzing-result-of-hcg-follow-up-after-pstt",
+          "arrow": true
+        }
+      ]
+    },
+    "result-of-hcg-follow-up-after-pstt": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Result of hCG follow up after PSTT",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "hCG trend",
+          "id": "hcg-trend",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "increase",
+              "label": "Increase",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "plateau",
+              "label": "Plateau",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "decrease",
+              "label": "Decrease",
+              "edge": "edge-hcg-trend-decrease"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Normalisation of hCG",
+          "id": "normalisation-of-hcg",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "yes",
+              "label": "Yes",
+              "edge": "edge-normalisation-of-hcg-yes"
+            },
+            {
+              "value": "no",
+              "label": "No",
+              "edge": "edge-normalisation-of-hcg-no"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Discuss length of follow up with oncologic centre",
+          "height": 20,
+          "id": "aanbeveling-discuss-length-of-follow-up-with-oncologic",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Referral to oncologic centre",
+          "height": 20,
+          "id": "aanbeveling-referral-to-oncologic-centre",
+          "gridX": 45,
+          "gridY": 100
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-hcg-trend-decrease",
+          "from": "hcg-trend",
+          "to": "normalisation-of-hcg",
+          "label": "Decrease",
+          "value": "decrease",
+          "arrow": true
+        },
+        {
+          "id": "edge-hcg-trend-plateau",
+          "from": "hcg-trend",
+          "to": "aanbeveling-referral-to-oncologic-centre",
+          "label": "Plateau, Increase",
+          "value": [
+            "increase",
+            "plateau"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-hcg-trend",
+          "from": "titel",
+          "to": "hcg-trend",
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-yes",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-discuss-length-of-follow-up-with-oncologic",
+          "label": "Yes",
+          "value": "yes",
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-no",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-referral-to-oncologic-centre",
+          "label": "No",
+          "value": "no",
+          "arrow": true
+        }
+      ]
+    },
+    "result-of-hcg-follow-up-after-gtn": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Result of hCG follow up after GTN",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "Consolidation of hCG",
+          "id": "consolidation-of-hcg",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "different",
+              "label": "Different",
+              "edge": "edge-consolidation-of-hcg-different"
+            },
+            {
+              "value": "constant-normal",
+              "label": "Constant normal",
+              "edge": "edge-consolidation-of-hcg-constant-normal"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Risk type",
+          "id": "risk-type",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "high-risk",
+              "label": "High-risk",
+              "edge": "edge-risk-type-high-risk"
+            },
+            {
+              "value": "low-risk",
+              "label": "Low-risk",
+              "edge": "edge-risk-type-low-risk"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "End of follow up after 1 year and pregnancy allowed",
+          "height": 20,
+          "id": "aanbeveling-end-of-follow-up-after-1-year-and-pregnancy",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "End of follow up after 18 months",
+          "height": 20,
+          "id": "aanbeveling-end-of-follow-up-after-18-months",
+          "gridX": 45,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Diagnostics and treatment of GTN according to MTB of oncologic centre;\nReferral to oncologic center to discuss treatment options including surgery, TE/TP or EMA/EP",
+          "height": 29,
+          "id": "aanbeveling-diagnostics-and-treatment-of-gtn-according",
+          "gridX": 90,
+          "gridY": 100
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-consolidation-of-hcg",
+          "from": "titel",
+          "to": "consolidation-of-hcg",
+          "arrow": true
+        },
+        {
+          "id": "edge-consolidation-of-hcg-constant-normal",
+          "from": "consolidation-of-hcg",
+          "to": "risk-type",
+          "label": "Constant normal",
+          "value": "constant-normal",
+          "arrow": true
+        },
+        {
+          "id": "edge-risk-type-low-risk",
+          "from": "risk-type",
+          "to": "aanbeveling-end-of-follow-up-after-1-year-and-pregnancy",
+          "label": "Low-risk",
+          "value": "low-risk",
+          "arrow": true
+        },
+        {
+          "id": "edge-risk-type-high-risk",
+          "from": "risk-type",
+          "to": "aanbeveling-end-of-follow-up-after-18-months",
+          "label": "High-risk",
+          "value": "high-risk",
+          "arrow": true
+        },
+        {
+          "id": "edge-consolidation-of-hcg-different",
+          "from": "consolidation-of-hcg",
+          "to": "aanbeveling-diagnostics-and-treatment-of-gtn-according",
+          "label": "Different",
+          "value": "different",
+          "arrow": true
+        }
+      ]
+    },
+    "protocol-after-ema-co-multiagent-chemotherapy": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Protocol after EMA/CO multiagent chemotherapy",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Surgery\nOR\nEMA/CP\nOR\nTE/TP",
+          "height": 23,
+          "id": "aanbeveling-surgery",
+          "gridX": 0,
+          "gridY": 30
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-aanbeveling-surgery",
+          "from": "titel",
+          "to": "aanbeveling-surgery",
+          "arrow": true
+        }
+      ]
+    },
+    "evaluation-after-ema-co-multiagent-chemotherapy": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Evaluation after EMA-CO multiagent chemotherapy",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "hCG trend",
+          "id": "hcg-trend",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "increase",
+              "label": "Increase",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "plateau",
+              "label": "Plateau",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "decrease",
+              "label": "Decrease",
+              "edge": "edge-hcg-trend-decrease"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Normalisation of hCG",
+          "id": "normalisation-of-hcg",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "yes",
+              "label": "Yes",
+              "edge": "edge-normalisation-of-hcg-yes"
+            },
+            {
+              "value": "no",
+              "label": "No",
+              "edge": "edge-normalisation-of-hcg-no"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "2-3 Consolidation courses",
+          "height": 20,
+          "id": "aanbeveling-2-3-consolidation-courses",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Consider transvaginal ultrasound of uterus\nAND\nConsider CT Chest/Abdomen\nAND\nConsider MRI Cerebrum\n{i} on indication",
+          "height": 36,
+          "id": "aanbeveling-consider-transvaginal-ultrasound-of-uterus",
+          "gridX": 45,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "hCG follow up after high-risk GTN",
+          "to": "hcg-follow-up-after-high-risk-gtn",
+          "id": "verwijzing-hcg-follow-up-after-high-risk-gtn",
+          "gridX": 0,
+          "gridY": 146
+        },
+        {
+          "type": "reference",
+          "label": "Protocol after EMA/CO multiagent chemotherapy",
+          "to": "protocol-after-ema-co-multiagent-chemotherapy",
+          "id": "verwijzing-protocol-after-ema-co-multiagent-chemotherapy",
+          "gridX": 45,
+          "gridY": 146
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-hcg-trend",
+          "from": "titel",
+          "to": "hcg-trend",
+          "arrow": true
+        },
+        {
+          "id": "edge-hcg-trend-decrease",
+          "from": "hcg-trend",
+          "to": "normalisation-of-hcg",
+          "label": "Decrease",
+          "value": "decrease",
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-yes",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-2-3-consolidation-courses",
+          "label": "Yes",
+          "value": "yes",
+          "arrow": true
+        },
+        {
+          "id": "edge-hcg-trend-plateau",
+          "from": "hcg-trend",
+          "to": "aanbeveling-consider-transvaginal-ultrasound-of-uterus",
+          "label": "Plateau, Increase",
+          "value": [
+            "increase",
+            "plateau"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-2-3-consolidation-courses-verwijzing-hcg-follow-up-after-high-risk-gtn",
+          "from": "aanbeveling-2-3-consolidation-courses",
+          "to": "verwijzing-hcg-follow-up-after-high-risk-gtn",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-consider-transvaginal-ultrasound-of-uterus-verwijzing-protocol-after-ema-co-multiagent-chemotherapy",
+          "from": "aanbeveling-consider-transvaginal-ultrasound-of-uterus",
+          "to": "verwijzing-protocol-after-ema-co-multiagent-chemotherapy",
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-no",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-consider-transvaginal-ultrasound-of-uterus",
+          "label": "No",
+          "value": "no",
+          "arrow": true
+        }
+      ]
+    },
+    "hcg-follow-up-after-high-risk-gtn": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "hCG follow up after high-risk GTN",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Measurement of hCG\n{i} monthly",
+          "height": 20,
+          "id": "aanbeveling-measurement-of-hcg",
+          "gridX": 0,
+          "gridY": 30
+        },
+        {
+          "type": "reference",
+          "label": "Result of hCG follow up after GTN",
+          "to": "result-of-hcg-follow-up-after-gtn",
+          "id": "verwijzing-result-of-hcg-follow-up-after-gtn",
+          "gridX": 0,
+          "gridY": 60
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-aanbeveling-measurement-of-hcg",
+          "from": "titel",
+          "to": "aanbeveling-measurement-of-hcg",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-measurement-of-hcg-verwijzing-result-of-hcg-follow-up-after-gtn",
+          "from": "aanbeveling-measurement-of-hcg",
+          "to": "verwijzing-result-of-hcg-follow-up-after-gtn",
+          "arrow": true
+        }
+      ]
+    },
+    "hcg-follow-up-after-low-risk-gtn": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "hCG follow up after low-risk GTN",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Measurement of hCG\n{i} weekly",
+          "height": 20,
+          "id": "aanbeveling-measurement-of-hcg",
+          "gridX": 0,
+          "gridY": 30
+        },
+        {
+          "type": "reference",
+          "label": "Result of hCG follow up after GTN",
+          "to": "result-of-hcg-follow-up-after-gtn",
+          "id": "verwijzing-result-of-hcg-follow-up-after-gtn",
+          "gridX": 0,
+          "gridY": 60
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-aanbeveling-measurement-of-hcg",
+          "from": "titel",
+          "to": "aanbeveling-measurement-of-hcg",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-measurement-of-hcg-verwijzing-result-of-hcg-follow-up-after-gtn",
+          "from": "aanbeveling-measurement-of-hcg",
+          "to": "verwijzing-result-of-hcg-follow-up-after-gtn",
+          "arrow": true
+        }
+      ]
+    },
+    "protocol-after-methotrexate-and-dactinomycin-monotherapy": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Protocol after methotrexate and dactinomycin monotherapy",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "EMA/CO",
+          "height": 20,
+          "id": "aanbeveling-ema-co",
+          "gridX": 0,
+          "gridY": 30
+        },
+        {
+          "type": "reference",
+          "label": "Evaluation after EMA-CO multiagent chemotherapy",
+          "to": "evaluation-after-ema-co-multiagent-chemotherapy",
+          "id": "verwijzing-evaluation-after-ema-co-multiagent-chemotherapy",
+          "gridX": 0,
+          "gridY": 60
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-aanbeveling-ema-co-verwijzing-evaluation-after-ema-co-multiagent-chemotherapy",
+          "from": "aanbeveling-ema-co",
+          "to": "verwijzing-evaluation-after-ema-co-multiagent-chemotherapy",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-aanbeveling-ema-co",
+          "from": "titel",
+          "to": "aanbeveling-ema-co",
+          "arrow": true
+        }
+      ]
+    },
+    "evaluation-of-use-of-dactinomycin-monotherapy": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Evaluation of use of Dactinomycin monotherapy",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "hCG trend",
+          "id": "hcg-trend",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "increase",
+              "label": "Increase",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "plateau",
+              "label": "Plateau",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "decrease",
+              "label": "Decrease",
+              "edge": "edge-hcg-trend-decrease"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Normalisation of hCG",
+          "id": "normalisation-of-hcg",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "yes",
+              "label": "Yes",
+              "edge": "edge-normalisation-of-hcg-yes"
+            },
+            {
+              "value": "no",
+              "label": "No",
+              "edge": "edge-normalisation-of-hcg-no"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "2 Consolidation courses",
+          "height": 20,
+          "id": "aanbeveling-2-consolidation-courses",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Consider transvaginal ultrasound of uterus\nAND\nConsider CT Chest/Abdomen\nAND\nConsider MRI Cerebrum\n{i} on indication",
+          "height": 36,
+          "id": "aanbeveling-consider-transvaginal-ultrasound-of-uterus",
+          "gridX": 45,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "hCG follow up after low-risk GTN",
+          "to": "hcg-follow-up-after-low-risk-gtn",
+          "id": "verwijzing-hcg-follow-up-after-low-risk-gtn",
+          "gridX": 0,
+          "gridY": 146
+        },
+        {
+          "type": "reference",
+          "label": "Protocol after methotrexate and dactinomycin monotherapy",
+          "to": "protocol-after-methotrexate-and-dactinomycin-monotherapy",
+          "id": "verwijzing-protocol-after-methotrexate-and-dactinomycin-monotherapy",
+          "gridX": 45,
+          "gridY": 146
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-hcg-trend",
+          "from": "titel",
+          "to": "hcg-trend",
+          "arrow": true
+        },
+        {
+          "id": "edge-hcg-trend-decrease",
+          "from": "hcg-trend",
+          "to": "normalisation-of-hcg",
+          "label": "Decrease",
+          "value": "decrease",
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-yes",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-2-consolidation-courses",
+          "label": "Yes",
+          "value": "yes",
+          "arrow": true
+        },
+        {
+          "id": "edge-hcg-trend-plateau",
+          "from": "hcg-trend",
+          "to": "aanbeveling-consider-transvaginal-ultrasound-of-uterus",
+          "label": "Plateau, Increase",
+          "value": [
+            "increase",
+            "plateau"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-no",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-consider-transvaginal-ultrasound-of-uterus",
+          "label": "No",
+          "value": "no",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-consider-transvaginal-ultrasound-of-uterus-verwijzing-protocol-after-methotrexate-and-dactinomycin-monotherapy",
+          "from": "aanbeveling-consider-transvaginal-ultrasound-of-uterus",
+          "to": "verwijzing-protocol-after-methotrexate-and-dactinomycin-monotherapy",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-2-consolidation-courses-verwijzing-hcg-follow-up-after-low-risk-gtn",
+          "from": "aanbeveling-2-consolidation-courses",
+          "to": "verwijzing-hcg-follow-up-after-low-risk-gtn",
+          "arrow": true
+        }
+      ]
+    },
+    "result-of-hcg-follow-up-after-non-molar-choriocarcinoma": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Result of hCG follow up after non-molar choriocarcinoma",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "hCG trend",
+          "id": "hcg-trend",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "increase",
+              "label": "Increase",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "plateau",
+              "label": "Plateau",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "decrease",
+              "label": "Decrease",
+              "edge": "edge-hcg-trend-decrease"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Normalisation of hCG",
+          "id": "normalisation-of-hcg",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "yes",
+              "label": "Yes",
+              "edge": "edge-normalisation-of-hcg-yes"
+            },
+            {
+              "value": "no",
+              "label": "No",
+              "edge": "edge-normalisation-of-hcg-no"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "hCG follow up\n{i} monthly, for 18 months",
+          "height": 20,
+          "id": "aanbeveling-hcg-follow-up",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "CT Chest/Abdomen",
+          "height": 20,
+          "id": "aanbeveling-ct-chest-abdomen",
+          "gridX": 45,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "Treatment GTN",
+          "to": "treatment-gtn",
+          "id": "verwijzing-treatment-gtn",
+          "gridX": 45,
+          "gridY": 130
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-hcg-trend",
+          "from": "titel",
+          "to": "hcg-trend",
+          "arrow": true
+        },
+        {
+          "id": "edge-hcg-trend-decrease",
+          "from": "hcg-trend",
+          "to": "normalisation-of-hcg",
+          "label": "Decrease",
+          "value": "decrease",
+          "arrow": true
+        },
+        {
+          "id": "edge-hcg-trend-plateau",
+          "from": "hcg-trend",
+          "to": "aanbeveling-ct-chest-abdomen",
+          "label": "Plateau, Increase",
+          "value": [
+            "increase",
+            "plateau"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-no",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-ct-chest-abdomen",
+          "label": "No",
+          "value": "no",
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-yes",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-hcg-follow-up",
+          "label": "Yes",
+          "value": "yes",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-ct-chest-abdomen-verwijzing-treatment-gtn",
+          "from": "aanbeveling-ct-chest-abdomen",
+          "to": "verwijzing-treatment-gtn",
+          "arrow": true
+        }
+      ]
+    },
+    "treatment-gtn": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "reference",
+          "label": "Evaluation after EMA-CO multiagent chemotherapy",
+          "to": "evaluation-after-ema-co-multiagent-chemotherapy",
+          "id": "verwijzing-evaluation-after-ema-co-multiagent-chemotherapy",
+          "gridX": 50,
+          "gridY": 216
+        },
+        {
+          "type": "dataItem",
+          "label": "Metastases",
+          "id": "metastases",
+          "gridX": 100,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "yes",
+              "label": "Yes",
+              "edge": "edge-metastases-yes"
+            },
+            {
+              "value": "no",
+              "label": "No",
+              "edge": "edge-metastases-no"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Referral to oncologic centre\nAND\nEMA/CO\nAND\nMonitoring hCG\n{i} before each course",
+          "height": 32,
+          "id": "aanbeveling-referral-to-oncologic-centre",
+          "gridX": 50,
+          "gridY": 135
+        },
+        {
+          "type": "reference",
+          "label": "Evaluation after EMA-CO multiagent chemotherapy",
+          "to": "evaluation-after-ema-co-multiagent-chemotherapy",
+          "id": "verwijzing-evaluation-after-ema-co-multiagent-chemotherapy-2",
+          "gridX": 100,
+          "gridY": 216
+        },
+        {
+          "type": "recommendation",
+          "text": "Referral to oncologic centre\nAND\nConsider induction chemotherapy(EP) FOLLOWED BY EMA/CO\nAND\nhCG monitoring\n{i} before each course",
+          "height": 39,
+          "id": "aanbeveling-referral-to-oncologic-centre-2",
+          "gridX": 100,
+          "gridY": 135
+        },
+        {
+          "type": "title",
+          "label": "Treatment GTN",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Chemotherapy Methotrexate biweekly courses alternating oral Folinic acid 0.1 mg/kg, day 2,4,6,8\nAND\nhCG follow up\n{i} before each course, evaluate liver function and kidney function\nOR\nSecond curretage\nAND\nWeekly hCG monitoring\nOR\nHysterectomy (>40, no childwish)\nAND\nWeekly hCG monitoring",
+          "height": 71,
+          "id": "aanbeveling-chemotherapy-methotrexate-biweekly-courses",
+          "gridX": 0,
+          "gridY": 135
+        },
+        {
+          "type": "reference",
+          "label": "Evaluation of low-risk GTN after primary treatment",
+          "to": "evaluation-of-low-risk-gtn-after-primary-treatment",
+          "id": "verwijzing-evaluation-of-low-risk-gtn-after-primary-treatment",
+          "gridX": 0,
+          "gridY": 216
+        },
+        {
+          "type": "dataItem",
+          "label": "Sites of metastases",
+          "id": "sites-of-metastases",
+          "gridX": 100,
+          "gridY": 100,
+          "interactive": true,
+          "options": [
+            {
+              "value": "brain",
+              "label": "Brain",
+              "edge": "edge-sites-of-metastases-brain"
+            },
+            {
+              "value": "liver",
+              "label": "Liver",
+              "edge": "edge-sites-of-metastases-brain"
+            },
+            {
+              "value": "gastro-intestinal-tract",
+              "label": "Gastro-intestinal tract",
+              "edge": "edge-sites-of-metastases-aanbeveling-referral-to-oncologic-centre"
+            },
+            {
+              "value": "kidney",
+              "label": "Kidney",
+              "edge": "edge-sites-of-metastases-aanbeveling-referral-to-oncologic-centre"
+            },
+            {
+              "value": "spleen",
+              "label": "Spleen",
+              "edge": "edge-sites-of-metastases-aanbeveling-referral-to-oncologic-centre"
+            },
+            {
+              "value": "lung",
+              "label": "Lung",
+              "edge": "edge-sites-of-metastases-aanbeveling-referral-to-oncologic-centre"
+            },
+            {
+              "value": "other-metastases",
+              "label": "Other metastases",
+              "edge": "edge-sites-of-metastases-aanbeveling-referral-to-oncologic-centre"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "FIGO2000",
+          "id": "figo2000",
+          "gridX": 0,
+          "gridY": 30,
+          "measure": {
+            "unit": "aantal",
+            "integer": true
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "low-risk-lte-6",
+              "label": "Low-risk (<=6)",
+              "gt": 0,
+              "lte": 6,
+              "edge": "edge-figo2000-low-risk-lte-6"
+            },
+            {
+              "value": "high-risk-gte-7",
+              "label": "High-risk (>=7)",
+              "gte": 7,
+              "lt": 25,
+              "edge": "edge-figo2000-high-risk-gte-7"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-aanbeveling-chemotherapy-methotrexate-biweekly-courses-verwijzing-evaluation-of-low-risk-gtn-after-primary-treatment",
+          "from": "aanbeveling-chemotherapy-methotrexate-biweekly-courses",
+          "to": "verwijzing-evaluation-of-low-risk-gtn-after-primary-treatment",
+          "arrow": true
+        },
+        {
+          "id": "edge-metastases-no",
+          "from": "metastases",
+          "to": "aanbeveling-referral-to-oncologic-centre",
+          "label": "No",
+          "value": "no",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-referral-to-oncologic-centre-verwijzing-evaluation-after-ema-co-multiagent-chemotherapy",
+          "from": "aanbeveling-referral-to-oncologic-centre",
+          "to": "verwijzing-evaluation-after-ema-co-multiagent-chemotherapy",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-referral-to-oncologic-centre-2-verwijzing-evaluation-after-ema-co-multiagent-chemotherapy-2",
+          "from": "aanbeveling-referral-to-oncologic-centre-2",
+          "to": "verwijzing-evaluation-after-ema-co-multiagent-chemotherapy-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-metastases-yes",
+          "from": "metastases",
+          "to": "sites-of-metastases",
+          "label": "Yes",
+          "value": "yes",
+          "arrow": true
+        },
+        {
+          "id": "edge-sites-of-metastases-brain",
+          "from": "sites-of-metastases",
+          "to": "aanbeveling-referral-to-oncologic-centre-2",
+          "label": "Brain, Liver",
+          "value": [
+            "brain",
+            "liver"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-sites-of-metastases-aanbeveling-referral-to-oncologic-centre",
+          "from": "sites-of-metastases",
+          "to": "aanbeveling-referral-to-oncologic-centre",
+          "label": "Gastro-intestinal tract, Kidney, Spleen, Lung, Other",
+          "value": [
+            "gastro-intestinal-tract",
+            "kidney",
+            "spleen",
+            "lung",
+            "other-metastases"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-figo2000",
+          "from": "titel",
+          "to": "figo2000",
+          "arrow": true
+        },
+        {
+          "id": "edge-figo2000-high-risk-gte-7",
+          "from": "figo2000",
+          "to": "metastases",
+          "label": "High-risk (>=7)",
+          "value": "high-risk-gte-7",
+          "arrow": true
+        },
+        {
+          "id": "edge-figo2000-low-risk-lte-6",
+          "from": "figo2000",
+          "to": "aanbeveling-chemotherapy-methotrexate-biweekly-courses",
+          "label": "Low-risk (<=6)",
+          "value": "low-risk-lte-6",
+          "arrow": true
+        }
+      ]
+    },
+    "evaluation-of-low-risk-gtn-after-primary-treatment": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Evaluation of low-risk GTN after primary treatment",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "hCG trend",
+          "id": "hcg-trend",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "increase",
+              "label": "Increase",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "plateau",
+              "label": "Plateau",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "decrease",
+              "label": "Decrease",
+              "edge": "edge-hcg-trend-decrease"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Normalisation of hCG",
+          "id": "normalisation-of-hcg",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "yes",
+              "label": "Yes",
+              "edge": "edge-normalisation-of-hcg-yes"
+            },
+            {
+              "value": "no",
+              "label": "No",
+              "edge": "edge-normalisation-of-hcg-no"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "2 Consolidation courses",
+          "height": 20,
+          "id": "aanbeveling-2-consolidation-courses",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Referral to oncologic centre\nAND\nTransvaginal ultrasound of uterus\nAND\nCT Chest/Abdomen\nAND\nMRI Cerebrum\n{i} on indication",
+          "height": 42,
+          "id": "aanbeveling-referral-to-oncologic-centre",
+          "gridX": 45,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "hCG follow up after low-risk GTN",
+          "to": "hcg-follow-up-after-low-risk-gtn",
+          "id": "verwijzing-hcg-follow-up-after-low-risk-gtn",
+          "gridX": 0,
+          "gridY": 152
+        },
+        {
+          "type": "reference",
+          "label": "Protocol after primary treatment of GTN",
+          "to": "protocol-after-primary-treatment-of-gtn",
+          "id": "verwijzing-protocol-after-primary-treatment-of-gtn",
+          "gridX": 45,
+          "gridY": 152
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-hcg-trend",
+          "from": "titel",
+          "to": "hcg-trend",
+          "arrow": true
+        },
+        {
+          "id": "edge-hcg-trend-decrease",
+          "from": "hcg-trend",
+          "to": "normalisation-of-hcg",
+          "label": "Decrease",
+          "value": "decrease",
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-yes",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-2-consolidation-courses",
+          "label": "Yes",
+          "value": "yes",
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-no",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-referral-to-oncologic-centre",
+          "label": "No",
+          "value": "no",
+          "arrow": true
+        },
+        {
+          "id": "edge-hcg-trend-plateau",
+          "from": "hcg-trend",
+          "to": "aanbeveling-referral-to-oncologic-centre",
+          "label": "Plateau, Increase",
+          "value": [
+            "increase",
+            "plateau"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-2-consolidation-courses-verwijzing-hcg-follow-up-after-low-risk-gtn",
+          "from": "aanbeveling-2-consolidation-courses",
+          "to": "verwijzing-hcg-follow-up-after-low-risk-gtn",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-referral-to-oncologic-centre-verwijzing-protocol-after-primary-treatment-of-gtn",
+          "from": "aanbeveling-referral-to-oncologic-centre",
+          "to": "verwijzing-protocol-after-primary-treatment-of-gtn",
+          "arrow": true
+        }
+      ]
+    },
+    "protocol-after-primary-treatment-of-gtn": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "reference",
+          "label": "Evaluation of use of Dactinomycin monotherapy",
+          "to": "evaluation-of-use-of-dactinomycin-monotherapy",
+          "id": "verwijzing-evaluation-of-use-of-dactinomycin-monotherapy",
+          "gridX": 0,
+          "gridY": 133
+        },
+        {
+          "type": "title",
+          "label": "Protocol after primary treatment of GTN",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Consider surgery depending on localisation and amount of metastases\nOR\nEMA/CO",
+          "height": 23,
+          "id": "aanbeveling-consider-surgery-depending-on-localisation",
+          "gridX": 90,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "Evaluation after EMA-CO multiagent chemotherapy",
+          "to": "evaluation-after-ema-co-multiagent-chemotherapy",
+          "id": "verwijzing-evaluation-after-ema-co-multiagent-chemotherapy",
+          "gridX": 45,
+          "gridY": 133
+        },
+        {
+          "type": "dataItem",
+          "label": "Concentration of hCG",
+          "id": "concentration-of-hcg",
+          "gridX": 0,
+          "gridY": 65,
+          "measure": {
+            "unit": "U/l"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-1000-u-l",
+              "label": "<=1000 U/l",
+              "gt": 0,
+              "lte": 1000,
+              "edge": "edge-concentration-of-hcg-lte-1000-u-l"
+            },
+            {
+              "value": "gt-1000-u-l",
+              "label": "> 1000 U/l",
+              "gt": 1000,
+              "lt": 500000,
+              "edge": "edge-concentration-of-hcg-gt-1000-u-l"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "Dactinomycin\nOR\nConsider hysterectomy",
+          "height": 20,
+          "id": "aanbeveling-dactinomycin",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "EMA/CO\nAND\nhCG Monitoring\nOR\nSurgery",
+          "height": 23,
+          "id": "aanbeveling-ema-co",
+          "gridX": 45,
+          "gridY": 100
+        },
+        {
+          "type": "dataItem",
+          "label": "Metastases",
+          "id": "metastases",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "yes",
+              "label": "Yes",
+              "edge": "edge-metastases-yes"
+            },
+            {
+              "value": "no",
+              "label": "No",
+              "edge": "edge-metastases-no"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-metastases-no",
+          "from": "metastases",
+          "to": "concentration-of-hcg",
+          "label": "No",
+          "value": "no",
+          "arrow": true
+        },
+        {
+          "id": "edge-concentration-of-hcg-lte-1000-u-l",
+          "from": "concentration-of-hcg",
+          "to": "aanbeveling-dactinomycin",
+          "label": "<=1000 U/l",
+          "value": "lte-1000-u-l",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-metastases",
+          "from": "titel",
+          "to": "metastases",
+          "arrow": true
+        },
+        {
+          "id": "edge-concentration-of-hcg-gt-1000-u-l",
+          "from": "concentration-of-hcg",
+          "to": "aanbeveling-ema-co",
+          "label": "> 1000 U/l",
+          "value": "gt-1000-u-l",
+          "arrow": true
+        },
+        {
+          "id": "edge-metastases-yes",
+          "from": "metastases",
+          "to": "aanbeveling-consider-surgery-depending-on-localisation",
+          "label": "Yes",
+          "value": "yes",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-ema-co-verwijzing-evaluation-after-ema-co-multiagent-chemotherapy",
+          "from": "aanbeveling-ema-co",
+          "to": "verwijzing-evaluation-after-ema-co-multiagent-chemotherapy",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-dactinomycin-verwijzing-evaluation-of-use-of-dactinomycin-monotherapy",
+          "from": "aanbeveling-dactinomycin",
+          "to": "verwijzing-evaluation-of-use-of-dactinomycin-monotherapy",
+          "arrow": true
+        }
+      ]
+    },
+    "surveillance-after-non-molar-choriocarcinoma": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Surveillance after non-molar choriocarcinoma",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Measurement of hCG\n{i} weekly",
+          "height": 20,
+          "id": "aanbeveling-measurement-of-hcg",
+          "gridX": 0,
+          "gridY": 30
+        },
+        {
+          "type": "reference",
+          "label": "Result of hCG follow up after non-molar choriocarcinoma",
+          "to": "result-of-hcg-follow-up-after-non-molar-choriocarcinoma",
+          "id": "verwijzing-result-of-hcg-follow-up-after-non-molar-choriocarcinoma",
+          "gridX": 0,
+          "gridY": 60
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-aanbeveling-measurement-of-hcg",
+          "from": "titel",
+          "to": "aanbeveling-measurement-of-hcg",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-measurement-of-hcg-verwijzing-result-of-hcg-follow-up-after-non-molar-choriocarcinoma",
+          "from": "aanbeveling-measurement-of-hcg",
+          "to": "verwijzing-result-of-hcg-follow-up-after-non-molar-choriocarcinoma",
+          "arrow": true
+        }
+      ]
+    },
+    "result-of-hcg-follow-up-after-treatment-of-hydratidiform-mole": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Result of hCG follow up after treatment of hydratidiform mole",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "dataItem",
+          "label": "hCG trend",
+          "id": "hcg-trend",
+          "gridX": 0,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "increase",
+              "label": "Increase",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "plateau",
+              "label": "Plateau",
+              "edge": "edge-hcg-trend-plateau"
+            },
+            {
+              "value": "decrease",
+              "label": "Decrease",
+              "edge": "edge-hcg-trend-decrease"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Normalisation of hCG",
+          "id": "normalisation-of-hcg",
+          "gridX": 0,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "no-normalisation",
+              "label": "No normalisation",
+              "edge": "edge-normalisation-of-hcg-no-normalisation"
+            },
+            {
+              "value": "2x-lt-2-ug-l",
+              "label": "2x <2 ug/l",
+              "edge": "edge-normalisation-of-hcg-2x-lt-2-ug-l"
+            }
+          ]
+        },
+        {
+          "type": "recommendation",
+          "text": "End of follow up\nAND\nIn following pregnancy: early ultrasound\n{x} no indication for histologic examination placenta or hCG measurement after pregnancy",
+          "height": 36,
+          "id": "aanbeveling-end-of-follow-up",
+          "gridX": 0,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Chest x-ray",
+          "height": 20,
+          "id": "aanbeveling-chest-x-ray",
+          "gridX": 90,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "CT Chest/Abdomen\nAND\nConsider MRI Cerebrum\n{i} depending on complaints and in case of pulmonary metastases",
+          "height": 29,
+          "id": "aanbeveling-ct-chest-abdomen",
+          "gridX": 135,
+          "gridY": 100
+        },
+        {
+          "type": "recommendation",
+          "text": "Back to surveillance",
+          "height": 20,
+          "id": "aanbeveling-back-to-surveillance",
+          "gridX": 45,
+          "gridY": 100
+        },
+        {
+          "type": "reference",
+          "label": "Surveillance after treatment of hydatidiform mole",
+          "to": "surveillance-after-treatment-of-hydatidiform-mole",
+          "id": "verwijzing-surveillance-after-treatment-of-hydatidiform-mole",
+          "gridX": 45,
+          "gridY": 139
+        },
+        {
+          "type": "reference",
+          "label": "Treatment GTN",
+          "to": "treatment-gtn",
+          "id": "verwijzing-treatment-gtn",
+          "gridX": 90,
+          "gridY": 139
+        },
+        {
+          "type": "reference",
+          "label": "Treatment GTN",
+          "to": "treatment-gtn",
+          "id": "verwijzing-treatment-gtn-2",
+          "gridX": 135,
+          "gridY": 139
+        },
+        {
+          "type": "dataItem",
+          "label": "FIGO2000",
+          "id": "figo2000",
+          "gridX": 90,
+          "gridY": 65,
+          "measure": {
+            "unit": "aantal",
+            "integer": true
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "low-risk-lte-6",
+              "label": "Low-risk (<=6)",
+              "gt": 0,
+              "lte": 6,
+              "edge": "edge-figo2000-low-risk-lte-6"
+            },
+            {
+              "value": "high-risk-gte-7",
+              "label": "High-risk (>=7)",
+              "gte": 7,
+              "lt": 25,
+              "edge": "edge-figo2000-high-risk-gte-7"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-aanbeveling-chest-x-ray-verwijzing-treatment-gtn",
+          "from": "aanbeveling-chest-x-ray",
+          "to": "verwijzing-treatment-gtn",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-back-to-surveillance-verwijzing-surveillance-after-treatment-of-hydatidiform-mole",
+          "from": "aanbeveling-back-to-surveillance",
+          "to": "verwijzing-surveillance-after-treatment-of-hydatidiform-mole",
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-no-normalisation",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-back-to-surveillance",
+          "label": "No normalisation",
+          "value": "no-normalisation",
+          "arrow": true
+        },
+        {
+          "id": "edge-normalisation-of-hcg-2x-lt-2-ug-l",
+          "from": "normalisation-of-hcg",
+          "to": "aanbeveling-end-of-follow-up",
+          "label": "2x <2 ug/l",
+          "value": "2x-lt-2-ug-l",
+          "arrow": true
+        },
+        {
+          "id": "edge-hcg-trend-decrease",
+          "from": "hcg-trend",
+          "to": "normalisation-of-hcg",
+          "label": "Decrease",
+          "value": "decrease",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-hcg-trend",
+          "from": "titel",
+          "to": "hcg-trend",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-ct-chest-abdomen-verwijzing-treatment-gtn-2",
+          "from": "aanbeveling-ct-chest-abdomen",
+          "to": "verwijzing-treatment-gtn-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-hcg-trend-plateau",
+          "from": "hcg-trend",
+          "to": "figo2000",
+          "label": "Plateau, Increase",
+          "value": [
+            "increase",
+            "plateau"
+          ],
+          "arrow": true
+        },
+        {
+          "id": "edge-figo2000-low-risk-lte-6",
+          "from": "figo2000",
+          "to": "aanbeveling-chest-x-ray",
+          "label": "Low-risk (<=6)",
+          "value": "low-risk-lte-6",
+          "arrow": true
+        },
+        {
+          "id": "edge-figo2000-high-risk-gte-7",
+          "from": "figo2000",
+          "to": "aanbeveling-ct-chest-abdomen",
+          "label": "High-risk (>=7)",
+          "value": "high-risk-gte-7",
+          "arrow": true
+        }
+      ]
+    },
+    "surveillance-after-treatment-of-hydatidiform-mole": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Surveillance after treatment of hydatidiform mole",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Discuss in MDT\nAND\nMeasurement of hCG\n{i} weekly\nAND\nRegister in national registry if applicable",
+          "height": 33,
+          "id": "aanbeveling-discuss-in-mdt",
+          "gridX": 0,
+          "gridY": 30
+        },
+        {
+          "type": "reference",
+          "label": "Result of hCG follow up after treatment of hydratidiform mole",
+          "to": "result-of-hcg-follow-up-after-treatment-of-hydratidiform-mole",
+          "id": "verwijzing-result-of-hcg-follow-up-after-treatment-of-hydratidiform-mole",
+          "gridX": 0,
+          "gridY": 73
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-aanbeveling-discuss-in-mdt",
+          "from": "titel",
+          "to": "aanbeveling-discuss-in-mdt",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-discuss-in-mdt-verwijzing-result-of-hcg-follow-up-after-treatment-of-hydratidiform-mole",
+          "from": "aanbeveling-discuss-in-mdt",
+          "to": "verwijzing-result-of-hcg-follow-up-after-treatment-of-hydratidiform-mole",
+          "arrow": true
+        }
+      ]
+    },
+    "primary-treatment-suspicion-of-gestational-trophoblastic-disease": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Primary treatment (suspicion of) Gestational Trophoblastic Disease",
+          "id": "titel",
+          "gridX": 135,
+          "gridY": 0
+        },
+        {
+          "type": "reference",
+          "label": "Surveillance after treatment of hydatidiform mole",
+          "to": "surveillance-after-treatment-of-hydatidiform-mole",
+          "id": "verwijzing-surveillance-after-treatment-of-hydatidiform-mole",
+          "gridX": 90,
+          "gridY": 219
+        },
+        {
+          "type": "reference",
+          "label": "Surveillance after non-molar choriocarcinoma",
+          "to": "surveillance-after-non-molar-choriocarcinoma",
+          "id": "verwijzing-surveillance-after-non-molar-choriocarcinoma",
+          "gridX": 45,
+          "gridY": 219
+        },
+        {
+          "type": "recommendation",
+          "text": "Further treatment according to other guideline",
+          "height": 20,
+          "id": "aanbeveling-further-treatment-according-to-other",
+          "gridX": 0,
+          "gridY": 170
+        },
+        {
+          "type": "recommendation",
+          "text": "Referral to oncologic centre\nAND\nObtain histology\nCave bleeding complications",
+          "height": 26,
+          "id": "aanbeveling-referral-to-oncologic-centre",
+          "gridX": 45,
+          "gridY": 170
+        },
+        {
+          "type": "recommendation",
+          "text": "(Ultrasound guided) curettage\nAND\nHistological examination of tissue",
+          "height": 23,
+          "id": "aanbeveling-ultrasound-guided-curettage",
+          "gridX": 90,
+          "gridY": 170
+        },
+        {
+          "type": "reference",
+          "label": "Surveillance after treatment of hydatidiform mole",
+          "to": "surveillance-after-treatment-of-hydatidiform-mole",
+          "id": "verwijzing-surveillance-after-treatment-of-hydatidiform-mole-2",
+          "gridX": 135,
+          "gridY": 219
+        },
+        {
+          "type": "recommendation",
+          "text": "Referral to oncologic centre",
+          "height": 20,
+          "id": "aanbeveling-referral-to-oncologic-centre-2",
+          "gridX": 225,
+          "gridY": 170
+        },
+        {
+          "type": "recommendation",
+          "text": "CT Abdomen",
+          "height": 20,
+          "id": "aanbeveling-ct-abdomen",
+          "gridX": 180,
+          "gridY": 170
+        },
+        {
+          "type": "recommendation",
+          "text": "(Ultrasound guided) curettage\nAND\nHistological examination of tissue\nOR\nHysterectomy\nAND\nHistological examination of tissue",
+          "height": 39,
+          "id": "aanbeveling-ultrasound-guided-curettage-2",
+          "gridX": 135,
+          "gridY": 170
+        },
+        {
+          "type": "dataItem",
+          "label": "Wish to preserve fertility",
+          "id": "wish-to-preserve-fertility",
+          "gridX": 135,
+          "gridY": 135,
+          "interactive": true,
+          "options": [
+            {
+              "value": "yes",
+              "label": "Yes",
+              "edge": "edge-wish-to-preserve-fertility-yes"
+            },
+            {
+              "value": "no",
+              "label": "No",
+              "edge": "edge-wish-to-preserve-fertility-no"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Age",
+          "id": "age",
+          "gridX": 135,
+          "gridY": 100,
+          "measure": {
+            "unit": "Years"
+          },
+          "interactive": true,
+          "options": [
+            {
+              "value": "lte-40-years",
+              "label": "<=40 Years",
+              "lte": 40,
+              "edge": "edge-age-lte-40-years"
+            },
+            {
+              "value": "gt-40-years",
+              "label": ">40 Years",
+              "gt": 40,
+              "edge": "edge-age-gt-40-years"
+            }
+          ]
+        },
+        {
+          "type": "dataItem",
+          "label": "Type of GTD",
+          "id": "type-of-gtd",
+          "gridX": 135,
+          "gridY": 65,
+          "interactive": true,
+          "options": [
+            {
+              "value": "hydatidiform-mole",
+              "label": "Hydatidiform mole",
+              "edge": "edge-type-of-gtd-hydatidiform-mole"
+            },
+            {
+              "value": "pstt",
+              "label": "PSTT",
+              "edge": "edge-type-of-gtd-pstt"
+            },
+            {
+              "value": "ett",
+              "label": "ETT",
+              "edge": "edge-type-of-gtd-ett"
+            },
+            {
+              "value": "non-molar-choriocarcinoma",
+              "label": "Non-molar choriocarcinoma",
+              "edge": "edge-type-of-gtd-non-molar-choriocarcinoma"
+            }
+          ]
+        },
+        {
+          "type": "reference",
+          "label": "Treatment of PSTT",
+          "to": "treatment-of-pstt",
+          "id": "verwijzing-treatment-of-pstt",
+          "gridX": 180,
+          "gridY": 219
+        },
+        {
+          "type": "dataItem",
+          "label": "Suspicion of GTD",
+          "id": "suspicion-of-gtd",
+          "gridX": 135,
+          "gridY": 30,
+          "interactive": true,
+          "options": [
+            {
+              "value": "high",
+              "label": "High",
+              "edge": "edge-suspicion-of-gtd-high"
+            },
+            {
+              "value": "low",
+              "label": "Low",
+              "edge": "edge-suspicion-of-gtd-low"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-aanbeveling-ultrasound-guided-curettage-2-verwijzing-surveillance-after-treatment-of-hydatidiform-mole-2",
+          "from": "aanbeveling-ultrasound-guided-curettage-2",
+          "to": "verwijzing-surveillance-after-treatment-of-hydatidiform-mole-2",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-ultrasound-guided-curettage-verwijzing-surveillance-after-treatment-of-hydatidiform-mole",
+          "from": "aanbeveling-ultrasound-guided-curettage",
+          "to": "verwijzing-surveillance-after-treatment-of-hydatidiform-mole",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-referral-to-oncologic-centre-verwijzing-surveillance-after-non-molar-choriocarcinoma",
+          "from": "aanbeveling-referral-to-oncologic-centre",
+          "to": "verwijzing-surveillance-after-non-molar-choriocarcinoma",
+          "arrow": true
+        },
+        {
+          "id": "edge-type-of-gtd-non-molar-choriocarcinoma",
+          "from": "type-of-gtd",
+          "to": "aanbeveling-referral-to-oncologic-centre",
+          "label": "Non-molar choriocarcinoma",
+          "value": "non-molar-choriocarcinoma",
+          "arrow": true
+        },
+        {
+          "id": "edge-wish-to-preserve-fertility-yes",
+          "from": "wish-to-preserve-fertility",
+          "to": "aanbeveling-ultrasound-guided-curettage",
+          "label": "Yes",
+          "value": "yes",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-ct-abdomen-verwijzing-treatment-of-pstt",
+          "from": "aanbeveling-ct-abdomen",
+          "to": "verwijzing-treatment-of-pstt",
+          "arrow": true
+        },
+        {
+          "id": "edge-type-of-gtd-pstt",
+          "from": "type-of-gtd",
+          "to": "aanbeveling-ct-abdomen",
+          "label": "PSTT",
+          "value": "pstt",
+          "arrow": true
+        },
+        {
+          "id": "edge-type-of-gtd-ett",
+          "from": "type-of-gtd",
+          "to": "aanbeveling-referral-to-oncologic-centre-2",
+          "label": "ETT",
+          "value": "ett",
+          "arrow": true
+        },
+        {
+          "id": "edge-age-lte-40-years",
+          "from": "age",
+          "to": "aanbeveling-ultrasound-guided-curettage",
+          "label": "<=40 Years",
+          "value": "lte-40-years",
+          "arrow": true
+        },
+        {
+          "id": "edge-type-of-gtd-hydatidiform-mole",
+          "from": "type-of-gtd",
+          "to": "age",
+          "label": "Hydatidiform mole",
+          "value": "hydatidiform-mole",
+          "arrow": true
+        },
+        {
+          "id": "edge-age-gt-40-years",
+          "from": "age",
+          "to": "wish-to-preserve-fertility",
+          "label": ">40 Years",
+          "value": "gt-40-years",
+          "arrow": true
+        },
+        {
+          "id": "edge-wish-to-preserve-fertility-no",
+          "from": "wish-to-preserve-fertility",
+          "to": "aanbeveling-ultrasound-guided-curettage-2",
+          "label": "No",
+          "value": "no",
+          "arrow": true
+        },
+        {
+          "id": "edge-suspicion-of-gtd-high",
+          "from": "suspicion-of-gtd",
+          "to": "type-of-gtd",
+          "label": "High",
+          "value": "high",
+          "arrow": true
+        },
+        {
+          "id": "edge-titel-suspicion-of-gtd",
+          "from": "titel",
+          "to": "suspicion-of-gtd",
+          "arrow": true
+        },
+        {
+          "id": "edge-suspicion-of-gtd-low",
+          "from": "suspicion-of-gtd",
+          "to": "aanbeveling-further-treatment-according-to-other",
+          "label": "Low",
+          "value": "low",
+          "arrow": true
+        }
+      ]
+    },
+    "clinical-suspicion-of-gestational-trophoblastic-disease": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Clinical suspicion of Gestational Trophoblastic Disease",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "Transvaginal ultrasound of uterus\nAND\nMeasure hCG\n{i} an hCG test that can measure both intact hCG and the free beta subunit should be used",
+          "height": 36,
+          "id": "aanbeveling-transvaginal-ultrasound-of-uterus",
+          "gridX": 0,
+          "gridY": 30
+        },
+        {
+          "type": "reference",
+          "label": "Primary treatment (suspicion of) Gestational Trophoblastic Disease",
+          "to": "primary-treatment-suspicion-of-gestational-trophoblastic-disease",
+          "id": "verwijzing-primary-treatment-suspicion-of-gestational-trophoblastic-disease",
+          "gridX": 0,
+          "gridY": 76
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-aanbeveling-transvaginal-ultrasound-of-uterus",
+          "from": "titel",
+          "to": "aanbeveling-transvaginal-ultrasound-of-uterus",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-transvaginal-ultrasound-of-uterus-verwijzing-primary-treatment-suspicion-of-gestational-trophoblastic-disease",
+          "from": "aanbeveling-transvaginal-ultrasound-of-uterus",
+          "to": "verwijzing-primary-treatment-suspicion-of-gestational-trophoblastic-disease",
+          "arrow": true
+        }
+      ]
+    },
+    "protocol-after-surgery-for-gtn": {
+      "layout": {
+        "unit": 5,
+        "blockWidth": 40,
+        "blockHeight": 20,
+        "margin": 10
+      },
+      "nodes": [
+        {
+          "type": "title",
+          "label": "Protocol after surgery for GTN",
+          "id": "titel",
+          "gridX": 0,
+          "gridY": 0
+        },
+        {
+          "type": "recommendation",
+          "text": "hCG surveillance\n{i} weekly",
+          "height": 20,
+          "id": "aanbeveling-hcg-surveillance",
+          "gridX": 0,
+          "gridY": 30
+        },
+        {
+          "type": "reference",
+          "label": "Result of hCG follow up after surgery",
+          "to": "result-of-hcg-follow-up-after-surgery",
+          "id": "verwijzing-result-of-hcg-follow-up-after-surgery",
+          "gridX": 0,
+          "gridY": 60
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge-titel-aanbeveling-hcg-surveillance",
+          "from": "titel",
+          "to": "aanbeveling-hcg-surveillance",
+          "arrow": true
+        },
+        {
+          "id": "edge-aanbeveling-hcg-surveillance-verwijzing-result-of-hcg-follow-up-after-surgery",
+          "from": "aanbeveling-hcg-surveillance",
+          "to": "verwijzing-result-of-hcg-follow-up-after-surgery",
+          "arrow": true
+        }
+      ]
+    }
+  }
+}

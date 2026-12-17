@@ -11,7 +11,7 @@ https://oncoguidealternative.github.io/beslisbomen/
 Huidige status
 Beschikbaar
 Homepage met overzicht van tumorsoorten
-Zorgpaden voor tien gynaecologische tumoren (in verschillende stadia van uitwerking)
+Zorgpaden voor negen gynaecologische tumoren, plus een Engelstalige versie van het zorgpad trofoblastziekten (in verschillende stadia van uitwerking)
 Navigatie tussen zorgpad en beslisbomen, en tussen opeenvolgende beslisbomen
 Zoomen en slepen; toetsenbordbediening van klikbare onderdelen
 Interactief kiezen van waarden bij dataknooppunten, in vrije volgorde

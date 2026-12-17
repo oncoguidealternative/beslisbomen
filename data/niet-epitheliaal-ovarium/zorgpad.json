@@ -243,16 +243,12 @@
         "to": "beleid-choriocarcinoom",
         "points": [
           [
-            440,
-            700
-          ],
-          [
-            440,
-            800
+            540,
+            650
           ],
           [
             890,
-            800
+            650
           ],
           [
             890,
@@ -344,6 +340,54 @@
           ],
           [
             100,
+            1025
+          ],
+          [
+            440,
+            1025
+          ],
+          [
+            440,
+            1050
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-beleid-vriescoupe-adjuvante-behandeling-kiemceltumoren",
+        "from": "beleid-vriescoupe",
+        "to": "adjuvante-behandeling-kiemceltumoren",
+        "points": [
+          [
+            660,
+            1000
+          ],
+          [
+            660,
+            1025
+          ],
+          [
+            210,
+            1025
+          ],
+          [
+            210,
+            1050
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-beleid-vriescoupe-adjuvante-behandeling-sexcord",
+        "from": "beleid-vriescoupe",
+        "to": "adjuvante-behandeling-sexcord",
+        "points": [
+          [
+            660,
+            1000
+          ],
+          [
+            660,
             1025
           ],
           [
@@ -506,7 +550,7 @@
         },
         {
           "type": "recommendation",
-          "text": "Follow-up in Oncologisch centrum gedurende tenminste 5 jaar\n(zie onderbouwing voor details)",
+          "text": "Follow-up in Oncologisch centrum gedurende tenminste 5 jaar\n{a:(zie onderbouwing|#onderbouwing}\n{a:voor details)|#onderbouwing}",
           "height": 23,
           "id": "aanbeveling-follow-up-in-oncologisch-centrum-gedurende",
           "gridX": 0,
@@ -1689,7 +1733,7 @@
         },
         {
           "type": "recommendation",
-          "text": "Follow-up in Oncologische centrum\n{i} non-dysgerminoom gedurende 5 jaar\n{i} dysgerminoom gedurende 10 jaar\n(zie onderbouwing voor details)",
+          "text": "Follow-up in Oncologische centrum\n{i} non-dysgerminoom gedurende 5 jaar\n{i} dysgerminoom gedurende 10 jaar\n{a:(zie onderbouwing|#onderbouwing}\n{a:voor details)|#onderbouwing}",
           "height": 36,
           "id": "aanbeveling-follow-up-in-oncologische-centrum",
           "gridX": 0,

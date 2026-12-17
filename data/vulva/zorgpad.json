@@ -75,42 +75,42 @@
       {
         "id": "primair",
         "gridX": 96,
-        "gridY": 120,
+        "gridY": 180,
         "drill": true,
         "label": "Primaire behandeling"
       },
       {
         "id": "uni-ling",
         "gridX": 0,
-        "gridY": 175,
+        "gridY": 210,
         "drill": true,
         "label": "Beleid na unilaterale inguinofemorale lymfadenectomie"
       },
       {
         "id": "na-sn",
         "gridX": 50,
-        "gridY": 175,
+        "gridY": 210,
         "drill": true,
         "label": "Beleid na sentinel node procedure (postoperatief)"
       },
       {
         "id": "adjuvant",
         "gridX": 96,
-        "gridY": 205,
+        "gridY": 240,
         "drill": true,
         "label": "Adjuvante behandeling"
       },
       {
         "id": "followup",
         "gridX": 141,
-        "gridY": 235,
+        "gridY": 270,
         "drill": true,
         "label": "Follow up"
       },
       {
         "id": "recidief",
         "gridX": 141,
-        "gridY": 265,
+        "gridY": 300,
         "drill": true,
         "label": "Behandeling recidief"
       }
@@ -215,22 +215,37 @@
           ],
           [
             580,
-            600
+            900
           ]
         ],
         "arrow": true
       },
       {
-        "id": "edge-cyt-klein-cyt-groot",
+        "id": "edge-cyt-klein-primair",
         "from": "cyt-klein",
-        "to": "cyt-groot",
+        "to": "primair",
         "points": [
           [
             450,
             647
           ],
           [
+            580,
+            647
+          ]
+        ]
+      },
+      {
+        "id": "edge-cyt-groot-primair",
+        "from": "cyt-groot",
+        "to": "primair",
+        "points": [
+          [
             705,
+            647
+          ],
+          [
+            580,
             647
           ]
         ]
@@ -268,16 +283,31 @@
         "arrow": true
       },
       {
-        "id": "edge-sn-links-sn-rechts",
+        "id": "edge-sn-links-primair",
         "from": "sn-links",
-        "to": "sn-rechts",
+        "to": "primair",
         "points": [
           [
             450,
             797
           ],
           [
+            580,
+            797
+          ]
+        ]
+      },
+      {
+        "id": "edge-sn-rechts-primair",
+        "from": "sn-rechts",
+        "to": "primair",
+        "points": [
+          [
             705,
+            797
+          ],
+          [
+            580,
             797
           ]
         ]
@@ -288,16 +318,20 @@
         "to": "uni-ling",
         "points": [
           [
-            480,
-            647
+            580,
+            1000
+          ],
+          [
+            580,
+            1025
           ],
           [
             100,
-            647
+            1025
           ],
           [
             100,
-            875
+            1050
           ]
         ],
         "arrow": true
@@ -307,12 +341,20 @@
         "to": "na-sn",
         "points": [
           [
-            350,
-            647
+            580,
+            1000
+          ],
+          [
+            580,
+            1025
           ],
           [
             350,
-            875
+            1025
+          ],
+          [
+            350,
+            1050
           ]
         ],
         "arrow": true,
@@ -325,11 +367,11 @@
         "points": [
           [
             580,
-            700
+            1000
           ],
           [
             580,
-            1025
+            1200
           ]
         ],
         "arrow": true
@@ -340,11 +382,11 @@
         "points": [
           [
             450,
-            922
+            1100
           ],
           [
             580,
-            922
+            1100
           ]
         ],
         "to": "adjuvant"
@@ -356,11 +398,11 @@
         "points": [
           [
             200,
-            922
+            1100
           ],
           [
             250,
-            922
+            1100
           ]
         ]
       },
@@ -371,15 +413,15 @@
         "points": [
           [
             680,
-            647
+            950
           ],
           [
             805,
-            647
+            950
           ],
           [
             805,
-            1175
+            1350
           ]
         ],
         "arrow": true
@@ -390,11 +432,11 @@
         "points": [
           [
             680,
-            1072
+            1250
           ],
           [
             805,
-            1072
+            1250
           ]
         ],
         "to": "followup"
@@ -406,11 +448,11 @@
         "points": [
           [
             805,
-            1275
+            1450
           ],
           [
             805,
-            1325
+            1500
           ]
         ],
         "arrow": true

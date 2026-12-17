@@ -20,21 +20,21 @@
         "type": "title",
         "label": "Zorgpad 2021 CIN, AIS, VAIN",
         "text": "Zorgpad 2021\nCIN, AIS, VAIN",
-        "gridX": 22,
+        "gridX": 100,
         "gridY": 0
       },
       {
         "id": "beleid-tijdens-colposcopie",
         "drill": true,
         "label": "Beleid tijdens colposcopie",
-        "gridX": 22,
+        "gridX": 100,
         "gridY": 30
       },
       {
         "id": "beleid-na-histologie",
         "drill": true,
         "label": "Beleid na histologie",
-        "gridX": 22,
+        "gridX": 100,
         "gridY": 60
       },
       {
@@ -48,14 +48,14 @@
         "id": "hooggradige-afwijking",
         "tone": "dark",
         "label": "Hooggradige afwijking",
-        "gridX": 68,
+        "gridX": 100,
         "gridY": 90
       },
       {
         "id": "expectatief-beleid",
         "tone": "dark",
         "label": "Expectatief beleid",
-        "gridX": 158,
+        "gridX": 250,
         "gridY": 90
       },
       {
@@ -69,14 +69,14 @@
         "id": "fu-6-behandeld-cin23",
         "drill": true,
         "label": "Follow up - 6 maanden na diagnose behandelde CIN 2/3",
-        "gridX": 68,
+        "gridX": 100,
         "gridY": 120
       },
       {
         "id": "fu-6-onbehandeld-cin2",
         "drill": true,
         "label": "Follow up - 6 maanden na diagnose onbehandelde CIN2",
-        "gridX": 158,
+        "gridX": 250,
         "gridY": 120
       },
       {
@@ -90,35 +90,35 @@
         "id": "fu-12-behandeld-cin23",
         "drill": true,
         "label": "Follow up - 12 maanden na diagnose behandelde CIN 2/3",
-        "gridX": 68,
+        "gridX": 100,
         "gridY": 150
       },
       {
         "id": "fu-12-onbehandeld-cin2",
         "drill": true,
         "label": "Follow up - 12 maanden na diagnose onbehandelde CIN2",
-        "gridX": 158,
+        "gridX": 250,
         "gridY": 150
       },
       {
         "id": "beleid-histologie-primair-onbehandeld-laaggradig",
         "drill": true,
         "label": "Beleid na histologie na primair onbehandelde laaggradige afwijking",
-        "gridX": 22,
+        "gridX": 50,
         "gridY": 180
       },
       {
         "id": "fu-24-behandeld-cin23",
         "drill": true,
         "label": "Follow up - 24 maanden na diagnose behandelde CIN 2/3",
-        "gridX": 68,
+        "gridX": 100,
         "gridY": 180
       },
       {
         "id": "fu-24-behandeld-cin23-expectatief",
         "drill": true,
         "label": "Follow up - 24 maanden na diagnose behandelde CIN 2/3",
-        "gridX": 135,
+        "gridX": 200,
         "gridY": 180,
         "to": "fu-24-behandeld-cin23"
       },
@@ -126,35 +126,35 @@
         "id": "beleid-biopt-12-onbehandeld-cin2",
         "drill": true,
         "label": "Beleid na biopt na 12 maanden onbehandelde CIN2",
-        "gridX": 180,
+        "gridX": 300,
         "gridY": 180
       },
       {
         "id": "fu-30-behandeld-cin23",
         "drill": true,
         "label": "Follow up - 30 maanden na diagnose behandelde CIN 2/3",
-        "gridX": 68,
+        "gridX": 100,
         "gridY": 210
       },
       {
         "id": "fu-18-onbehandeld-cin2",
         "drill": true,
         "label": "Follow up – 18 maanden na diagnose onbehandelde CIN2",
-        "gridX": 180,
+        "gridX": 300,
         "gridY": 210
       },
       {
         "id": "beleid-histologie-primair-behandeld-cin23",
         "drill": true,
         "label": "Beleid na histologie na primair behandelde CIN 2/3",
-        "gridX": 90,
+        "gridX": 150,
         "gridY": 240
       },
       {
         "id": "fu-24-onbehandeld-cin2",
         "drill": true,
         "label": "Follow up - 24 maanden na diagnose onbehandelde CIN2",
-        "gridX": 158,
+        "gridX": 250,
         "gridY": 240
       },
       {
@@ -162,15 +162,15 @@
         "drill": true,
         "label": "Beleid na biopten (bij follow up 24 mnd na diagnose onbehandelde CIN2)",
         "text": "Beleid na biopten\n(bij follow up 24 mnd na diagnose onbehandelde CIN2)",
-        "gridX": 158,
+        "gridX": 250,
         "gridY": 270
       },
       {
         "id": "beleid-na-histologie-2",
         "drill": true,
         "label": "Beleid na histologie",
-        "gridX": 225,
-        "gridY": 270,
+        "gridX": 350,
+        "gridY": 210,
         "to": "beleid-na-histologie"
       }
     ],
@@ -181,11 +181,11 @@
         "to": "beleid-tijdens-colposcopie",
         "points": [
           [
-            210,
+            600,
             100
           ],
           [
-            210,
+            600,
             150
           ]
         ],
@@ -197,11 +197,11 @@
         "to": "beleid-na-histologie",
         "points": [
           [
-            210,
+            600,
             250
           ],
           [
-            210,
+            600,
             300
           ]
         ],
@@ -213,12 +213,16 @@
         "to": "laaggradige-afwijking",
         "points": [
           [
-            110,
-            350
+            600,
+            400
+          ],
+          [
+            600,
+            425
           ],
           [
             100,
-            350
+            425
           ],
           [
             100,
@@ -233,15 +237,11 @@
         "to": "hooggradige-afwijking",
         "points": [
           [
-            310,
-            350
+            600,
+            400
           ],
           [
-            440,
-            350
-          ],
-          [
-            440,
+            600,
             450
           ]
         ],
@@ -253,15 +253,19 @@
         "to": "expectatief-beleid",
         "points": [
           [
-            440,
-            350
+            600,
+            400
           ],
           [
-            890,
-            350
+            600,
+            425
           ],
           [
-            890,
+            1350,
+            425
+          ],
+          [
+            1350,
             450
           ]
         ],
@@ -289,11 +293,11 @@
         "to": "fu-6-behandeld-cin23",
         "points": [
           [
-            440,
+            600,
             550
           ],
           [
-            440,
+            600,
             600
           ]
         ],
@@ -305,11 +309,11 @@
         "to": "fu-6-onbehandeld-cin2",
         "points": [
           [
-            890,
+            1350,
             550
           ],
           [
-            890,
+            1350,
             600
           ]
         ],
@@ -337,11 +341,11 @@
         "to": "fu-12-behandeld-cin23",
         "points": [
           [
-            440,
+            600,
             700
           ],
           [
-            440,
+            600,
             750
           ]
         ],
@@ -353,11 +357,11 @@
         "to": "fu-24-behandeld-cin23",
         "points": [
           [
-            440,
+            600,
             850
           ],
           [
-            440,
+            600,
             900
           ]
         ],
@@ -369,11 +373,11 @@
         "to": "fu-30-behandeld-cin23",
         "points": [
           [
-            440,
+            600,
             1000
           ],
           [
-            440,
+            600,
             1050
           ]
         ],
@@ -385,11 +389,11 @@
         "to": "fu-12-onbehandeld-cin2",
         "points": [
           [
-            890,
+            1350,
             700
           ],
           [
-            890,
+            1350,
             750
           ]
         ],
@@ -405,11 +409,11 @@
             650
           ],
           [
-            210,
+            350,
             650
           ],
           [
-            210,
+            350,
             900
           ]
         ],
@@ -425,7 +429,7 @@
             800
           ],
           [
-            210,
+            350,
             800
           ]
         ]
@@ -436,15 +440,15 @@
         "to": "beleid-histologie-primair-behandeld-cin23",
         "points": [
           [
-            540,
+            700,
             650
           ],
           [
-            550,
+            850,
             650
           ],
           [
-            550,
+            850,
             1200
           ]
         ],
@@ -456,11 +460,11 @@
         "to": "beleid-histologie-primair-behandeld-cin23",
         "points": [
           [
-            540,
+            700,
             800
           ],
           [
-            550,
+            850,
             800
           ]
         ]
@@ -471,11 +475,11 @@
         "to": "beleid-histologie-primair-behandeld-cin23",
         "points": [
           [
-            540,
+            700,
             950
           ],
           [
-            550,
+            850,
             950
           ]
         ]
@@ -486,11 +490,11 @@
         "to": "beleid-histologie-primair-behandeld-cin23",
         "points": [
           [
-            540,
+            700,
             1100
           ],
           [
-            550,
+            850,
             1100
           ]
         ]
@@ -501,15 +505,15 @@
         "to": "fu-24-behandeld-cin23-expectatief",
         "points": [
           [
-            790,
+            1250,
             650
           ],
           [
-            775,
+            1100,
             650
           ],
           [
-            775,
+            1100,
             900
           ]
         ],
@@ -521,16 +525,16 @@
         "to": "beleid-na-histologie-2",
         "points": [
           [
-            990,
+            1450,
             650
           ],
           [
-            1225,
+            1850,
             650
           ],
           [
-            1225,
-            1350
+            1850,
+            1050
           ]
         ],
         "arrow": true
@@ -541,15 +545,15 @@
         "to": "beleid-biopt-12-onbehandeld-cin2",
         "points": [
           [
-            990,
+            1450,
             800
           ],
           [
-            1000,
+            1600,
             800
           ],
           [
-            1000,
+            1600,
             900
           ]
         ],
@@ -561,11 +565,11 @@
         "to": "beleid-na-histologie-2",
         "points": [
           [
-            990,
+            1450,
             800
           ],
           [
-            1225,
+            1850,
             800
           ]
         ]
@@ -576,11 +580,11 @@
         "to": "fu-24-onbehandeld-cin2",
         "points": [
           [
-            890,
+            1350,
             850
           ],
           [
-            890,
+            1350,
             1200
           ]
         ],
@@ -592,11 +596,11 @@
         "to": "fu-18-onbehandeld-cin2",
         "points": [
           [
-            1000,
+            1600,
             1000
           ],
           [
-            1000,
+            1600,
             1050
           ]
         ],
@@ -608,11 +612,11 @@
         "to": "beleid-na-histologie-2",
         "points": [
           [
-            1100,
+            1700,
             950
           ],
           [
-            1225,
+            1850,
             950
           ]
         ]
@@ -623,12 +627,16 @@
         "to": "fu-24-onbehandeld-cin2",
         "points": [
           [
-            900,
-            1100
+            1600,
+            1150
           ],
           [
-            890,
-            1100
+            1600,
+            1175
+          ],
+          [
+            1350,
+            1175
           ]
         ]
       },
@@ -638,11 +646,11 @@
         "to": "beleid-biopten-24-onbehandeld-cin2",
         "points": [
           [
-            890,
+            1350,
             1300
           ],
           [
-            890,
+            1350,
             1350
           ]
         ],
@@ -1910,7 +1918,21 @@
           "to": "aanbeveling-follow-up-na-6-maanden-met-cervixcytologie",
           "label": "PAP 2-3a1",
           "value": "pap-2-3a1",
-          "arrow": true
+          "arrow": true,
+          "points": [
+            [
+              350,
+              250
+            ],
+            [
+              350,
+              500
+            ]
+          ],
+          "dot": [
+            350,
+            300
+          ]
         },
         {
           "id": "edge-titel-pap-score",
@@ -3082,7 +3104,21 @@
           "to": "aanbeveling-individualiseer-behandeling",
           "label": "PAP 2-PAP 3a1",
           "value": "pap-2-pap-3a1",
-          "arrow": true
+          "arrow": true,
+          "points": [
+            [
+              325,
+              250
+            ],
+            [
+              325,
+              500
+            ]
+          ],
+          "dot": [
+            325,
+            300
+          ]
         },
         {
           "id": "edge-pap-score-pap-1",

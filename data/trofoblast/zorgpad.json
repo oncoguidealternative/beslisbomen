@@ -19,125 +19,125 @@
       {
         "id": "zorgpad-trofoblast",
         "type": "title",
-        "gridX": 68,
+        "gridX": 88,
         "gridY": 0,
         "label": "Zorgpad trofoblastziekten"
       },
       {
         "id": "klinische-verdenking",
-        "gridX": 68,
+        "gridX": 88,
         "gridY": 30,
         "label": "Klinische verdenking trofoblast ziekte",
         "drill": true
       },
       {
         "id": "primaire-behandeling",
-        "gridX": 68,
+        "gridX": 88,
         "gridY": 60,
         "label": "Primaire behandeling (verdenking) trofoblast ziekte",
         "drill": true
       },
       {
         "id": "surveillance-na-mola",
-        "gridX": 68,
+        "gridX": 88,
         "gridY": 90,
         "label": "Surveillance na mola behandeling",
         "drill": true
       },
       {
         "id": "behandeling-pstt",
-        "gridX": 158,
+        "gridX": 178,
         "gridY": 90,
         "label": "Behandeling PSTT",
         "drill": true
       },
       {
         "id": "surveillance-non-mola",
-        "gridX": 22,
+        "gridX": 32,
         "gridY": 120,
         "label": "Surveillance bij non-mola choriocarcinoom",
         "drill": true
       },
       {
         "id": "uitslag-hcg-na-mola",
-        "gridX": 68,
+        "gridX": 88,
         "gridY": 120,
         "label": "Uitslag hCG surveillance na mola behandeling",
         "drill": true
       },
       {
         "id": "pstt-hcg-surveillance",
-        "gridX": 158,
+        "gridX": 178,
         "gridY": 120,
         "label": "PSTT hCG surveillance",
         "drill": true
       },
       {
         "id": "uitslag-hcg-non-mola",
-        "gridX": 22,
+        "gridX": 32,
         "gridY": 150,
         "label": "Uitslag hCG surveillance na non-mola choriocarcinoom",
         "drill": true
       },
       {
         "id": "behandeling-gtn",
-        "gridX": 68,
+        "gridX": 88,
         "gridY": 150,
         "label": "Behandeling GTN",
         "drill": true
       },
       {
         "id": "uitslag-hcg-na-pstt",
-        "gridX": 158,
+        "gridX": 178,
         "gridY": 150,
         "label": "Uitslag hCG surveillance na PSTT",
         "drill": true
       },
       {
         "id": "evaluatie-laag-risico",
-        "gridX": 68,
+        "gridX": 88,
         "gridY": 180,
         "label": "Evaluatie laag risico na primaire behandeling GTN",
         "drill": true
       },
       {
         "id": "beleid-na-primaire-behandeling-gtn",
-        "gridX": 68,
+        "gridX": 88,
         "gridY": 210,
         "label": "Beleid na primaire behandeling GTN",
         "drill": true
       },
       {
         "id": "beleid-na-gtn-chirurgie",
-        "gridX": 22,
+        "gridX": 32,
         "gridY": 240,
         "label": "Beleid na GTN chirurgie",
         "drill": true
       },
       {
         "id": "uitslag-hcg-na-chirurgie",
-        "gridX": 22,
+        "gridX": 32,
         "gridY": 270,
         "label": "Uitslag hCG surveillance na chirurgie",
         "drill": true
       },
       {
         "id": "evaluatie-dactinomycine",
-        "gridX": 68,
+        "gridX": 88,
         "gridY": 270,
         "label": "Evaluatie bij dactinomycine chemotherapie",
         "drill": true
       },
       {
         "id": "beleid-methotrexaat-dactinomycine",
-        "gridX": 68,
+        "gridX": 88,
         "gridY": 300,
         "label": "Beleid na methotrexaat en dactinomycine chemotherapie",
         "drill": true
       },
       {
         "id": "evaluatie-ema-co",
-        "gridX": 112,
+        "gridX": 132,
         "gridY": 330,
         "label": "Evaluatie bij EMA/CO chemotherapie",
         "drill": true
@@ -158,14 +158,14 @@
       },
       {
         "id": "hcg-follow-up-hoog-risico",
-        "gridX": 112,
+        "gridX": 132,
         "gridY": 360,
         "label": "hCG follow up hoog risico",
         "drill": true
       },
       {
         "id": "uitslag-hcg-follow-up-hoog",
-        "gridX": 112,
+        "gridX": 132,
         "gridY": 390,
         "label": "Uitslag hCG follow up na GTN",
         "drill": true,
@@ -173,7 +173,7 @@
       },
       {
         "id": "beleid-na-ema-co",
-        "gridX": 158,
+        "gridX": 178,
         "gridY": 360,
         "label": "Beleid na EMA/CO chemotherapie",
         "drill": true
@@ -186,11 +186,11 @@
         "to": "klinische-verdenking",
         "points": [
           [
-            440,
+            540,
             100
           ],
           [
-            440,
+            540,
             150
           ]
         ],
@@ -202,11 +202,11 @@
         "to": "primaire-behandeling",
         "points": [
           [
-            440,
+            540,
             250
           ],
           [
-            440,
+            540,
             300
           ]
         ],
@@ -218,11 +218,11 @@
         "to": "surveillance-na-mola",
         "points": [
           [
-            440,
+            540,
             400
           ],
           [
-            440,
+            540,
             450
           ]
         ],
@@ -234,19 +234,19 @@
         "to": "surveillance-non-mola",
         "points": [
           [
-            440,
+            540,
             400
           ],
           [
-            440,
-            500
+            540,
+            425
           ],
           [
-            210,
-            500
+            260,
+            425
           ],
           [
-            210,
+            260,
             600
           ]
         ],
@@ -258,19 +258,19 @@
         "to": "behandeling-pstt",
         "points": [
           [
-            440,
+            540,
             400
           ],
           [
-            440,
+            540,
             425
           ],
           [
-            890,
+            990,
             425
           ],
           [
-            890,
+            990,
             450
           ]
         ],
@@ -282,11 +282,11 @@
         "to": "uitslag-hcg-na-mola",
         "points": [
           [
-            440,
+            540,
             550
           ],
           [
-            440,
+            540,
             600
           ]
         ],
@@ -298,11 +298,11 @@
         "to": "uitslag-hcg-non-mola",
         "points": [
           [
-            210,
+            260,
             700
           ],
           [
-            210,
+            260,
             750
           ]
         ],
@@ -314,11 +314,11 @@
         "to": "pstt-hcg-surveillance",
         "points": [
           [
-            890,
+            990,
             550
           ],
           [
-            890,
+            990,
             600
           ]
         ],
@@ -330,11 +330,11 @@
         "to": "uitslag-hcg-na-pstt",
         "points": [
           [
-            890,
+            990,
             700
           ],
           [
-            890,
+            990,
             750
           ]
         ],
@@ -346,11 +346,11 @@
         "to": "behandeling-gtn",
         "points": [
           [
-            440,
+            540,
             700
           ],
           [
-            440,
+            540,
             750
           ]
         ],
@@ -362,20 +362,12 @@
         "to": "behandeling-gtn",
         "points": [
           [
-            210,
-            850
-          ],
-          [
-            210,
+            360,
             800
           ],
           [
             440,
             800
-          ],
-          [
-            440,
-            750
           ]
         ],
         "arrow": true
@@ -386,12 +378,32 @@
         "to": "evaluatie-laag-risico",
         "points": [
           [
-            440,
+            540,
             850
           ],
           [
-            440,
+            540,
             900
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-behandeling-gtn-evaluatie-ema-co",
+        "from": "behandeling-gtn",
+        "to": "evaluatie-ema-co",
+        "points": [
+          [
+            640,
+            800
+          ],
+          [
+            760,
+            800
+          ],
+          [
+            760,
+            1650
           ]
         ],
         "arrow": true
@@ -402,12 +414,32 @@
         "to": "beleid-na-primaire-behandeling-gtn",
         "points": [
           [
-            440,
+            540,
             1000
           ],
           [
-            440,
+            540,
             1050
+          ]
+        ],
+        "arrow": true
+      },
+      {
+        "id": "edge-evaluatie-laag-risico-hcg-follow-up-laag-risico",
+        "from": "evaluatie-laag-risico",
+        "to": "hcg-follow-up-laag-risico",
+        "points": [
+          [
+            440,
+            950
+          ],
+          [
+            100,
+            950
+          ],
+          [
+            100,
+            1800
           ]
         ],
         "arrow": true
@@ -418,19 +450,19 @@
         "to": "beleid-na-gtn-chirurgie",
         "points": [
           [
-            440,
+            540,
             1150
           ],
           [
-            440,
+            540,
             1175
           ],
           [
-            210,
+            260,
             1175
           ],
           [
-            210,
+            260,
             1200
           ]
         ],
@@ -442,11 +474,11 @@
         "to": "uitslag-hcg-na-chirurgie",
         "points": [
           [
-            210,
+            260,
             1300
           ],
           [
-            210,
+            260,
             1350
           ]
         ],
@@ -458,15 +490,30 @@
         "to": "evaluatie-dactinomycine",
         "points": [
           [
-            440,
+            540,
             1150
           ],
           [
-            440,
+            540,
             1350
           ]
         ],
         "arrow": true
+      },
+      {
+        "id": "edge-beleid-na-primaire-behandeling-gtn-evaluatie-ema-co",
+        "from": "beleid-na-primaire-behandeling-gtn",
+        "to": "evaluatie-ema-co",
+        "points": [
+          [
+            640,
+            1100
+          ],
+          [
+            760,
+            1100
+          ]
+        ]
       },
       {
         "id": "edge-evaluatie-dactinomycine-beleid-methotrexaat-dactinomycine",
@@ -474,11 +521,11 @@
         "to": "beleid-methotrexaat-dactinomycine",
         "points": [
           [
-            440,
+            540,
             1450
           ],
           [
-            440,
+            540,
             1500
           ]
         ],
@@ -490,19 +537,19 @@
         "to": "evaluatie-ema-co",
         "points": [
           [
-            440,
+            540,
             1600
           ],
           [
-            440,
+            540,
             1625
           ],
           [
-            660,
+            760,
             1625
           ],
           [
-            660,
+            760,
             1650
           ]
         ],
@@ -514,11 +561,11 @@
         "to": "hcg-follow-up-hoog-risico",
         "points": [
           [
-            660,
+            760,
             1750
           ],
           [
-            660,
+            760,
             1800
           ]
         ],
@@ -530,35 +577,35 @@
         "to": "beleid-na-ema-co",
         "points": [
           [
-            660,
+            760,
             1750
           ],
           [
-            660,
+            760,
             1775
           ],
           [
-            890,
+            990,
             1775
           ],
           [
-            890,
+            990,
             1800
           ]
         ],
         "arrow": true
       },
       {
-        "id": "edge-beleid-na-primaire-behandeling-gtn-hcg-follow-up-laag-risico",
-        "from": "beleid-na-primaire-behandeling-gtn",
+        "id": "edge-evaluatie-dactinomycine-hcg-follow-up-laag-risico",
+        "from": "evaluatie-dactinomycine",
         "to": "hcg-follow-up-laag-risico",
         "points": [
           [
-            440,
-            1150
+            540,
+            1450
           ],
           [
-            440,
+            540,
             1475
           ],
           [
@@ -594,11 +641,11 @@
         "to": "uitslag-hcg-follow-up-hoog",
         "points": [
           [
-            660,
+            760,
             1900
           ],
           [
-            660,
+            760,
             1950
           ]
         ],

@@ -1,0 +1,33 @@
+{
+  "tumor": "endometrium",
+  "export": "../exports/oncoguide-81.json",
+  "menu": 11245,
+  "titel": "Zorgpad endometriumcarcinoom 2022",
+  "bron": {
+    "richtlijn": "Endometriumcarcinoom",
+    "organisatie": "NVOG (Nederlandse Vereniging voor Obstetrie en Gynaecologie)",
+    "publicatiedatum": "2021-11-12",
+    "beoordeeldOp": "2021-11-12",
+    "url": "https://richtlijnendatabase.nl/richtlijn/endometriumcarcinoom/startpagina_-_endometriumcarcinoom.html"
+  },
+  "bomen": {
+    "11236": "adjuvant-endometrioid",
+    "11237": "primair",
+    "11239": "adjuvant-serous",
+    "11240": "kinder-primair",
+    "11241": "kinder-vervolg",
+    "11242": "kinder-followup",
+    "11243": "kinder-vervolg-followup",
+    "11244": "beleid-hormoon",
+    "11246": "recidiefbehandeling",
+    "11247": "kinder-conceptie",
+    "11256": "stagering",
+    "11257": "initieel",
+    "11258": "aanvullend",
+    "11259": "evaluatie-stadiering",
+    "11260": "recidiefdiag",
+    "11262": "followup"
+  },
+  "behoudOverzicht": false,
+  "vervang": []
+}

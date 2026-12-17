@@ -103,6 +103,7 @@ Het overzicht en elke beslisboom zijn een **graph** met dezelfde opbouw (§3).
 - `{i}` aan het begin van een regel: info-icoon
 - `{x}` aan het begin van een regel: "geen"-symbool (doorgestreepte cirkel)
 - `{a:tekst|url}`: een link
+- `{a:tekst|#onderbouwing}`: een link die de onderbouwing van de beslisboom opent (zoals een klik op de titel). Een link wordt niet afgebroken: zet een lange linktekst over twee regels, elk met een eigen `{a:…|#onderbouwing}`
 - Een lege regel scheidt blokken; een regel met alleen `---` wordt een dunne scheidingslijn
 - `--- EN ---` of `---EN---` (idem OF) wordt weergegeven als gewoon "EN" (of "OF")
 

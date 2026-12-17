@@ -240,6 +240,9 @@ body[data-page="zorgpad"] { line-height: normal; }
 .zp-stage .node line.rule { stroke: var(--color-text); stroke-width: 1; opacity: 0.6; pointer-events: none; }
 .zp-stage .node.t-criterion text { fill: var(--color-text-dark); }
 .zp-stage .node .lnk { fill: var(--color-link); text-decoration: underline; pointer-events: all; cursor: pointer; }
+.zp-stage .node.t-outcome .lnk, .zp-stage .node .lnk-onderbouwing .lnk { fill: #FFFFFF; }
+.zp-stage .node .lnk-onderbouwing:hover .lnk { opacity: .8; }
+.zp-stage .node .lnk-onderbouwing:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; }
 .zp-stage .edot { fill: #FFFFFF; }
 .zp-stage .elabel {
     fill: var(--color-text);
